@@ -1,6 +1,6 @@
 # Private release readiness audit
 
-Release target: `v0.9.0-alpha.1`
+Release target: `v0.9.0-alpha.2`
 
 Repository target: `ReviveCoding/slam-abc-reliability`
 

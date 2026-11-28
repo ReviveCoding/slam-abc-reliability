@@ -2,7 +2,7 @@
 
 Private research repository for reliability-conditioned RGB-D relative pose estimation.
 
-Version: `v0.9.0-alpha.1`
+Version: `v0.9.0-alpha.2`
 
 Visibility: Private
 

@@ -31,7 +31,7 @@ def iter_text_files():
             continue
         if any(part in SKIP_PARTS for part in path.parts):
             continue
-        if path == ROOT / "release" / "PRIVATE_RELEASE_AUDIT.json":
+        if path in {ROOT / "release" / "PRIVATE_RELEASE_AUDIT.json", ROOT / "PRIVATE_RELEASE_MANIFEST.json"}:
             continue
         if path.suffix.lower() not in TEXT_SUFFIXES:
             continue
@@ -59,7 +59,7 @@ def main() -> int:
 
     required = [
         "README.md", "LICENSE", "KNOWN_LIMITATIONS.md", "CLAIM_LEDGER.md",
-        "CITATION.cff", "pyproject.toml", "release/RELEASE_NOTES_v0.9.0-alpha.1.md",
+        "CITATION.cff", "pyproject.toml", "release/RELEASE_NOTES_v0.9.0-alpha.2.md",
     ]
     missing = [name for name in required if not (ROOT / name).exists()]
     for name in missing:
@@ -82,7 +82,7 @@ def tree_digest() -> str:
     for path in sorted(ROOT.rglob("*")):
         if not path.is_file() or any(part in SKIP_PARTS for part in path.parts):
             continue
-        if path == ROOT / "release" / "PRIVATE_RELEASE_AUDIT.json":
+        if path in {ROOT / "release" / "PRIVATE_RELEASE_AUDIT.json", ROOT / "PRIVATE_RELEASE_MANIFEST.json"}:
             continue
         rel = str(path.relative_to(ROOT)).replace("\\", "/")
         h.update(rel.encode())

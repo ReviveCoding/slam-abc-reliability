@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.9.0-alpha.2 - 2026-11-28
+
+Private CI and release-contract patch.
+
+Fixed:
+
+- added pandas and scikit-learn to the reproducible installation contract
+- made the Windows repository publisher prefer PowerShell 7
+- removed the initial-repository HEAD check incompatibility with Windows PowerShell 5.1
+- removed the private manifest from the release-audit tree digest to avoid a cyclic hash dependency
+- rebuilt the reproducibility asset and SHA-256 manifest
+
 ## v0.9.0-alpha.1 - 2026-11-28
 
 Private research preview based on SLAM-ABC v9.

@@ -1,6 +1,6 @@
 param(
     [string]$Repository = "ReviveCoding/slam-abc-reliability",
-    [string]$Tag = "v0.9.0-alpha.1"
+    [string]$Tag = "v0.9.0-alpha.2"
 )
 
 Set-StrictMode -Version Latest
@@ -35,16 +35,16 @@ if (-not (& git config --get user.email)) {
 }
 
 & git add --all
-$HasHead = $true
-& git rev-parse --verify HEAD *> $null
-if ($LASTEXITCODE -ne 0) { $HasHead = $false }
+$HasHead = $false
+& cmd.exe /d /c "git rev-parse --verify HEAD >nul 2>&1"
+if ($LASTEXITCODE -eq 0) { $HasHead = $true }
 
 if (-not $HasHead) {
-    & git commit -m "Private research preview v0.9.0-alpha.1"
+    & git commit -m "Private research preview v0.9.0-alpha.2"
 } else {
     & git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) {
-        & git commit -m "Update private research preview v0.9.0-alpha.1"
+        & git commit -m "Update private research preview v0.9.0-alpha.2"
     }
 }
 
@@ -90,11 +90,11 @@ if (-not $RemoteTagExists) {
     & git push origin $Tag
 }
 
-$Notes = Join-Path $Root "release/RELEASE_NOTES_v0.9.0-alpha.1.md"
+$Notes = Join-Path $Root "release/RELEASE_NOTES_v0.9.0-alpha.2.md"
 $Assets = @(
-    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.1_Reproducibility_Bundle.zip"),
-    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.1_Analysis_KO.md"),
-    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.1_SHA256.txt")
+    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.2_Reproducibility_Bundle.zip"),
+    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.2_Analysis_KO.md"),
+    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.2_SHA256.txt")
 )
 foreach ($Asset in $Assets) {
     if (-not (Test-Path $Asset)) { throw "Missing release asset: $Asset" }
