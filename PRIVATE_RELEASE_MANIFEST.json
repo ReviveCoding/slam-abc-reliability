@@ -3,7 +3,7 @@
   "repository": "ReviveCoding/slam-abc-reliability",
   "visibility": "private",
   "prerelease": true,
-  "generated_at_utc": "2026-11-28T21:27:57.126686+00:00",
+  "generated_at_utc": "2026-11-28T21:29:34.522151+00:00",
   "source_basis": "SLAM-ABC v10 independent standard-baseline validation",
   "verification": {
     "pytest_passed": 199,
@@ -74,8 +74,8 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 1714,
-      "sha256": "a89ba63ccb7bca51d1ad9b18f5534c7203a19c6ff91773662f7f7b8ce7eda1df"
+      "bytes": 1713,
+      "sha256": "dd0daf91e78dcd57015ebd96a088309c76cbf3c3fbbb029a4ca1966c6fa831b8"
     },
     {
       "path": ".gitignore",
@@ -550,7 +550,7 @@
     {
       "path": "release/PRIVATE_RELEASE_AUDIT.json",
       "bytes": 167,
-      "sha256": "f5bc7555ddc8330ae92b0d4a59682e5b310f1a52088693011698bf42416aa0f0"
+      "sha256": "752ddce14b6b9a3caa58bdccb294b5c653fafdf63bc1d0387e1961e0757cfd0c"
     },
     {
       "path": "release/RELEASE_NOTES_v0.10.0-alpha.1.md",
