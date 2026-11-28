@@ -1,0 +1,3376 @@
+{
+  "sequence": "rgbd_dataset_freiburg1_rpy",
+  "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_rpy.tgz",
+  "archive_sha256": "78103722a25873dbbb4de027eaa8c810a6382100691f02b6cf95c3adc91c4ac1",
+  "archive_bytes": 410268381,
+  "provenance": "Official real Kinect RGB-D recording, TUM benchmark",
+  "max_frames": 240,
+  "rgb_stride": 3,
+  "association_tolerance_seconds": 0.02,
+  "pairs": [
+    {
+      "timestamp": 1305031229.528748,
+      "rgb": "rgb/1305031229.528748.png",
+      "depth_timestamp": 1305031229.528784,
+      "depth": "depth/1305031229.528784.png"
+    },
+    {
+      "timestamp": 1305031229.628753,
+      "rgb": "rgb/1305031229.628753.png",
+      "depth_timestamp": 1305031229.62879,
+      "depth": "depth/1305031229.628790.png"
+    },
+    {
+      "timestamp": 1305031229.729064,
+      "rgb": "rgb/1305031229.729064.png",
+      "depth_timestamp": 1305031229.729077,
+      "depth": "depth/1305031229.729077.png"
+    },
+    {
+      "timestamp": 1305031229.825613,
+      "rgb": "rgb/1305031229.825613.png",
+      "depth_timestamp": 1305031229.82563,
+      "depth": "depth/1305031229.825630.png"
+    },
+    {
+      "timestamp": 1305031229.926248,
+      "rgb": "rgb/1305031229.926248.png",
+      "depth_timestamp": 1305031229.926255,
+      "depth": "depth/1305031229.926255.png"
+    },
+    {
+      "timestamp": 1305031230.029991,
+      "rgb": "rgb/1305031230.029991.png",
+      "depth_timestamp": 1305031230.030002,
+      "depth": "depth/1305031230.030002.png"
+    },
+    {
+      "timestamp": 1305031230.129919,
+      "rgb": "rgb/1305031230.129919.png",
+      "depth_timestamp": 1305031230.129935,
+      "depth": "depth/1305031230.129935.png"
+    },
+    {
+      "timestamp": 1305031230.22983,
+      "rgb": "rgb/1305031230.229830.png",
+      "depth_timestamp": 1305031230.229853,
+      "depth": "depth/1305031230.229853.png"
+    },
+    {
+      "timestamp": 1305031230.325685,
+      "rgb": "rgb/1305031230.325685.png",
+      "depth_timestamp": 1305031230.335112,
+      "depth": "depth/1305031230.335112.png"
+    },
+    {
+      "timestamp": 1305031230.42567,
+      "rgb": "rgb/1305031230.425670.png",
+      "depth_timestamp": 1305031230.436814,
+      "depth": "depth/1305031230.436814.png"
+    },
+    {
+      "timestamp": 1305031230.52672,
+      "rgb": "rgb/1305031230.526720.png",
+      "depth_timestamp": 1305031230.530192,
+      "depth": "depth/1305031230.530192.png"
+    },
+    {
+      "timestamp": 1305031230.626028,
+      "rgb": "rgb/1305031230.626028.png",
+      "depth_timestamp": 1305031230.631914,
+      "depth": "depth/1305031230.631914.png"
+    },
+    {
+      "timestamp": 1305031230.725671,
+      "rgb": "rgb/1305031230.725671.png",
+      "depth_timestamp": 1305031230.733641,
+      "depth": "depth/1305031230.733641.png"
+    },
+    {
+      "timestamp": 1305031230.825729,
+      "rgb": "rgb/1305031230.825729.png",
+      "depth_timestamp": 1305031230.831757,
+      "depth": "depth/1305031230.831757.png"
+    },
+    {
+      "timestamp": 1305031230.92586,
+      "rgb": "rgb/1305031230.925860.png",
+      "depth_timestamp": 1305031230.93731,
+      "depth": "depth/1305031230.937310.png"
+    },
+    {
+      "timestamp": 1305031231.025653,
+      "rgb": "rgb/1305031231.025653.png",
+      "depth_timestamp": 1305031231.03675,
+      "depth": "depth/1305031231.036750.png"
+    },
+    {
+      "timestamp": 1305031231.125728,
+      "rgb": "rgb/1305031231.125728.png",
+      "depth_timestamp": 1305031231.134711,
+      "depth": "depth/1305031231.134711.png"
+    },
+    {
+      "timestamp": 1305031231.225711,
+      "rgb": "rgb/1305031231.225711.png",
+      "depth_timestamp": 1305031231.234468,
+      "depth": "depth/1305031231.234468.png"
+    },
+    {
+      "timestamp": 1305031231.325741,
+      "rgb": "rgb/1305031231.325741.png",
+      "depth_timestamp": 1305031231.335152,
+      "depth": "depth/1305031231.335152.png"
+    },
+    {
+      "timestamp": 1305031231.425688,
+      "rgb": "rgb/1305031231.425688.png",
+      "depth_timestamp": 1305031231.436858,
+      "depth": "depth/1305031231.436858.png"
+    },
+    {
+      "timestamp": 1305031231.525755,
+      "rgb": "rgb/1305031231.525755.png",
+      "depth_timestamp": 1305031231.533196,
+      "depth": "depth/1305031231.533196.png"
+    },
+    {
+      "timestamp": 1305031231.625704,
+      "rgb": "rgb/1305031231.625704.png",
+      "depth_timestamp": 1305031231.633159,
+      "depth": "depth/1305031231.633159.png"
+    },
+    {
+      "timestamp": 1305031231.725886,
+      "rgb": "rgb/1305031231.725886.png",
+      "depth_timestamp": 1305031231.733938,
+      "depth": "depth/1305031231.733938.png"
+    },
+    {
+      "timestamp": 1305031231.825686,
+      "rgb": "rgb/1305031231.825686.png",
+      "depth_timestamp": 1305031231.833292,
+      "depth": "depth/1305031231.833292.png"
+    },
+    {
+      "timestamp": 1305031231.925706,
+      "rgb": "rgb/1305031231.925706.png",
+      "depth_timestamp": 1305031231.933046,
+      "depth": "depth/1305031231.933046.png"
+    },
+    {
+      "timestamp": 1305031232.02579,
+      "rgb": "rgb/1305031232.025790.png",
+      "depth_timestamp": 1305031232.033203,
+      "depth": "depth/1305031232.033203.png"
+    },
+    {
+      "timestamp": 1305031232.125662,
+      "rgb": "rgb/1305031232.125662.png",
+      "depth_timestamp": 1305031232.132838,
+      "depth": "depth/1305031232.132838.png"
+    },
+    {
+      "timestamp": 1305031232.225683,
+      "rgb": "rgb/1305031232.225683.png",
+      "depth_timestamp": 1305031232.236468,
+      "depth": "depth/1305031232.236468.png"
+    },
+    {
+      "timestamp": 1305031232.325619,
+      "rgb": "rgb/1305031232.325619.png",
+      "depth_timestamp": 1305031232.332143,
+      "depth": "depth/1305031232.332143.png"
+    },
+    {
+      "timestamp": 1305031232.425721,
+      "rgb": "rgb/1305031232.425721.png",
+      "depth_timestamp": 1305031232.433144,
+      "depth": "depth/1305031232.433144.png"
+    },
+    {
+      "timestamp": 1305031232.525781,
+      "rgb": "rgb/1305031232.525781.png",
+      "depth_timestamp": 1305031232.532464,
+      "depth": "depth/1305031232.532464.png"
+    },
+    {
+      "timestamp": 1305031232.625783,
+      "rgb": "rgb/1305031232.625783.png",
+      "depth_timestamp": 1305031232.629427,
+      "depth": "depth/1305031232.629427.png"
+    },
+    {
+      "timestamp": 1305031232.725876,
+      "rgb": "rgb/1305031232.725876.png",
+      "depth_timestamp": 1305031232.732798,
+      "depth": "depth/1305031232.732798.png"
+    },
+    {
+      "timestamp": 1305031232.825767,
+      "rgb": "rgb/1305031232.825767.png",
+      "depth_timestamp": 1305031232.834645,
+      "depth": "depth/1305031232.834645.png"
+    },
+    {
+      "timestamp": 1305031232.925756,
+      "rgb": "rgb/1305031232.925756.png",
+      "depth_timestamp": 1305031232.933,
+      "depth": "depth/1305031232.933000.png"
+    },
+    {
+      "timestamp": 1305031233.025746,
+      "rgb": "rgb/1305031233.025746.png",
+      "depth_timestamp": 1305031233.033022,
+      "depth": "depth/1305031233.033022.png"
+    },
+    {
+      "timestamp": 1305031233.125846,
+      "rgb": "rgb/1305031233.125846.png",
+      "depth_timestamp": 1305031233.132892,
+      "depth": "depth/1305031233.132892.png"
+    },
+    {
+      "timestamp": 1305031233.225763,
+      "rgb": "rgb/1305031233.225763.png",
+      "depth_timestamp": 1305031233.233009,
+      "depth": "depth/1305031233.233009.png"
+    },
+    {
+      "timestamp": 1305031233.325798,
+      "rgb": "rgb/1305031233.325798.png",
+      "depth_timestamp": 1305031233.33253,
+      "depth": "depth/1305031233.332530.png"
+    },
+    {
+      "timestamp": 1305031233.425708,
+      "rgb": "rgb/1305031233.425708.png",
+      "depth_timestamp": 1305031233.433008,
+      "depth": "depth/1305031233.433008.png"
+    },
+    {
+      "timestamp": 1305031233.525708,
+      "rgb": "rgb/1305031233.525708.png",
+      "depth_timestamp": 1305031233.534161,
+      "depth": "depth/1305031233.534161.png"
+    },
+    {
+      "timestamp": 1305031233.625707,
+      "rgb": "rgb/1305031233.625707.png",
+      "depth_timestamp": 1305031233.633041,
+      "depth": "depth/1305031233.633041.png"
+    },
+    {
+      "timestamp": 1305031233.725575,
+      "rgb": "rgb/1305031233.725575.png",
+      "depth_timestamp": 1305031233.731201,
+      "depth": "depth/1305031233.731201.png"
+    },
+    {
+      "timestamp": 1305031233.825687,
+      "rgb": "rgb/1305031233.825687.png",
+      "depth_timestamp": 1305031233.833831,
+      "depth": "depth/1305031233.833831.png"
+    },
+    {
+      "timestamp": 1305031233.925841,
+      "rgb": "rgb/1305031233.925841.png",
+      "depth_timestamp": 1305031233.932003,
+      "depth": "depth/1305031233.932003.png"
+    },
+    {
+      "timestamp": 1305031234.025786,
+      "rgb": "rgb/1305031234.025786.png",
+      "depth_timestamp": 1305031234.037068,
+      "depth": "depth/1305031234.037068.png"
+    },
+    {
+      "timestamp": 1305031234.129606,
+      "rgb": "rgb/1305031234.129606.png",
+      "depth_timestamp": 1305031234.135069,
+      "depth": "depth/1305031234.135069.png"
+    },
+    {
+      "timestamp": 1305031234.229746,
+      "rgb": "rgb/1305031234.229746.png",
+      "depth_timestamp": 1305031234.238575,
+      "depth": "depth/1305031234.238575.png"
+    },
+    {
+      "timestamp": 1305031234.329654,
+      "rgb": "rgb/1305031234.329654.png",
+      "depth_timestamp": 1305031234.338458,
+      "depth": "depth/1305031234.338458.png"
+    },
+    {
+      "timestamp": 1305031234.429703,
+      "rgb": "rgb/1305031234.429703.png",
+      "depth_timestamp": 1305031234.436771,
+      "depth": "depth/1305031234.436771.png"
+    },
+    {
+      "timestamp": 1305031234.529645,
+      "rgb": "rgb/1305031234.529645.png",
+      "depth_timestamp": 1305031234.537671,
+      "depth": "depth/1305031234.537671.png"
+    },
+    {
+      "timestamp": 1305031234.630013,
+      "rgb": "rgb/1305031234.630013.png",
+      "depth_timestamp": 1305031234.633649,
+      "depth": "depth/1305031234.633649.png"
+    },
+    {
+      "timestamp": 1305031234.729764,
+      "rgb": "rgb/1305031234.729764.png",
+      "depth_timestamp": 1305031234.734437,
+      "depth": "depth/1305031234.734437.png"
+    },
+    {
+      "timestamp": 1305031234.829772,
+      "rgb": "rgb/1305031234.829772.png",
+      "depth_timestamp": 1305031234.837808,
+      "depth": "depth/1305031234.837808.png"
+    },
+    {
+      "timestamp": 1305031234.929666,
+      "rgb": "rgb/1305031234.929666.png",
+      "depth_timestamp": 1305031234.938161,
+      "depth": "depth/1305031234.938161.png"
+    },
+    {
+      "timestamp": 1305031235.029701,
+      "rgb": "rgb/1305031235.029701.png",
+      "depth_timestamp": 1305031235.039972,
+      "depth": "depth/1305031235.039972.png"
+    },
+    {
+      "timestamp": 1305031235.129679,
+      "rgb": "rgb/1305031235.129679.png",
+      "depth_timestamp": 1305031235.136271,
+      "depth": "depth/1305031235.136271.png"
+    },
+    {
+      "timestamp": 1305031235.229635,
+      "rgb": "rgb/1305031235.229635.png",
+      "depth_timestamp": 1305031235.23757,
+      "depth": "depth/1305031235.237570.png"
+    },
+    {
+      "timestamp": 1305031235.329649,
+      "rgb": "rgb/1305031235.329649.png",
+      "depth_timestamp": 1305031235.338,
+      "depth": "depth/1305031235.338000.png"
+    },
+    {
+      "timestamp": 1305031235.429666,
+      "rgb": "rgb/1305031235.429666.png",
+      "depth_timestamp": 1305031235.438153,
+      "depth": "depth/1305031235.438153.png"
+    },
+    {
+      "timestamp": 1305031235.529738,
+      "rgb": "rgb/1305031235.529738.png",
+      "depth_timestamp": 1305031235.538554,
+      "depth": "depth/1305031235.538554.png"
+    },
+    {
+      "timestamp": 1305031235.629798,
+      "rgb": "rgb/1305031235.629798.png",
+      "depth_timestamp": 1305031235.638951,
+      "depth": "depth/1305031235.638951.png"
+    },
+    {
+      "timestamp": 1305031235.729661,
+      "rgb": "rgb/1305031235.729661.png",
+      "depth_timestamp": 1305031235.738797,
+      "depth": "depth/1305031235.738797.png"
+    },
+    {
+      "timestamp": 1305031235.829663,
+      "rgb": "rgb/1305031235.829663.png",
+      "depth_timestamp": 1305031235.838812,
+      "depth": "depth/1305031235.838812.png"
+    },
+    {
+      "timestamp": 1305031235.929664,
+      "rgb": "rgb/1305031235.929664.png",
+      "depth_timestamp": 1305031235.938233,
+      "depth": "depth/1305031235.938233.png"
+    },
+    {
+      "timestamp": 1305031236.029652,
+      "rgb": "rgb/1305031236.029652.png",
+      "depth_timestamp": 1305031236.038048,
+      "depth": "depth/1305031236.038048.png"
+    },
+    {
+      "timestamp": 1305031236.12966,
+      "rgb": "rgb/1305031236.129660.png",
+      "depth_timestamp": 1305031236.138325,
+      "depth": "depth/1305031236.138325.png"
+    },
+    {
+      "timestamp": 1305031236.229721,
+      "rgb": "rgb/1305031236.229721.png",
+      "depth_timestamp": 1305031236.238375,
+      "depth": "depth/1305031236.238375.png"
+    },
+    {
+      "timestamp": 1305031236.329663,
+      "rgb": "rgb/1305031236.329663.png",
+      "depth_timestamp": 1305031236.339217,
+      "depth": "depth/1305031236.339217.png"
+    },
+    {
+      "timestamp": 1305031236.429662,
+      "rgb": "rgb/1305031236.429662.png",
+      "depth_timestamp": 1305031236.438788,
+      "depth": "depth/1305031236.438788.png"
+    },
+    {
+      "timestamp": 1305031236.529695,
+      "rgb": "rgb/1305031236.529695.png",
+      "depth_timestamp": 1305031236.538645,
+      "depth": "depth/1305031236.538645.png"
+    },
+    {
+      "timestamp": 1305031236.629642,
+      "rgb": "rgb/1305031236.629642.png",
+      "depth_timestamp": 1305031236.638401,
+      "depth": "depth/1305031236.638401.png"
+    },
+    {
+      "timestamp": 1305031236.729693,
+      "rgb": "rgb/1305031236.729693.png",
+      "depth_timestamp": 1305031236.733922,
+      "depth": "depth/1305031236.733922.png"
+    },
+    {
+      "timestamp": 1305031236.829705,
+      "rgb": "rgb/1305031236.829705.png",
+      "depth_timestamp": 1305031236.836415,
+      "depth": "depth/1305031236.836415.png"
+    },
+    {
+      "timestamp": 1305031236.929669,
+      "rgb": "rgb/1305031236.929669.png",
+      "depth_timestamp": 1305031236.934437,
+      "depth": "depth/1305031236.934437.png"
+    },
+    {
+      "timestamp": 1305031237.029714,
+      "rgb": "rgb/1305031237.029714.png",
+      "depth_timestamp": 1305031237.037024,
+      "depth": "depth/1305031237.037024.png"
+    },
+    {
+      "timestamp": 1305031237.129774,
+      "rgb": "rgb/1305031237.129774.png",
+      "depth_timestamp": 1305031237.137832,
+      "depth": "depth/1305031237.137832.png"
+    },
+    {
+      "timestamp": 1305031237.229691,
+      "rgb": "rgb/1305031237.229691.png",
+      "depth_timestamp": 1305031237.237569,
+      "depth": "depth/1305031237.237569.png"
+    },
+    {
+      "timestamp": 1305031237.329672,
+      "rgb": "rgb/1305031237.329672.png",
+      "depth_timestamp": 1305031237.337142,
+      "depth": "depth/1305031237.337142.png"
+    },
+    {
+      "timestamp": 1305031237.429793,
+      "rgb": "rgb/1305031237.429793.png",
+      "depth_timestamp": 1305031237.437722,
+      "depth": "depth/1305031237.437722.png"
+    },
+    {
+      "timestamp": 1305031237.529735,
+      "rgb": "rgb/1305031237.529735.png",
+      "depth_timestamp": 1305031237.53765,
+      "depth": "depth/1305031237.537650.png"
+    },
+    {
+      "timestamp": 1305031237.629705,
+      "rgb": "rgb/1305031237.629705.png",
+      "depth_timestamp": 1305031237.637855,
+      "depth": "depth/1305031237.637855.png"
+    },
+    {
+      "timestamp": 1305031237.729752,
+      "rgb": "rgb/1305031237.729752.png",
+      "depth_timestamp": 1305031237.741667,
+      "depth": "depth/1305031237.741667.png"
+    },
+    {
+      "timestamp": 1305031237.829769,
+      "rgb": "rgb/1305031237.829769.png",
+      "depth_timestamp": 1305031237.843031,
+      "depth": "depth/1305031237.843031.png"
+    },
+    {
+      "timestamp": 1305031237.929849,
+      "rgb": "rgb/1305031237.929849.png",
+      "depth_timestamp": 1305031237.944187,
+      "depth": "depth/1305031237.944187.png"
+    },
+    {
+      "timestamp": 1305031238.029709,
+      "rgb": "rgb/1305031238.029709.png",
+      "depth_timestamp": 1305031238.04314,
+      "depth": "depth/1305031238.043140.png"
+    },
+    {
+      "timestamp": 1305031238.129747,
+      "rgb": "rgb/1305031238.129747.png",
+      "depth_timestamp": 1305031238.143328,
+      "depth": "depth/1305031238.143328.png"
+    },
+    {
+      "timestamp": 1305031238.230012,
+      "rgb": "rgb/1305031238.230012.png",
+      "depth_timestamp": 1305031238.240147,
+      "depth": "depth/1305031238.240147.png"
+    },
+    {
+      "timestamp": 1305031238.329662,
+      "rgb": "rgb/1305031238.329662.png",
+      "depth_timestamp": 1305031238.342596,
+      "depth": "depth/1305031238.342596.png"
+    },
+    {
+      "timestamp": 1305031238.429673,
+      "rgb": "rgb/1305031238.429673.png",
+      "depth_timestamp": 1305031238.443424,
+      "depth": "depth/1305031238.443424.png"
+    },
+    {
+      "timestamp": 1305031238.52967,
+      "rgb": "rgb/1305031238.529670.png",
+      "depth_timestamp": 1305031238.543264,
+      "depth": "depth/1305031238.543264.png"
+    },
+    {
+      "timestamp": 1305031238.629751,
+      "rgb": "rgb/1305031238.629751.png",
+      "depth_timestamp": 1305031238.642759,
+      "depth": "depth/1305031238.642759.png"
+    },
+    {
+      "timestamp": 1305031238.729729,
+      "rgb": "rgb/1305031238.729729.png",
+      "depth_timestamp": 1305031238.741307,
+      "depth": "depth/1305031238.741307.png"
+    },
+    {
+      "timestamp": 1305031238.82973,
+      "rgb": "rgb/1305031238.829730.png",
+      "depth_timestamp": 1305031238.84294,
+      "depth": "depth/1305031238.842940.png"
+    },
+    {
+      "timestamp": 1305031238.929837,
+      "rgb": "rgb/1305031238.929837.png",
+      "depth_timestamp": 1305031238.942786,
+      "depth": "depth/1305031238.942786.png"
+    },
+    {
+      "timestamp": 1305031239.02967,
+      "rgb": "rgb/1305031239.029670.png",
+      "depth_timestamp": 1305031239.040879,
+      "depth": "depth/1305031239.040879.png"
+    },
+    {
+      "timestamp": 1305031239.129738,
+      "rgb": "rgb/1305031239.129738.png",
+      "depth_timestamp": 1305031239.141779,
+      "depth": "depth/1305031239.141779.png"
+    },
+    {
+      "timestamp": 1305031239.229882,
+      "rgb": "rgb/1305031239.229882.png",
+      "depth_timestamp": 1305031239.24171,
+      "depth": "depth/1305031239.241710.png"
+    },
+    {
+      "timestamp": 1305031239.329705,
+      "rgb": "rgb/1305031239.329705.png",
+      "depth_timestamp": 1305031239.34197,
+      "depth": "depth/1305031239.341970.png"
+    },
+    {
+      "timestamp": 1305031239.429744,
+      "rgb": "rgb/1305031239.429744.png",
+      "depth_timestamp": 1305031239.441542,
+      "depth": "depth/1305031239.441542.png"
+    },
+    {
+      "timestamp": 1305031239.529662,
+      "rgb": "rgb/1305031239.529662.png",
+      "depth_timestamp": 1305031239.543802,
+      "depth": "depth/1305031239.543802.png"
+    },
+    {
+      "timestamp": 1305031239.629723,
+      "rgb": "rgb/1305031239.629723.png",
+      "depth_timestamp": 1305031239.641422,
+      "depth": "depth/1305031239.641422.png"
+    },
+    {
+      "timestamp": 1305031239.729894,
+      "rgb": "rgb/1305031239.729894.png",
+      "depth_timestamp": 1305031239.741755,
+      "depth": "depth/1305031239.741755.png"
+    },
+    {
+      "timestamp": 1305031239.829666,
+      "rgb": "rgb/1305031239.829666.png",
+      "depth_timestamp": 1305031239.839289,
+      "depth": "depth/1305031239.839289.png"
+    },
+    {
+      "timestamp": 1305031239.929706,
+      "rgb": "rgb/1305031239.929706.png",
+      "depth_timestamp": 1305031239.940373,
+      "depth": "depth/1305031239.940373.png"
+    },
+    {
+      "timestamp": 1305031240.02962,
+      "rgb": "rgb/1305031240.029620.png",
+      "depth_timestamp": 1305031240.03966,
+      "depth": "depth/1305031240.039660.png"
+    },
+    {
+      "timestamp": 1305031240.129665,
+      "rgb": "rgb/1305031240.129665.png",
+      "depth_timestamp": 1305031240.143502,
+      "depth": "depth/1305031240.143502.png"
+    },
+    {
+      "timestamp": 1305031240.229661,
+      "rgb": "rgb/1305031240.229661.png",
+      "depth_timestamp": 1305031240.241005,
+      "depth": "depth/1305031240.241005.png"
+    },
+    {
+      "timestamp": 1305031240.32967,
+      "rgb": "rgb/1305031240.329670.png",
+      "depth_timestamp": 1305031240.342273,
+      "depth": "depth/1305031240.342273.png"
+    },
+    {
+      "timestamp": 1305031240.429707,
+      "rgb": "rgb/1305031240.429707.png",
+      "depth_timestamp": 1305031240.441786,
+      "depth": "depth/1305031240.441786.png"
+    },
+    {
+      "timestamp": 1305031240.529672,
+      "rgb": "rgb/1305031240.529672.png",
+      "depth_timestamp": 1305031240.54127,
+      "depth": "depth/1305031240.541270.png"
+    },
+    {
+      "timestamp": 1305031240.631058,
+      "rgb": "rgb/1305031240.631058.png",
+      "depth_timestamp": 1305031240.639823,
+      "depth": "depth/1305031240.639823.png"
+    },
+    {
+      "timestamp": 1305031240.729633,
+      "rgb": "rgb/1305031240.729633.png",
+      "depth_timestamp": 1305031240.743958,
+      "depth": "depth/1305031240.743958.png"
+    },
+    {
+      "timestamp": 1305031240.82962,
+      "rgb": "rgb/1305031240.829620.png",
+      "depth_timestamp": 1305031240.842596,
+      "depth": "depth/1305031240.842596.png"
+    },
+    {
+      "timestamp": 1305031240.929673,
+      "rgb": "rgb/1305031240.929673.png",
+      "depth_timestamp": 1305031240.942319,
+      "depth": "depth/1305031240.942319.png"
+    },
+    {
+      "timestamp": 1305031241.029623,
+      "rgb": "rgb/1305031241.029623.png",
+      "depth_timestamp": 1305031241.040148,
+      "depth": "depth/1305031241.040148.png"
+    },
+    {
+      "timestamp": 1305031241.129761,
+      "rgb": "rgb/1305031241.129761.png",
+      "depth_timestamp": 1305031241.140052,
+      "depth": "depth/1305031241.140052.png"
+    },
+    {
+      "timestamp": 1305031241.229602,
+      "rgb": "rgb/1305031241.229602.png",
+      "depth_timestamp": 1305031241.239315,
+      "depth": "depth/1305031241.239315.png"
+    },
+    {
+      "timestamp": 1305031241.32991,
+      "rgb": "rgb/1305031241.329910.png",
+      "depth_timestamp": 1305031241.342476,
+      "depth": "depth/1305031241.342476.png"
+    },
+    {
+      "timestamp": 1305031241.429669,
+      "rgb": "rgb/1305031241.429669.png",
+      "depth_timestamp": 1305031241.445546,
+      "depth": "depth/1305031241.445546.png"
+    },
+    {
+      "timestamp": 1305031241.529758,
+      "rgb": "rgb/1305031241.529758.png",
+      "depth_timestamp": 1305031241.54773,
+      "depth": "depth/1305031241.547730.png"
+    },
+    {
+      "timestamp": 1305031241.62976,
+      "rgb": "rgb/1305031241.629760.png",
+      "depth_timestamp": 1305031241.647584,
+      "depth": "depth/1305031241.647584.png"
+    },
+    {
+      "timestamp": 1305031241.7297,
+      "rgb": "rgb/1305031241.729700.png",
+      "depth_timestamp": 1305031241.747102,
+      "depth": "depth/1305031241.747102.png"
+    },
+    {
+      "timestamp": 1305031241.829759,
+      "rgb": "rgb/1305031241.829759.png",
+      "depth_timestamp": 1305031241.846436,
+      "depth": "depth/1305031241.846436.png"
+    },
+    {
+      "timestamp": 1305031241.929686,
+      "rgb": "rgb/1305031241.929686.png",
+      "depth_timestamp": 1305031241.947705,
+      "depth": "depth/1305031241.947705.png"
+    },
+    {
+      "timestamp": 1305031242.029756,
+      "rgb": "rgb/1305031242.029756.png",
+      "depth_timestamp": 1305031242.04636,
+      "depth": "depth/1305031242.046360.png"
+    },
+    {
+      "timestamp": 1305031242.129682,
+      "rgb": "rgb/1305031242.129682.png",
+      "depth_timestamp": 1305031242.146605,
+      "depth": "depth/1305031242.146605.png"
+    },
+    {
+      "timestamp": 1305031242.229672,
+      "rgb": "rgb/1305031242.229672.png",
+      "depth_timestamp": 1305031242.247809,
+      "depth": "depth/1305031242.247809.png"
+    },
+    {
+      "timestamp": 1305031242.329889,
+      "rgb": "rgb/1305031242.329889.png",
+      "depth_timestamp": 1305031242.347127,
+      "depth": "depth/1305031242.347127.png"
+    },
+    {
+      "timestamp": 1305031242.429711,
+      "rgb": "rgb/1305031242.429711.png",
+      "depth_timestamp": 1305031242.447099,
+      "depth": "depth/1305031242.447099.png"
+    },
+    {
+      "timestamp": 1305031242.52971,
+      "rgb": "rgb/1305031242.529710.png",
+      "depth_timestamp": 1305031242.548546,
+      "depth": "depth/1305031242.548546.png"
+    },
+    {
+      "timestamp": 1305031242.629711,
+      "rgb": "rgb/1305031242.629711.png",
+      "depth_timestamp": 1305031242.643811,
+      "depth": "depth/1305031242.643811.png"
+    },
+    {
+      "timestamp": 1305031242.729791,
+      "rgb": "rgb/1305031242.729791.png",
+      "depth_timestamp": 1305031242.745258,
+      "depth": "depth/1305031242.745258.png"
+    },
+    {
+      "timestamp": 1305031242.829812,
+      "rgb": "rgb/1305031242.829812.png",
+      "depth_timestamp": 1305031242.844318,
+      "depth": "depth/1305031242.844318.png"
+    },
+    {
+      "timestamp": 1305031242.929677,
+      "rgb": "rgb/1305031242.929677.png",
+      "depth_timestamp": 1305031242.944438,
+      "depth": "depth/1305031242.944438.png"
+    },
+    {
+      "timestamp": 1305031243.029664,
+      "rgb": "rgb/1305031243.029664.png",
+      "depth_timestamp": 1305031243.014166,
+      "depth": "depth/1305031243.014166.png"
+    },
+    {
+      "timestamp": 1305031243.129686,
+      "rgb": "rgb/1305031243.129686.png",
+      "depth_timestamp": 1305031243.113615,
+      "depth": "depth/1305031243.113615.png"
+    },
+    {
+      "timestamp": 1305031243.229716,
+      "rgb": "rgb/1305031243.229716.png",
+      "depth_timestamp": 1305031243.245561,
+      "depth": "depth/1305031243.245561.png"
+    },
+    {
+      "timestamp": 1305031243.329803,
+      "rgb": "rgb/1305031243.329803.png",
+      "depth_timestamp": 1305031243.314271,
+      "depth": "depth/1305031243.314271.png"
+    },
+    {
+      "timestamp": 1305031243.429782,
+      "rgb": "rgb/1305031243.429782.png",
+      "depth_timestamp": 1305031243.413974,
+      "depth": "depth/1305031243.413974.png"
+    },
+    {
+      "timestamp": 1305031243.529705,
+      "rgb": "rgb/1305031243.529705.png",
+      "depth_timestamp": 1305031243.515401,
+      "depth": "depth/1305031243.515401.png"
+    },
+    {
+      "timestamp": 1305031243.62964,
+      "rgb": "rgb/1305031243.629640.png",
+      "depth_timestamp": 1305031243.614055,
+      "depth": "depth/1305031243.614055.png"
+    },
+    {
+      "timestamp": 1305031243.729676,
+      "rgb": "rgb/1305031243.729676.png",
+      "depth_timestamp": 1305031243.714296,
+      "depth": "depth/1305031243.714296.png"
+    },
+    {
+      "timestamp": 1305031243.829666,
+      "rgb": "rgb/1305031243.829666.png",
+      "depth_timestamp": 1305031243.814193,
+      "depth": "depth/1305031243.814193.png"
+    },
+    {
+      "timestamp": 1305031243.929656,
+      "rgb": "rgb/1305031243.929656.png",
+      "depth_timestamp": 1305031243.914,
+      "depth": "depth/1305031243.914000.png"
+    },
+    {
+      "timestamp": 1305031244.029557,
+      "rgb": "rgb/1305031244.029557.png",
+      "depth_timestamp": 1305031244.043823,
+      "depth": "depth/1305031244.043823.png"
+    },
+    {
+      "timestamp": 1305031244.129662,
+      "rgb": "rgb/1305031244.129662.png",
+      "depth_timestamp": 1305031244.11279,
+      "depth": "depth/1305031244.112790.png"
+    },
+    {
+      "timestamp": 1305031244.229668,
+      "rgb": "rgb/1305031244.229668.png",
+      "depth_timestamp": 1305031244.212401,
+      "depth": "depth/1305031244.212401.png"
+    },
+    {
+      "timestamp": 1305031244.329685,
+      "rgb": "rgb/1305031244.329685.png",
+      "depth_timestamp": 1305031244.313795,
+      "depth": "depth/1305031244.313795.png"
+    },
+    {
+      "timestamp": 1305031244.42974,
+      "rgb": "rgb/1305031244.429740.png",
+      "depth_timestamp": 1305031244.445167,
+      "depth": "depth/1305031244.445167.png"
+    },
+    {
+      "timestamp": 1305031244.52969,
+      "rgb": "rgb/1305031244.529690.png",
+      "depth_timestamp": 1305031244.514228,
+      "depth": "depth/1305031244.514228.png"
+    },
+    {
+      "timestamp": 1305031244.629753,
+      "rgb": "rgb/1305031244.629753.png",
+      "depth_timestamp": 1305031244.64284,
+      "depth": "depth/1305031244.642840.png"
+    },
+    {
+      "timestamp": 1305031244.729757,
+      "rgb": "rgb/1305031244.729757.png",
+      "depth_timestamp": 1305031244.71525,
+      "depth": "depth/1305031244.715250.png"
+    },
+    {
+      "timestamp": 1305031244.82966,
+      "rgb": "rgb/1305031244.829660.png",
+      "depth_timestamp": 1305031244.841822,
+      "depth": "depth/1305031244.841822.png"
+    },
+    {
+      "timestamp": 1305031244.929681,
+      "rgb": "rgb/1305031244.929681.png",
+      "depth_timestamp": 1305031244.914908,
+      "depth": "depth/1305031244.914908.png"
+    },
+    {
+      "timestamp": 1305031245.02967,
+      "rgb": "rgb/1305031245.029670.png",
+      "depth_timestamp": 1305031245.014055,
+      "depth": "depth/1305031245.014055.png"
+    },
+    {
+      "timestamp": 1305031245.129925,
+      "rgb": "rgb/1305031245.129925.png",
+      "depth_timestamp": 1305031245.114315,
+      "depth": "depth/1305031245.114315.png"
+    },
+    {
+      "timestamp": 1305031245.229684,
+      "rgb": "rgb/1305031245.229684.png",
+      "depth_timestamp": 1305031245.214094,
+      "depth": "depth/1305031245.214094.png"
+    },
+    {
+      "timestamp": 1305031245.329736,
+      "rgb": "rgb/1305031245.329736.png",
+      "depth_timestamp": 1305031245.314318,
+      "depth": "depth/1305031245.314318.png"
+    },
+    {
+      "timestamp": 1305031245.429674,
+      "rgb": "rgb/1305031245.429674.png",
+      "depth_timestamp": 1305031245.413311,
+      "depth": "depth/1305031245.413311.png"
+    },
+    {
+      "timestamp": 1305031245.529685,
+      "rgb": "rgb/1305031245.529685.png",
+      "depth_timestamp": 1305031245.512432,
+      "depth": "depth/1305031245.512432.png"
+    },
+    {
+      "timestamp": 1305031245.62961,
+      "rgb": "rgb/1305031245.629610.png",
+      "depth_timestamp": 1305031245.610475,
+      "depth": "depth/1305031245.610475.png"
+    },
+    {
+      "timestamp": 1305031245.729697,
+      "rgb": "rgb/1305031245.729697.png",
+      "depth_timestamp": 1305031245.711032,
+      "depth": "depth/1305031245.711032.png"
+    },
+    {
+      "timestamp": 1305031245.829779,
+      "rgb": "rgb/1305031245.829779.png",
+      "depth_timestamp": 1305031245.813569,
+      "depth": "depth/1305031245.813569.png"
+    },
+    {
+      "timestamp": 1305031245.929627,
+      "rgb": "rgb/1305031245.929627.png",
+      "depth_timestamp": 1305031245.945896,
+      "depth": "depth/1305031245.945896.png"
+    },
+    {
+      "timestamp": 1305031246.029623,
+      "rgb": "rgb/1305031246.029623.png",
+      "depth_timestamp": 1305031246.011003,
+      "depth": "depth/1305031246.011003.png"
+    },
+    {
+      "timestamp": 1305031246.12958,
+      "rgb": "rgb/1305031246.129580.png",
+      "depth_timestamp": 1305031246.112356,
+      "depth": "depth/1305031246.112356.png"
+    },
+    {
+      "timestamp": 1305031246.229637,
+      "rgb": "rgb/1305031246.229637.png",
+      "depth_timestamp": 1305031246.246969,
+      "depth": "depth/1305031246.246969.png"
+    },
+    {
+      "timestamp": 1305031246.329731,
+      "rgb": "rgb/1305031246.329731.png",
+      "depth_timestamp": 1305031246.312473,
+      "depth": "depth/1305031246.312473.png"
+    },
+    {
+      "timestamp": 1305031246.429654,
+      "rgb": "rgb/1305031246.429654.png",
+      "depth_timestamp": 1305031246.415637,
+      "depth": "depth/1305031246.415637.png"
+    },
+    {
+      "timestamp": 1305031246.529729,
+      "rgb": "rgb/1305031246.529729.png",
+      "depth_timestamp": 1305031246.516395,
+      "depth": "depth/1305031246.516395.png"
+    },
+    {
+      "timestamp": 1305031246.630105,
+      "rgb": "rgb/1305031246.630105.png",
+      "depth_timestamp": 1305031246.616453,
+      "depth": "depth/1305031246.616453.png"
+    },
+    {
+      "timestamp": 1305031246.729825,
+      "rgb": "rgb/1305031246.729825.png",
+      "depth_timestamp": 1305031246.716974,
+      "depth": "depth/1305031246.716974.png"
+    },
+    {
+      "timestamp": 1305031246.829699,
+      "rgb": "rgb/1305031246.829699.png",
+      "depth_timestamp": 1305031246.816808,
+      "depth": "depth/1305031246.816808.png"
+    },
+    {
+      "timestamp": 1305031246.929719,
+      "rgb": "rgb/1305031246.929719.png",
+      "depth_timestamp": 1305031246.916671,
+      "depth": "depth/1305031246.916671.png"
+    },
+    {
+      "timestamp": 1305031247.029564,
+      "rgb": "rgb/1305031247.029564.png",
+      "depth_timestamp": 1305031247.01679,
+      "depth": "depth/1305031247.016790.png"
+    },
+    {
+      "timestamp": 1305031247.129694,
+      "rgb": "rgb/1305031247.129694.png",
+      "depth_timestamp": 1305031247.116213,
+      "depth": "depth/1305031247.116213.png"
+    },
+    {
+      "timestamp": 1305031247.229684,
+      "rgb": "rgb/1305031247.229684.png",
+      "depth_timestamp": 1305031247.216943,
+      "depth": "depth/1305031247.216943.png"
+    },
+    {
+      "timestamp": 1305031247.329729,
+      "rgb": "rgb/1305031247.329729.png",
+      "depth_timestamp": 1305031247.316643,
+      "depth": "depth/1305031247.316643.png"
+    },
+    {
+      "timestamp": 1305031247.429703,
+      "rgb": "rgb/1305031247.429703.png",
+      "depth_timestamp": 1305031247.416862,
+      "depth": "depth/1305031247.416862.png"
+    },
+    {
+      "timestamp": 1305031247.529619,
+      "rgb": "rgb/1305031247.529619.png",
+      "depth_timestamp": 1305031247.517846,
+      "depth": "depth/1305031247.517846.png"
+    },
+    {
+      "timestamp": 1305031247.629718,
+      "rgb": "rgb/1305031247.629718.png",
+      "depth_timestamp": 1305031247.61528,
+      "depth": "depth/1305031247.615280.png"
+    },
+    {
+      "timestamp": 1305031247.729684,
+      "rgb": "rgb/1305031247.729684.png",
+      "depth_timestamp": 1305031247.715961,
+      "depth": "depth/1305031247.715961.png"
+    },
+    {
+      "timestamp": 1305031247.829657,
+      "rgb": "rgb/1305031247.829657.png",
+      "depth_timestamp": 1305031247.813983,
+      "depth": "depth/1305031247.813983.png"
+    },
+    {
+      "timestamp": 1305031247.929807,
+      "rgb": "rgb/1305031247.929807.png",
+      "depth_timestamp": 1305031247.917332,
+      "depth": "depth/1305031247.917332.png"
+    },
+    {
+      "timestamp": 1305031248.029684,
+      "rgb": "rgb/1305031248.029684.png",
+      "depth_timestamp": 1305031248.018156,
+      "depth": "depth/1305031248.018156.png"
+    },
+    {
+      "timestamp": 1305031248.129858,
+      "rgb": "rgb/1305031248.129858.png",
+      "depth_timestamp": 1305031248.117579,
+      "depth": "depth/1305031248.117579.png"
+    },
+    {
+      "timestamp": 1305031248.22967,
+      "rgb": "rgb/1305031248.229670.png",
+      "depth_timestamp": 1305031248.216769,
+      "depth": "depth/1305031248.216769.png"
+    },
+    {
+      "timestamp": 1305031248.329688,
+      "rgb": "rgb/1305031248.329688.png",
+      "depth_timestamp": 1305031248.316181,
+      "depth": "depth/1305031248.316181.png"
+    },
+    {
+      "timestamp": 1305031248.42969,
+      "rgb": "rgb/1305031248.429690.png",
+      "depth_timestamp": 1305031248.415507,
+      "depth": "depth/1305031248.415507.png"
+    },
+    {
+      "timestamp": 1305031248.529678,
+      "rgb": "rgb/1305031248.529678.png",
+      "depth_timestamp": 1305031248.515431,
+      "depth": "depth/1305031248.515431.png"
+    },
+    {
+      "timestamp": 1305031248.629727,
+      "rgb": "rgb/1305031248.629727.png",
+      "depth_timestamp": 1305031248.618038,
+      "depth": "depth/1305031248.618038.png"
+    },
+    {
+      "timestamp": 1305031248.729769,
+      "rgb": "rgb/1305031248.729769.png",
+      "depth_timestamp": 1305031248.719923,
+      "depth": "depth/1305031248.719923.png"
+    },
+    {
+      "timestamp": 1305031248.829728,
+      "rgb": "rgb/1305031248.829728.png",
+      "depth_timestamp": 1305031248.818141,
+      "depth": "depth/1305031248.818141.png"
+    },
+    {
+      "timestamp": 1305031248.929766,
+      "rgb": "rgb/1305031248.929766.png",
+      "depth_timestamp": 1305031248.917882,
+      "depth": "depth/1305031248.917882.png"
+    },
+    {
+      "timestamp": 1305031249.029697,
+      "rgb": "rgb/1305031249.029697.png",
+      "depth_timestamp": 1305031249.016951,
+      "depth": "depth/1305031249.016951.png"
+    },
+    {
+      "timestamp": 1305031249.129781,
+      "rgb": "rgb/1305031249.129781.png",
+      "depth_timestamp": 1305031249.116884,
+      "depth": "depth/1305031249.116884.png"
+    },
+    {
+      "timestamp": 1305031249.229768,
+      "rgb": "rgb/1305031249.229768.png",
+      "depth_timestamp": 1305031249.216865,
+      "depth": "depth/1305031249.216865.png"
+    },
+    {
+      "timestamp": 1305031249.329679,
+      "rgb": "rgb/1305031249.329679.png",
+      "depth_timestamp": 1305031249.317434,
+      "depth": "depth/1305031249.317434.png"
+    },
+    {
+      "timestamp": 1305031249.429851,
+      "rgb": "rgb/1305031249.429851.png",
+      "depth_timestamp": 1305031249.417834,
+      "depth": "depth/1305031249.417834.png"
+    },
+    {
+      "timestamp": 1305031249.529692,
+      "rgb": "rgb/1305031249.529692.png",
+      "depth_timestamp": 1305031249.517734,
+      "depth": "depth/1305031249.517734.png"
+    },
+    {
+      "timestamp": 1305031249.62976,
+      "rgb": "rgb/1305031249.629760.png",
+      "depth_timestamp": 1305031249.618079,
+      "depth": "depth/1305031249.618079.png"
+    },
+    {
+      "timestamp": 1305031249.729969,
+      "rgb": "rgb/1305031249.729969.png",
+      "depth_timestamp": 1305031249.71779,
+      "depth": "depth/1305031249.717790.png"
+    },
+    {
+      "timestamp": 1305031249.829797,
+      "rgb": "rgb/1305031249.829797.png",
+      "depth_timestamp": 1305031249.818602,
+      "depth": "depth/1305031249.818602.png"
+    },
+    {
+      "timestamp": 1305031249.929754,
+      "rgb": "rgb/1305031249.929754.png",
+      "depth_timestamp": 1305031249.917065,
+      "depth": "depth/1305031249.917065.png"
+    },
+    {
+      "timestamp": 1305031250.030025,
+      "rgb": "rgb/1305031250.030025.png",
+      "depth_timestamp": 1305031250.01644,
+      "depth": "depth/1305031250.016440.png"
+    },
+    {
+      "timestamp": 1305031250.12978,
+      "rgb": "rgb/1305031250.129780.png",
+      "depth_timestamp": 1305031250.12085,
+      "depth": "depth/1305031250.120850.png"
+    },
+    {
+      "timestamp": 1305031250.22967,
+      "rgb": "rgb/1305031250.229670.png",
+      "depth_timestamp": 1305031250.221446,
+      "depth": "depth/1305031250.221446.png"
+    },
+    {
+      "timestamp": 1305031250.329709,
+      "rgb": "rgb/1305031250.329709.png",
+      "depth_timestamp": 1305031250.320862,
+      "depth": "depth/1305031250.320862.png"
+    },
+    {
+      "timestamp": 1305031250.429731,
+      "rgb": "rgb/1305031250.429731.png",
+      "depth_timestamp": 1305031250.421536,
+      "depth": "depth/1305031250.421536.png"
+    },
+    {
+      "timestamp": 1305031250.5297,
+      "rgb": "rgb/1305031250.529700.png",
+      "depth_timestamp": 1305031250.521538,
+      "depth": "depth/1305031250.521538.png"
+    },
+    {
+      "timestamp": 1305031250.629661,
+      "rgb": "rgb/1305031250.629661.png",
+      "depth_timestamp": 1305031250.621303,
+      "depth": "depth/1305031250.621303.png"
+    },
+    {
+      "timestamp": 1305031250.729747,
+      "rgb": "rgb/1305031250.729747.png",
+      "depth_timestamp": 1305031250.72164,
+      "depth": "depth/1305031250.721640.png"
+    },
+    {
+      "timestamp": 1305031250.829785,
+      "rgb": "rgb/1305031250.829785.png",
+      "depth_timestamp": 1305031250.821793,
+      "depth": "depth/1305031250.821793.png"
+    },
+    {
+      "timestamp": 1305031250.93012,
+      "rgb": "rgb/1305031250.930120.png",
+      "depth_timestamp": 1305031250.9218,
+      "depth": "depth/1305031250.921800.png"
+    },
+    {
+      "timestamp": 1305031251.029789,
+      "rgb": "rgb/1305031251.029789.png",
+      "depth_timestamp": 1305031251.021488,
+      "depth": "depth/1305031251.021488.png"
+    },
+    {
+      "timestamp": 1305031251.129731,
+      "rgb": "rgb/1305031251.129731.png",
+      "depth_timestamp": 1305031251.121445,
+      "depth": "depth/1305031251.121445.png"
+    },
+    {
+      "timestamp": 1305031251.229882,
+      "rgb": "rgb/1305031251.229882.png",
+      "depth_timestamp": 1305031251.220466,
+      "depth": "depth/1305031251.220466.png"
+    },
+    {
+      "timestamp": 1305031251.329608,
+      "rgb": "rgb/1305031251.329608.png",
+      "depth_timestamp": 1305031251.319004,
+      "depth": "depth/1305031251.319004.png"
+    },
+    {
+      "timestamp": 1305031251.429957,
+      "rgb": "rgb/1305031251.429957.png",
+      "depth_timestamp": 1305031251.42105,
+      "depth": "depth/1305031251.421050.png"
+    },
+    {
+      "timestamp": 1305031251.529827,
+      "rgb": "rgb/1305031251.529827.png",
+      "depth_timestamp": 1305031251.520773,
+      "depth": "depth/1305031251.520773.png"
+    },
+    {
+      "timestamp": 1305031251.629778,
+      "rgb": "rgb/1305031251.629778.png",
+      "depth_timestamp": 1305031251.620874,
+      "depth": "depth/1305031251.620874.png"
+    },
+    {
+      "timestamp": 1305031251.730175,
+      "rgb": "rgb/1305031251.730175.png",
+      "depth_timestamp": 1305031251.720461,
+      "depth": "depth/1305031251.720461.png"
+    },
+    {
+      "timestamp": 1305031251.829869,
+      "rgb": "rgb/1305031251.829869.png",
+      "depth_timestamp": 1305031251.820979,
+      "depth": "depth/1305031251.820979.png"
+    },
+    {
+      "timestamp": 1305031251.929898,
+      "rgb": "rgb/1305031251.929898.png",
+      "depth_timestamp": 1305031251.92193,
+      "depth": "depth/1305031251.921930.png"
+    },
+    {
+      "timestamp": 1305031252.029784,
+      "rgb": "rgb/1305031252.029784.png",
+      "depth_timestamp": 1305031252.02216,
+      "depth": "depth/1305031252.022160.png"
+    },
+    {
+      "timestamp": 1305031252.129719,
+      "rgb": "rgb/1305031252.129719.png",
+      "depth_timestamp": 1305031252.122152,
+      "depth": "depth/1305031252.122152.png"
+    },
+    {
+      "timestamp": 1305031252.229882,
+      "rgb": "rgb/1305031252.229882.png",
+      "depth_timestamp": 1305031252.222086,
+      "depth": "depth/1305031252.222086.png"
+    },
+    {
+      "timestamp": 1305031252.329954,
+      "rgb": "rgb/1305031252.329954.png",
+      "depth_timestamp": 1305031252.320609,
+      "depth": "depth/1305031252.320609.png"
+    },
+    {
+      "timestamp": 1305031252.429672,
+      "rgb": "rgb/1305031252.429672.png",
+      "depth_timestamp": 1305031252.421702,
+      "depth": "depth/1305031252.421702.png"
+    },
+    {
+      "timestamp": 1305031252.529692,
+      "rgb": "rgb/1305031252.529692.png",
+      "depth_timestamp": 1305031252.52217,
+      "depth": "depth/1305031252.522170.png"
+    },
+    {
+      "timestamp": 1305031252.629839,
+      "rgb": "rgb/1305031252.629839.png",
+      "depth_timestamp": 1305031252.622125,
+      "depth": "depth/1305031252.622125.png"
+    },
+    {
+      "timestamp": 1305031252.729811,
+      "rgb": "rgb/1305031252.729811.png",
+      "depth_timestamp": 1305031252.721654,
+      "depth": "depth/1305031252.721654.png"
+    },
+    {
+      "timestamp": 1305031252.831021,
+      "rgb": "rgb/1305031252.831021.png",
+      "depth_timestamp": 1305031252.822405,
+      "depth": "depth/1305031252.822405.png"
+    },
+    {
+      "timestamp": 1305031252.929687,
+      "rgb": "rgb/1305031252.929687.png",
+      "depth_timestamp": 1305031252.920672,
+      "depth": "depth/1305031252.920672.png"
+    },
+    {
+      "timestamp": 1305031253.029884,
+      "rgb": "rgb/1305031253.029884.png",
+      "depth_timestamp": 1305031253.019696,
+      "depth": "depth/1305031253.019696.png"
+    },
+    {
+      "timestamp": 1305031253.129728,
+      "rgb": "rgb/1305031253.129728.png",
+      "depth_timestamp": 1305031253.119724,
+      "depth": "depth/1305031253.119724.png"
+    },
+    {
+      "timestamp": 1305031253.229906,
+      "rgb": "rgb/1305031253.229906.png",
+      "depth_timestamp": 1305031253.218027,
+      "depth": "depth/1305031253.218027.png"
+    },
+    {
+      "timestamp": 1305031253.329972,
+      "rgb": "rgb/1305031253.329972.png",
+      "depth_timestamp": 1305031253.322007,
+      "depth": "depth/1305031253.322007.png"
+    },
+    {
+      "timestamp": 1305031253.429753,
+      "rgb": "rgb/1305031253.429753.png",
+      "depth_timestamp": 1305031253.421352,
+      "depth": "depth/1305031253.421352.png"
+    }
+  ],
+  "selected_files": [
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.429707.png",
+      "sha256": "189ef75df5389fd826169a6caafbf2922525aa882c3145929988083a80e78949"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.929706.png",
+      "sha256": "1b7e57e49d72b2e37165c14f32181d3bc9ec4fcb00d5ead79f32d6105cdacade"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.129925.png",
+      "sha256": "a9d40d2785aa7d5c9cc6659572c677f518a98e0e4606c4753001fb03a954af1e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.929656.png",
+      "sha256": "fc415e763c59074af65cccc874c3f4cc2c577e45bc83f785f38f1cab7d7c8c3b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.229670.png",
+      "sha256": "50a5fe1ed7719e9bc25284ff969787f74490731ba1b4e0c11c88c8d4a8fff26d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.329649.png",
+      "sha256": "2097fb881ba6627d8cede412c36830d0d0a42051c132521b93e1b63777094748"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.630013.png",
+      "sha256": "cfb68b6c0f66c94c4e0ce1312c2642696f0b0d47a5b7cddbe1fce37229e1ec3f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.229882.png",
+      "sha256": "9e08da7b5f9d8806bd1791610a5144fa4494afbe26da8c0c261984af1a5d039d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.925706.png",
+      "sha256": "195a9ee4aec4962549b7728f8b204b63b88dcba5a736513c39fdcdc27455a28d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.729791.png",
+      "sha256": "dc09474934f163d5d6aebf80ca84c81bb228c183aa021685bb9324b2317ef395"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.629610.png",
+      "sha256": "1f656c30105661af970e859c39cd07f69515ee08c9f0fbbeb495631cdab0b59e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.025786.png",
+      "sha256": "f6ba0a0b7e4d40d8a97b1050923bf793353de94752739ff022bf2e83e2c53bd0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.329662.png",
+      "sha256": "a606c62106cea4c0061aad03c153b8252ed7c9c93eeb46af3c54c115b3e583ca"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.825687.png",
+      "sha256": "a32a029e6ac2e3baac918eca7c97e475994bc0efa449f4000f115d67d1654ac9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.729969.png",
+      "sha256": "201535f7ce0c70900b59c62ff49516fdf72e9d3951b867e6675b3f4adeaa80aa"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.429703.png",
+      "sha256": "60f48f1ddae23c33886728eba16e1deb8222ca529b21ceb99a7eb5f9710177eb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.930120.png",
+      "sha256": "b806ed6f8cbc7d86ae9bf93a922cc09366c54efca1bf1f96e0b631c186573509"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.929807.png",
+      "sha256": "8a887b2cd2e3a02436f79aaf3702a87d25cfe857c8bc54946343b25573f4179c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.725575.png",
+      "sha256": "cd97a60ee422ed0f57631c2ee1644328d3fcfc1ff1dbb3f553accc203691adec"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.029789.png",
+      "sha256": "54c7858099f82c17487f20e785358315fbac223f00a4c83b00668600bee86bb2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.929837.png",
+      "sha256": "991a7b73e5bcf49ecb6e8888a72f07e16e1e43515b07fa12bac1536e6ac6e3a6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.629798.png",
+      "sha256": "07b58493ccaf3ba62b87a85c43a660d9a97649e8af813935b1b0a3acef017ae6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.229602.png",
+      "sha256": "0e2ef5a6a2da3a5068ddf996622f30d3a62c16c6d71bab8a1bcc9ce4b89e6499"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.929766.png",
+      "sha256": "eac88cbffeefd112fdc2525e65a0f892956eb9aab3b5b949a456f2f8c59c1962"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.429666.png",
+      "sha256": "8033c03b0dbdc45229f0ee080e104cf001a91e2d72d3012dd3e33bd7bf263cea"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.229830.png",
+      "sha256": "c3906a0b9aa94983ed0b0483022335a6210d880bf292c8e4e2f13292385cd81a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.831021.png",
+      "sha256": "3bbec30e2310fcc964e188a2245884df1d25e55b93ad8c35f382dca541945360"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.029784.png",
+      "sha256": "d0b46a5b6bb20815000503395e0b70367cbdfe7f5ee333347d892b6e97adf0ba"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.529678.png",
+      "sha256": "712c57202383d0c1faf244d98e07cf349d1862bc61e0a078283b65e58343efd0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.229882.png",
+      "sha256": "24eb20c11387efc9ce967a6ab9fb12347091abdbb044c1a264fdef874becae56"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.429782.png",
+      "sha256": "e416ee6efc5f0c7b22aa5b8d00e41cf16413e148ff77106985abe4459f3db734"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.625704.png",
+      "sha256": "9c83285d276fe2c9b0e52a61159e838e18e1c496bdd60a8294991f08376bfe37"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.329663.png",
+      "sha256": "95b2b4d1af13106bc8a11242dafb9d23da825665585ccf3259323ae88be767b4"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.725886.png",
+      "sha256": "f7523af6d7c126f8fdecf67f8d958957723918805fba42fe48fefd4cbcbbb66b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031253.329972.png",
+      "sha256": "246eeebf80242859d074cfacede991b9498dfd03732ad8bdce33484699479959"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.029697.png",
+      "sha256": "4391108125ea265043756bb54552760bfe34fdc38376e8f2aa59493b84dc0465"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.230012.png",
+      "sha256": "d04fabbf366b41dceb95644e863d114aebf2c0be31b1b8e6bc48ea026df56d75"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.629760.png",
+      "sha256": "fe606737155cd86ad0cfe8df2fb07ad895943a4c5ea826c40bb83af18ab60707"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.725671.png",
+      "sha256": "17244bf12aa9e015029e18b689c7ee08f7a06d58263392595e187e9c98a83ea4"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.329889.png",
+      "sha256": "995b06702f5e7d2cdd56d02c23b80a3c8d8f640ba3ed1da0b692357f39cd0dd8"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.829812.png",
+      "sha256": "f71d00339d7dcff784b23ccc8de268d66955ae3dd4b37c35608156aea9f69b37"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.529692.png",
+      "sha256": "11090ae1c9b1b1e258489c96ca417584a11ad95b31a712180b0077931ea4c73e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.029709.png",
+      "sha256": "ece2832177848aec8b133e27dbb931a68cfba6c23fe99667d65f04f5b6dcd698"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.329736.png",
+      "sha256": "fcd39998818a8082cb99181f59194e7183184dd290979d5c30fbbd4e9e02836b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.829705.png",
+      "sha256": "9356b93ed2afa787e65eb58980cf909f0845a000b54a6106e8b049abad024824"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.329688.png",
+      "sha256": "acb0a822d18579494e5af717fa6db7c163784416efa785690b3bbf98f8c6f117"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.529738.png",
+      "sha256": "25ccefcd8705341962f2fd0ebd9bc16b184d1883dda7dafbe3f37bfbec02de21"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031229.825613.png",
+      "sha256": "37743a310ba97b526a0e5d6ec255192b33bd857f15932f7e8f254470525bf8f3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.329685.png",
+      "sha256": "a3e4ce53395aadfc890a12b9792afb018d03c01b716fbf78d866e01d0a64d285"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.829869.png",
+      "sha256": "2486ce1ab57ad3613ca94e67fb676a1f9c7e875d4acb0ebc3f7e19852d7823a3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.129682.png",
+      "sha256": "0c67c2709ea1444555c079d13c0e271384fc4a8f795116c5d724c23acd0f4398"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.729661.png",
+      "sha256": "80d7a2b842aa873497a4c6738e833b3c6c3c5e7e16ef59c7d49197be7d120ef9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.429662.png",
+      "sha256": "380da316008d22fbce2de3b056ff356df6eff20dcfc39bbcfac1bc665d92f1b6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.229672.png",
+      "sha256": "ef14254f92230cd190ebde2702a7c6ca406d21c70f9b32cca127e93483e3cf73"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031253.229906.png",
+      "sha256": "5bf9bd3fbcf9d6be7624042eef7910364ff141c0a85a1428a5d12e3dfc06cbaf"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.129731.png",
+      "sha256": "9aff6e62816658b1d96e24d554514f9ab2b8a643612bdf0aa1adf1d42b0b7a3d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.829666.png",
+      "sha256": "780153687c2bb43c0e9d761b83187b94cb3c3c08ab3053ef575b9f2bcf990a53"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.029557.png",
+      "sha256": "85d4fae27e5872336cf50ded6e2ce9cddf296f3fef789d207c37ea902668cb2f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.829728.png",
+      "sha256": "600e82e954f108a475cc6b78b7cc4d3f7947e304c81904fcd4baefaf61076cf1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.229882.png",
+      "sha256": "aca2306e3f1a07cb141421d7d8d1cff048e2bb12b040aa69808d329ff0cd7b05"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.829663.png",
+      "sha256": "7a95014a31a1332f46b6c9f4f9608620053218bff1cb7480fa343e34666791c0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.829759.png",
+      "sha256": "c61928f131c69223b0b51bcde017c59eebdb71ad0ff656503573b3fb80249fc8"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.329803.png",
+      "sha256": "d66b381c12927d11680ca018aa1683bcff38906bd31b97523c9132ca7cd200f3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031253.029884.png",
+      "sha256": "825dc4b9c0c7b80241ebe36df245b09387286b266908567a28edfb5ccafac6f5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.929669.png",
+      "sha256": "ebc6694811e0a79bcb51a972edcd22bb0d9e38c38b739da2a2b16a0df83e6b5f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.629751.png",
+      "sha256": "9f301cfffdab1c9850c7916345c66b13e82195e02666994c90670b19e6424035"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031253.129728.png",
+      "sha256": "f7525e919afe9c781ddccd33a60b47577d19f9f6989351cc01365808bd1747a1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.429703.png",
+      "sha256": "3bef81750eba15f9c94d8140ac7b5e44e84e812202cfe1086e7b048b7ef3b28f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031253.429753.png",
+      "sha256": "bcf246bd5f81757a6cfe3c1ae905af76154248e8f7a316e1379146d7c25bc983"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.729811.png",
+      "sha256": "a00d3c8ebb7187fdaa8728e2a1f62b40f4f2e550ed8e3d966c10387bb2bac669"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.429793.png",
+      "sha256": "2ea94569a3dcd98713711a6da5a1bb59029d6802345d346f08e7ec34a2d71505"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031229.628753.png",
+      "sha256": "0a837e18e4a97ec19c31572583e929bc38acfa1dca2a7452beedf295eeaa0895"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.029623.png",
+      "sha256": "42a286614c7e1157eaac6c1432e2fb0f1a690fdc8012a4b022e0920876a06845"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.729633.png",
+      "sha256": "d97f4a7f3ce4dae2c279862d9c588d86cde55209f1b092c9a96d4c3b1bbf50e9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.029564.png",
+      "sha256": "8ad16a3ccf2ac1d4629b5441bd3d06de2dbecbe450636abb04b2b9bd5101c33d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.829769.png",
+      "sha256": "c16a390619111244c2b35a81f1fbb922d766cb3d900a872827cad9dbea8c73be"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.329654.png",
+      "sha256": "094207b49550d41889909118fc2e980d093873515a92bace33a227b9ed58e8ba"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.025790.png",
+      "sha256": "5f720f6f391b11623123c7f295d5ad4a6503cdfb564a4983a9ff909f62ce48b8"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.629727.png",
+      "sha256": "6c5c7703b139b393528454fa64901a8fa6ae06b359a86b5fde2f2f751f1fc73a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.325685.png",
+      "sha256": "cd23bd292be8e019580c4c2bfb33f6e29601652d8575d02e4c6638f38251cdbb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.329731.png",
+      "sha256": "1feb2564314d145db578ccdda19374abd97049bdb732012222c52d2287f50d56"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031229.729064.png",
+      "sha256": "e9e171258f9ae4918fbc509f64861157738c59c50af86a493b09044ff632676d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.729764.png",
+      "sha256": "008e408aa1dd0bb0336336bdc7e63f03e106f690d3d62ffe054c5f1c71367b0b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.025746.png",
+      "sha256": "e86380d4a31d05dbb8d9fdbe352ebe6daf3809c06e575c539f0ae5f15517d7dd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031229.528748.png",
+      "sha256": "c81ead638fed513b4a1b5952d9565da43e96394bb7016670c355cc25f4473412"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.225763.png",
+      "sha256": "51cb4c9e86727988e93a8b8febef5fd6dd77ac645227c8124375ec8e7a395510"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.329670.png",
+      "sha256": "8b643afdef69cfe01e1f332a8e5087f522b08b23064d78d2cee4e00a8d858a2e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.429654.png",
+      "sha256": "06ecb7b4eb3e454567cbaa5088000f9328e26abfbb21c14ae656649d1ba1f435"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.129747.png",
+      "sha256": "aae3f187f6940b24fda95e20db84d6d42f0f055d447bafae67351e12ecfed60c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.829797.png",
+      "sha256": "ccce8a9e27f581356bf75bc31f964973bebad0342b6a3656b405a3e43bc847a1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.729825.png",
+      "sha256": "3b30b2a9157308ece91a21fc11fe1b3e3a0e7f347c4304332ae1b1fc25605846"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.829779.png",
+      "sha256": "ad4d162ba4ca84826e8d58fd1158b12adb5710ff7db7587d52c492624fa0c960"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.529700.png",
+      "sha256": "42c592723e410b3be2023c383b52d7a8b9bccbf8410b9a7fa52b2a70c09d7d9f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.129580.png",
+      "sha256": "2f6c4b22a2a712535bddf4e9089c3603d6f21371bc73caa2933441b395a24e98"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.929673.png",
+      "sha256": "eb646bd2e9f3b832967ee2ccfe113a276ae150cbc05f7e124fb39b6058506a1f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.129780.png",
+      "sha256": "787741df837649469a777fbec1a1073f94b5d9dbb95ce16bbb4bb5556bfb9ace"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.229668.png",
+      "sha256": "4ea09560139f8526c6e26f40d932aab4487b5979b8fce2f8f4c1fb19890bb100"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.425688.png",
+      "sha256": "9d48c1c6af784aac22e7051f9b5e2cfd0b643e8eec631b78db165c4ba6521cba"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.529735.png",
+      "sha256": "9055550b8ad559f853a09b095b99792597014f72db489ae9c5b645ffaf1458fc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.325619.png",
+      "sha256": "49e0e2e1bb80a77511a8ae3b5500c2d81ef41cd2b7469bc6957e837b337e3159"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.029623.png",
+      "sha256": "9df5edf44c2fdc2fdb46761e8d117c0d32f6443bb1a9c2ad04b113feb0e7d5aa"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.425708.png",
+      "sha256": "52ec9501b7a42bd6653bca1226c88cef9af6178ed45bc1c7a5367419a17cde87"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.429731.png",
+      "sha256": "6e0bb4ab3553a4ded20da5184e968d480862a7816d36ebd40336e10bdec79efd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.529695.png",
+      "sha256": "8d583807deee5af5da673c27c3d777446ae60366dad3fb8d2d95ef7ba3c6924c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.629705.png",
+      "sha256": "87c292ee2f937c66c6265fe3d14cdd8898990c7f14f561230099dbc89f619760"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.629642.png",
+      "sha256": "c79ebee6c1627e79da7ae18c50976dcaac3bf678e7018af4b413f761ec1078c6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.429957.png",
+      "sha256": "8ec8812a2920f1ffb6b5cab0541ce5ca94ac2cdf3ed6b9ac00f11164a2e685bb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.229768.png",
+      "sha256": "25d1aa4d95b6c044b803c4316c78dba0d55897119f61529d8340e8850ff05777"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.229635.png",
+      "sha256": "32d83f8969ea394caa881668fafaa64d953d6031454ee5d71dbb93adb81f5ae4"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.729700.png",
+      "sha256": "619a151c3a85e6a9138b45da8c7c6f8084317b1afc6c0915a85c2d4d3dd177e5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.129662.png",
+      "sha256": "92ad72df278fe64030747dc0e04063cd462f614f15a38c85e3029594e5b61605"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.129679.png",
+      "sha256": "4ed9586b23035872147b0c7192ac4437640895a62ab1f90d6a0c9cc4fd71b025"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.025653.png",
+      "sha256": "9063adaed98f9985bd3fa1cd15a2b94f83e5dfd2e11341f0daf4366412885fc9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.225683.png",
+      "sha256": "0fd9b7a42a4a6fa21367fda9d8bc227ab04f2da9f7bd028c7cfecc7637edd6b8"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.529619.png",
+      "sha256": "805f6b1663db39e71442da02ca5e5adbcb33b4ac3d219fd5091158e2a5e4c547"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.929754.png",
+      "sha256": "db9840d833cc5cc1153fa2060a1a19968ce33ef6ac0a41aa3ca1e279e10c613d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.129774.png",
+      "sha256": "456f18739458c3cd7c26a267a13c0e351a18fe747d88e54d00141b6db2daa228"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.529710.png",
+      "sha256": "c931c30406cfe6b5fca8893547215cbb125588865338d239882d88636b309329"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.529690.png",
+      "sha256": "74ba585fa4ba51f7d2e5e563714209583edc7e097f15ac29db133b2006a68d47"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.429744.png",
+      "sha256": "6bad1f3abd850e17b21c1c852e611ffc952f9af2112bc03f5f032dad735bda1c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.629723.png",
+      "sha256": "4161a1a7db6816e118d6cb157e5f7f8e534feda0bde100ee40c798d9c794d37a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.029664.png",
+      "sha256": "ba369df8c807a6aab1f2681f2dace598f5a3941848548c2d1d05c88ec5d21e28"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.529827.png",
+      "sha256": "5434d193d7048ef8cfc8e40f9020ba33f6fbdc526d60decda991aaed2f9576f5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.325741.png",
+      "sha256": "8ef09c70b986d8d4ffcbce37328d4169e0a0eeb2ba744cbef46e646ea21636b3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.925860.png",
+      "sha256": "22f41c17fd2d80a6e43924ac7fd764f4490e447d10cc297b1b96531a3a3cff63"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.129858.png",
+      "sha256": "9bd7e8e7cc12783da648f379e53615f6d1ca7b2d7caaea6ee9d7b18e078c2f26"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.429672.png",
+      "sha256": "00adbd998cf8920d4acb6fd33a5a1518c809a020c78383b2d6e49c326efd0a53"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.629753.png",
+      "sha256": "5adaa1c38e12f50dd1e13879557efc0bae009ac5a7325385f1e75969db62f3f5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.825767.png",
+      "sha256": "bfafc6a7083f939442dcc6efe15e2bc450342fb4fae444cf07ec39da24c6a4a7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.125728.png",
+      "sha256": "0288b6c13ea09592c6619e634b8fd94ab09ce0fa9cda6c40652188fd063a4f39"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.129719.png",
+      "sha256": "18633fd98b4f25f65c9a4041e5cb654a4f772a9d21d975efb6cb5e823ec591ce"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.630105.png",
+      "sha256": "5d08545b0a49f4ffbeef2d9494b32a73ae9b8d213996f60d19a8a39bf8f1ac6f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.525755.png",
+      "sha256": "9c65e46fda067ae74060fb8569b9ea66698c80c48289e85d8b376b65f593fd43"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.929687.png",
+      "sha256": "c3db0577c02f598978c977b6d23fa9f95650cd44262bd91e617543d86d64a6f8"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.229684.png",
+      "sha256": "eb84a3240ef1ae7b8528c42be7fe80bcf4f4a63459481d0a6ef3aff8c0807b06"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.429851.png",
+      "sha256": "348fda6958b329bc553e95067a56068746927a83814e87153297e1dacb96d32c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.029652.png",
+      "sha256": "adf24aa1348a8da2f0366e8add0f624df5fb5aec9423f552cb03d73de014a7ba"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.129660.png",
+      "sha256": "da7eaf74bbe35cfeb770d3ee6a85d937f7c4a0a06f7db8fd3f02446e36a00190"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031229.926248.png",
+      "sha256": "74ccd9b741703247a9fa2dba72e29014bff8d31b6124038e78a0003a799983d5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.629839.png",
+      "sha256": "1ef360756ba3e0cf6754a635279d72930b8cc867b73f52798df1c826a27d465b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.329910.png",
+      "sha256": "90253e67701ba3b165e32fae363069537cfcce573f06ff7b77cb2f85604f1258"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.929677.png",
+      "sha256": "d8c92b330b2f9e21bf0cafa574315e3cabd222d777b04b4ad16c5bbca552ade9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.029756.png",
+      "sha256": "1f941cb270e5967a1de0c3f76d900e480b745ab88d887a8a7afd3eb78f0338cc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.729747.png",
+      "sha256": "78a46a1326ed48811e31785586c3d8fc1685f1a2dcd45a7024ee1afe657da867"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.029701.png",
+      "sha256": "c6621261feb935df89109823b07db9b2478ea03056a290ee7b726afb7cfedede"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.730175.png",
+      "sha256": "7204e27ad5146c4185b0f3568f9419fbc599f9c058c06ecb7d5c2350cae5873d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.929719.png",
+      "sha256": "acb39db0219267d8032ab4e200432436508c1685ab71069c19fe08803a41cc40"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.829730.png",
+      "sha256": "19525e1abdca31ab8a92a577a3a3e6f6600d4d2f6ce0e8fb5d33aef40424067b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.725876.png",
+      "sha256": "320e2eb5ae722c468cbb83f089a067f1128bdde58061a97c674908ecd2b91f08"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.029670.png",
+      "sha256": "cfe378b0f81fc16056c9cfdcbba285658468bcb916f9ce920fd019c9fe18d1d6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.429673.png",
+      "sha256": "02d2403a52532ae4c0bca995de898d234d4ccfc51f8c29803f8bc23104cc89a1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.129606.png",
+      "sha256": "e8f41e75bf9116a7c7819e25d619bfd98c1cdfb58012b2aaab91cf6e6d3963d7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.129665.png",
+      "sha256": "217c6e880a5a64ef13a02525cc246e8edd82ebe8200aebcc4430f1a3d7b65c65"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.525781.png",
+      "sha256": "cba31524bb277135e5e35bae28d4d6b0088ca79b78f01327c7c95269c8a66ef7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.929898.png",
+      "sha256": "67796cf0ff7731a30f5a65bd1150a374eb584608ad96947d88ad0b9ec0010628"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.029991.png",
+      "sha256": "4620a0433b82290ee1d594d05ea1cfd928a21ac5fda2820f4ce8681ebdbd7a0c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.229721.png",
+      "sha256": "30f2a016aadd7b527d3f628ff9425d45314a04d3962cef48c2e5095c79b21de3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.629778.png",
+      "sha256": "0f652e77b7cc1d773d4fc4f9f144dadf187a103762ad8962227a285b03ba9b18"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.229716.png",
+      "sha256": "ba72057c9e2ad527cd7add25c8808738fbdd1b7a6a15b9478cd0966b67781ac9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.729752.png",
+      "sha256": "f711edaddb1ca73ca321505b638a378b7c5e555a04fd0655d6c877f24874136a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.029714.png",
+      "sha256": "4171864249aa8314b1deaea80d6241a9a7df2693ad7035188b3e0ad830d4d5c3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.229746.png",
+      "sha256": "d022b9f9b4fcd450d455a26e11ef0ffd10bd674ab0e50df874cdf8ce78fba843"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.229670.png",
+      "sha256": "e508c15bd9d31b9ab7e388f067e014e1fe955fdc930859a19b3417f5b73b6eb3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.329672.png",
+      "sha256": "2420bea4bb982c457cc5f77162af5ae745fa34d19c9d40e6feec6bf123919ac2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.925756.png",
+      "sha256": "5ff66cfb922731b8a81ef25bd5608563c6cb49fd2d4c0e731717632895dd9f50"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.829666.png",
+      "sha256": "471ebd81189b1f92abd46a2d856ce941dd39fa802fffa17a685dd089dfc1abde"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.529645.png",
+      "sha256": "76abbae3f8ec7f52a76382c5aed560fbc8c993d40a853c7d11d9020641e5f972"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.529672.png",
+      "sha256": "13fab11c33d69e4b1a8cb4c13e950adfe6960fddde426cedf6be116d791dc8d5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031236.729693.png",
+      "sha256": "159693cc9d2cc57adbbbf4073fb2b895e4620788e3865d12ac2021bdccfa90dd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.629718.png",
+      "sha256": "04f5f1ff4c5118b722f8da70720f43a4a33b42eb14e49aa4d127591feea2ad89"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.629640.png",
+      "sha256": "9c659ac6f930645ac4bcbd76b4b92e55ed75d488cfc39c632e4dfcc19da2ca1c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.629661.png",
+      "sha256": "aca973a7606ea55d13a7733126732da0d16be6087f677ac50896c30c852110fe"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.829772.png",
+      "sha256": "af4e7fc56c75cd8f79778f0475c1b0633ae31fdeafa661cb700a8e9a0d7cda83"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.929627.png",
+      "sha256": "a9c24efe0b4332c8a71f6716ee9c5541191218f930bf5296e115a7094c4a24e6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.729729.png",
+      "sha256": "1fd7b1e56e3a0143eda242870d3a4c9c1421940e8d855dc98a79b068e365129c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.229691.png",
+      "sha256": "6ab367b058347618ebc62f9dfbc60bdbfb05025a3c9b535a8f58c37f32e7dfe2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.429690.png",
+      "sha256": "48c72932c30682062e8d3b65410f18895ecf1e54532c370ddce9f1a8e53b446f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.029684.png",
+      "sha256": "32f13c134d8f689a32d11e1e0172c090e8a3fe53a2f2691b2c1f4348200eef72"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.529685.png",
+      "sha256": "984d206791d96deb9833f23c6889526e60aacb1a6ea866ce387aa1c182411da6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.425721.png",
+      "sha256": "8ff8eb5fd212787cf599aa019c076e529573dc8aaffd8c9a038dcbc208fab08a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.729684.png",
+      "sha256": "19d45b3f2e3caff9dc9a797c659d36c8e651a1172d6f7d2bdf68691585b98e1e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.425670.png",
+      "sha256": "10b95dfc9702a91613d6196246e60af3f1cf7e79efde51790f7c2c436bc30197"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.329709.png",
+      "sha256": "e449d06ab48209c0523eb2268d9e3d10d455aa30631a783eb74a5ab0d219dfd1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.825686.png",
+      "sha256": "49289a7a3ccdb60e68611fff5f105db8f278de3b849b3577e3e4f00767742176"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.125846.png",
+      "sha256": "67c494d0b59ab93b2499542904478a22b48651dd01d63472eb5e93c34f916853"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.829620.png",
+      "sha256": "00e7daafd45e6eb0d6c9325755dd71431fa58c2dfe8910afbbe8a471e7bed14a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.829657.png",
+      "sha256": "33aa0fd2a412dec4de613b2dde3cfb140b06ab57d30c2d440afada4a6a40023b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.129694.png",
+      "sha256": "b84ce0aefdd5e0b8f4c0326ba7f9aa5ac6b71c42404dd9d64f4ee33e00efbb43"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031231.225711.png",
+      "sha256": "004e7c2399905f528a6470f979f8f0ea7a327cc524cd2183e620452c80fbbd4c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.229637.png",
+      "sha256": "66f5c54a97e945e8a20f8c348b48c6b502abf2adca4d056169483683f48d02c4"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.325798.png",
+      "sha256": "3745a1921d8aa5fe6023ba95405e2d6ed434b9d06c1690ad85fa7f1c3b6c8348"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.729894.png",
+      "sha256": "0b91dbe5df0d7cb07d6d442b6bca3bc28ad9b6b17968a82de4553fd1ec05220b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031234.929666.png",
+      "sha256": "fca4aa0927250bddda8c32fbbd00c2deda55d1637ffa315b49e0399a349e8109"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.329705.png",
+      "sha256": "88eb726b572f12c5096d9e3d92e26009dfa7d9b1a5bc1b12d4ba8f5d45a85f11"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.829660.png",
+      "sha256": "af9e48ce6c91a7442bab647038c82da44ee2561f494f251dd4678d90dd2f8116"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031238.529670.png",
+      "sha256": "e094c0b5bd7503f03b25d9cdcb9613cea0caef19d81a7993477f42c6f2004b73"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.429711.png",
+      "sha256": "92328b97f46fa55c2753419a31a9c177fd1fd48a354c02ed82af450503b8ff01"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.129919.png",
+      "sha256": "171d530f12ec48c78e5eded7c5b89e6d20a47b38efb123c60ef939e655c5785c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.529705.png",
+      "sha256": "409f0a63ccf9df127384603a436bdb50fa7495b303bb6e577efc53c20724c88a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.030025.png",
+      "sha256": "d9512e4a2734e8a9f5311fd3c287270c0b9682a11146a41622db6f3a29c7071e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.229684.png",
+      "sha256": "19657743b58d84083881c70f7470736c3c4df89f8242689b2bb7acfd4e9fb1dc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.329954.png",
+      "sha256": "ae290bb0adb65669e2108bdefe397f738d1c53ed8797babda24d86f77653623b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.329679.png",
+      "sha256": "e6914fffbed722bbbaa82b8f105633ea67be4d511428288b2f6c1a73b825cd57"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.929681.png",
+      "sha256": "b3632b96024b76d0fe6cf60642f198ea81fe5e6cd77a872746e8cc0f1acaff18"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031252.529692.png",
+      "sha256": "e0aad49fa44dd6116b91dbc98d6cfeae246b9ba79a5a1450bda729d02535fbb3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.529758.png",
+      "sha256": "a4f20dd041a2d81685c13360fe0266e83ca9ccfa4beb1ab4eb230a8dfad21872"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.429740.png",
+      "sha256": "c5c51188b650f75b4302198b4cd16ab65f985fa4a7e18c0cddd9a856d667a021"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.626028.png",
+      "sha256": "5b0bb3e8e0dab7f18ec4066fb179222db4b3de6cacb0d28c7eea6594a1be3c2d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.129761.png",
+      "sha256": "f82e3794d755f4037d06b3df7b9b10b54654baca19dec1762e7f65f7a08847e1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031251.329608.png",
+      "sha256": "60c8508b887108c6117fa2a3aa4afb4659f6833e1a09acaeb2a5dece845ae8bd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.229661.png",
+      "sha256": "06552241c412464759c231f8562c0f8b28679a52d799ca7aed53752f19a4b969"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031237.929849.png",
+      "sha256": "e7de56b4e48897598091d4bad572c71bd76ae4e483eef260b4543533584a81c0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031235.929664.png",
+      "sha256": "51765aef4218661dcfdd66765d0d016ec16b5e73b3086e18e84d417c44c1a07b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.129686.png",
+      "sha256": "93b99b22634d361e98a264cac89a49f1fe7d097a1977d2e62d49f39835a44443"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.925841.png",
+      "sha256": "66aba964bcce4c1b35d1b02844e821197a8a17d7191bb47ba61f59ae5ae80b6b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.625707.png",
+      "sha256": "a1cc357cf117a3b06a098bed26b067bf08e1420a31de443e68c1d995a0296e14"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.029620.png",
+      "sha256": "c7fddb1ae9d693a4bd1499eae7db1ddc9c1f0009124fc8f6747162e7a5230ddb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031240.631058.png",
+      "sha256": "e13a2899e6a43a99ef47745307fca5fd5f1bf15bbc9c68c6851bd7ac9bd04e6f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031248.729769.png",
+      "sha256": "b2edbfee08ec6c8d9440fd293587cee23fe560788c1c735297ce4d6eb521c4cf"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.529729.png",
+      "sha256": "9abf5dcab49f1d9e87e9004a5afb4543eba52a1dca31cf39449855d80ccf9b0e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.129738.png",
+      "sha256": "62694ad05e036d3f7c9b4ace04d59bf000f1d43c5640a4a148a509c48f4ddcdd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031250.829785.png",
+      "sha256": "5bddc4d860ab25b9988be0ccf13c06b0f48bf4a5593c56ddc6a8139f4c065ce5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031242.629711.png",
+      "sha256": "4456a0c2ddeabdffafa80c4f574a94031143a09453ea3152165f74e17faf0667"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031233.525708.png",
+      "sha256": "753538ad0861330829b1c821b38ea4658d97ce7a3c75e0e6cd5c0977ba0ba429"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.825729.png",
+      "sha256": "08148c9b26a987c0ed87f1eb6a4a3293bca934da1d1abbeaca3d82702d2f8cb7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.129781.png",
+      "sha256": "6912778f87cb94d64c2ee8159083fd5d205ecb3c8315aef3f790a852314fe4ea"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.429674.png",
+      "sha256": "8ec67125aee8bd1532d8225633b70bdbabb1ed80b8d5b41aa1db72bb2cdddb18"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031244.729757.png",
+      "sha256": "842beca421937085064cd1c903089935ec2de32940d371c2d14e1bd5d86a12d7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.429669.png",
+      "sha256": "c8af08a84da66454a43dd7e8609bc685b89a29b114dfc54f9a0f8b03c013e7fd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.529662.png",
+      "sha256": "794e330acd1a1ae1c5a4ba3ec76f29c4ce976dbf46421df2ce90a6b021dd42ca"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031246.829699.png",
+      "sha256": "6c729649af62a443f8dfa8e608d0e4509294c8970a697144a32029a7e3adc6a3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.125662.png",
+      "sha256": "35f1cca919037d3a19b5f792ecd778626535c372a2069c1180ecd29a28c47122"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031239.029670.png",
+      "sha256": "537cab1df2acb2eaa4d14325dcefaf977f04cf729145dd7bf2a55dbe3f391700"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031243.729676.png",
+      "sha256": "3f5572444abb18a4cd482f1da1a5ac73a413344927ed8cf727130aa6ef584eba"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031245.729697.png",
+      "sha256": "829fbd6b428f095dc525ff80d00d779067aacf3f6a18aeb7edb53654bb3561a3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031241.929686.png",
+      "sha256": "ed3405e2df38ce966474f154cff8e3df735ae3c60d32b9404844ad9f9cb95c58"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031230.526720.png",
+      "sha256": "4a17a0bc137d22a39c38692183c8779c5d90e704bb317b9ec88ce9daaabe02da"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031232.625783.png",
+      "sha256": "194658ee76b5a09eb066bb78ddc14d8af62ab82e73521dd8045f519edfcd725d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031247.329729.png",
+      "sha256": "d455c3805874d8fc30fb1b33a8ce130944eb6aa35a30e5b72cc717b78ce046ff"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/rgb/1305031249.629760.png",
+      "sha256": "84b4a8fc7a7cbed7943fdf0e8ff6051cc31d547357135042ae7c660acc6bd820"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.241710.png",
+      "sha256": "7122f0e4b4eab45114991a77f9ea9202a5d0b3f26632cfee7a7a366a1bf2facd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.316643.png",
+      "sha256": "529903da13bf88cf1e3176ab119d313c7c74d45b8f99bd957441d0dac54b5ae7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.320609.png",
+      "sha256": "5fecdfc3db211777d58a06a3073d21d160a8e99a341d0a5fdec484284a12dfe6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.629427.png",
+      "sha256": "d983bc437723bbda1115cd848cedeaf886d51979796c32ff986d3357313e2500"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.220466.png",
+      "sha256": "090983ca2caa38115225f59e804f050cba2574f1c8c5e0c3eb41a2ff3c797943"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.833831.png",
+      "sha256": "b289f4459613ed59128ae1a75ceb94f6717ab80800ecf0ff195fd0f7c4469fca"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.521538.png",
+      "sha256": "4d50d7affa8446244bec7be3fede102bcf6bd32aceffa001843242da70d63316"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.018156.png",
+      "sha256": "0f10fa64e4e4a04b9b1cdad82f22cbe9cd7524ae34531767acd35599b7210ce6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.732798.png",
+      "sha256": "cf3c685c1e092fc515a5970e4cc76b3430ec54beae111a331c9e9ad244b06a68"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.214094.png",
+      "sha256": "6e77994bc50862c0ae5efd15c0adbfcaee36d384261244b4ffe1a98d6a44634b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.821793.png",
+      "sha256": "fb5eb3250abd4e977afd245aa479a13d1bf0c78a139931f8e77084ebc5ad2332"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.938161.png",
+      "sha256": "641bee7d5599a53bdcced0d767ab32dd9b71a3ee2c831d5a83b663b2a3ec7dda"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.745258.png",
+      "sha256": "0c2074495427038e63239390f1b40adb9e4885205e6adc6881b8f838751150b9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.516395.png",
+      "sha256": "be5e77279126bfa5e716bb442f46fb45957a64c6d9009e5644c4943426c2cf58"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.933046.png",
+      "sha256": "a9014e0d54c90305cd15a4f629d95443dad98a723b302b705338ede3d621ff83"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.615280.png",
+      "sha256": "90a4ff19753e4937eb1e6c425438fd2342372fca36615e0fe0484c8b07da1d21"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.021488.png",
+      "sha256": "e80acdfde58d6bd3b865eef951386c7c4bf3ad22d19baaa83899dc9263cb7038"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.916671.png",
+      "sha256": "73eb9fd92e96862322aa14d1b24e836d4489649d9e88de2aefbd14ac4f32f335"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.141779.png",
+      "sha256": "363f775f85b0fd481991e56f1a03c70036b9fb4d5ce3d3a59a4b02711f1f9501"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.240147.png",
+      "sha256": "f32de212ffc2d6200a219a03707a1b63b75b36672b45731a7adf70f9b01d6221"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.938233.png",
+      "sha256": "00c777834ba51d357727db7cbf7d7c06b42b93cbaada5079dbf15e63db31346c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.622125.png",
+      "sha256": "4e9ed6e894b3f4f2110c3106121109c1c1a2346c684b76a4bd0880de64c91833"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.335112.png",
+      "sha256": "56955c34f0b07306d7e0e1474acb92c9b65c21df8fbf8bfb3b8d68169a77c9c7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.837808.png",
+      "sha256": "0112baec4bb11deadf1c1d5d93bbae3887f62001b2f11e2f939065248bcf1ae8"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.921930.png",
+      "sha256": "4ef9f001796084dbc01f21f1a35d738b997345568d6f88511f05e1f073052fd1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.237569.png",
+      "sha256": "956897bc8025a6b15d0e68de68d21a034b5cde658fb7f4a9b955fd6b05cc4fd4"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.016790.png",
+      "sha256": "c8418a3554b0e863a35a38f6a43f03270b3a64d8031271c823cb0611d15dfcc0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.731201.png",
+      "sha256": "c2d32351d84aba53bf60a843f3190b3ec97082bf2b6f4870d24d415e08c86079"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.246969.png",
+      "sha256": "dee0f09ad54e73b75ff52cb78fc1bcda5b3baffb5a1a3e8bfcac0ebf4dfb6dd0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031229.926255.png",
+      "sha256": "a5ebaecfd3875b681528ca814c991002d564370888626dbe99f7fc4c9053d578"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.415507.png",
+      "sha256": "3e069246c42858035e5eff7e66645d9d5eddea62b7ac505c17a22821232f66d2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.543802.png",
+      "sha256": "ced38afbe5dac37139747d269e4b299ba92f6d88e5708dc7182bf59ed8da454c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.638401.png",
+      "sha256": "b893300208e4cd16dd48afdcec9c609612db548c975cf47074e4c45b2df87a05"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.637855.png",
+      "sha256": "0ceec535aa96368efe27952ea65a30a45889b32c7f85e2d40fdfcbd6104eef2c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.038048.png",
+      "sha256": "158934d75f672a8f1c194440a37e9176b7c1c757b2e819a9fcda7ed76660ec22"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.413974.png",
+      "sha256": "ac4f3b4697744717856238ad46fe04491821e27a13891ffc6e3a79e3fc411cda"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.014166.png",
+      "sha256": "cf9b3598cc8ee4a82ff5197941a23efe07fe40aa53a7c594358266822bc7d01d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031253.421352.png",
+      "sha256": "9e9434d04e38a65f7b43953cbc437adb41394d4261e60d8d813ef6b3b180245f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.934437.png",
+      "sha256": "5fb217299db7c9588920e9f739f2e3089f196126ca200f400c89e8fece676caa"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.436814.png",
+      "sha256": "2cb26ac63e4530e10de17b25a1bd2be7c00677d406cc3bcb759b18f797ad2ab1"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.917882.png",
+      "sha256": "a10028d3d7cb27a11a32a74b5a5410f6a9fc00b43a0cf0f1e5b33c3c9a717776"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.639823.png",
+      "sha256": "d9c9f76af4716a3d841459f63fa7455bfef4f883906b452e7a36d204b5342e5d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.839289.png",
+      "sha256": "a6e1fb2f57ceb0599ba382462dcc267fbe4e62db50d548dbf3ce535f1efbb79d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.517734.png",
+      "sha256": "05a6a0ab3c9706d0c21e5c90bb278a945abf9b5f510bcfe2682b2153f44095e9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.014055.png",
+      "sha256": "a6f216c79f84ff552a5d3e877841f76b7e9e5b3a2a70e2ddf8097bd218d8cf2b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.838812.png",
+      "sha256": "44a0de313c975a850d0ec7fb64829452a7a62f37ae3fbb84f104b8be678f31d3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.040148.png",
+      "sha256": "4ef3f4390b63aa90de7d386a1babaaa80a8a04eaa7c69ae81a1454afd7ca250c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.917065.png",
+      "sha256": "ace48a47f64e1be53cc29c46bc52c8601f4fefd1695b38e931d963a7d6ef5999"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031229.729077.png",
+      "sha256": "c94b62a94c5384d3b6df3f7267be99e0729a9d5d903b717471fbffd54aead1aa"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.421702.png",
+      "sha256": "ce2e6d7614fde5393d2f3e9f6c4aa553d0aac4949093c4705a77294e49cc955a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.618038.png",
+      "sha256": "594ee5176a53189a4364bbf3ffb6b51ec2f1f08e7230efe0d7293390b1fb4185"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.342476.png",
+      "sha256": "3c7ceb523dd993b65e86a2caad1eedf3a377bc945631736976c478e57d65fbfb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.443424.png",
+      "sha256": "304374ea805f9c499e6bc3536e998ce0f84107a6589b04c5f2ca917c39cb95ef"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.332530.png",
+      "sha256": "25c5b00f214a46058e7517d4dadd437a581489836f6da36554cf8d979061086f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031229.528784.png",
+      "sha256": "0b149c7f204d00a04a11135c18ac01f3f26cdcececf56dc317f7c237e50f777c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.037024.png",
+      "sha256": "f927b39d0a51f5b3d3d78e405ceab3360d24bf8a6f70b218c4dbf0d1662106b7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.039972.png",
+      "sha256": "04eb33a5b1e4de05e5d3ddc9670c0d464e426b9509607b8e480aa4d2e7d81ecc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.132892.png",
+      "sha256": "fe3ca04db8cfb3807d5e0cced1a9c6f440349183bd7e4a48e6ef787b4ac22675"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.234468.png",
+      "sha256": "ccaf365a4dc806ec537fdaf6dd39fe6364cfc5f54a831c8e63ad7853b9854ee7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.614055.png",
+      "sha256": "88db61c5f06175de3bcc28dd38f97d9696b7d3e89cdc6a95eda5b1bdee902890"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.415637.png",
+      "sha256": "76fcf26a61bca7f6b004cf08005fb9569a84f5ebb77d8caeef3b62c602eeda7f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.132838.png",
+      "sha256": "c943cac109c86aa57bed0bd7cdd8810b0e5943b5d738e291488670d0744c1a76"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.944187.png",
+      "sha256": "253cd411d252b2e221509fa45015fa90f236fa1c17664b5496af3b46f3fcd395"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.445546.png",
+      "sha256": "23c5381168f3acc49e8fafe4ee29c12bece510f7e5d0200d66658b65ff455519"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031253.019696.png",
+      "sha256": "f6935b64ac593dd96aa989fc9a31992bcabcb0a5c615196172c159848900d26b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.314318.png",
+      "sha256": "f6ef218bcdd2c43688cc0d27db8ae1e08cf493360d2bdb81fe5c21a3ddd64518"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.541270.png",
+      "sha256": "ba52d7809ccb92d1953def16aa7237261eaa0093a6703aa33409aaaa512de622"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.532464.png",
+      "sha256": "5a82c072c3dc10b516ad02f6857800fff4e05800344943a530786ac21a8eae8c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.416862.png",
+      "sha256": "a2165c673ea26026bdf5eb60040a0f74b375daf9ffba0ca382b26c93f099de79"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.631914.png",
+      "sha256": "51a2b3c2c8f70a75eb70c255ed02043a42347e25b3bb072885e9f57b0f37e33f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.437722.png",
+      "sha256": "b5bb03b8564fa36e0f67ece11a0ff4821ee642f4fbfac165be7a2ddf6d7fe9bd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.512432.png",
+      "sha256": "4383220ca36d1f4fa2cd84014e6da772bb91ecedbd94fba6a4c4e439a72aac63"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.543264.png",
+      "sha256": "3f10127d5b5e163be70944bc775fa390450af3861d614ab87d50f5b7b9cfd4a5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.335152.png",
+      "sha256": "887efaf010a2cfe72c86c6c73ffaab344601c158a28c5a5a60f986b2c31eef0f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.711032.png",
+      "sha256": "a47261d8d8866770e30212df51e94433d1dc4106f619e84eae224358a36edd66"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.620874.png",
+      "sha256": "fab7bb270417ff958ab3b44b3488f4c5484cf71f2ac60a9e468e395c7faca362"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.143502.png",
+      "sha256": "ec48ceddd9454f1b6a0130e948bcafb5af13365c6f1f797a95f456c1101e3d0a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.914908.png",
+      "sha256": "e040ff69162f2da9b88029c8c0ccd8daad5752cd5d5e66c91495d988c9f83616"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.522170.png",
+      "sha256": "56ff5effe548fb9379872f922b9adb27c32e8d47b1e198f04f7aab22aa0cd76e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.114315.png",
+      "sha256": "6b885876a261a07dcbae1fb54ae5db4a5703879cac320e315488f8aeaf486b94"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.040879.png",
+      "sha256": "9e578246f8e7d35a780efd1a49e70b8d51e93eb7037531067ce57d99cdfb8946"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.438153.png",
+      "sha256": "1eea45ed29bb904a6ec94f92e63288f774e487b0853aacf8eb888bad6c2c228f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.520773.png",
+      "sha256": "d4920a1cf33c19344346f5f12339909955228109f5d2ca511eb8c7cf3a139f8f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.421050.png",
+      "sha256": "6ee1d0d750e2b287ff20eeddc7020992674a5ed09cd85b0306f67c50bf7aa09f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.043823.png",
+      "sha256": "80bdeb8d4be3ac09d48a63140597a4f98ff0457086096a6f0d42137bcb4ba9ca"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.942319.png",
+      "sha256": "1b108e888d866fb2aaea7a05b3d58e3d0ec493795fb0f2f7f3847cbb43a0cff9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.140052.png",
+      "sha256": "26d179714f42d88ac8e369784bd7dc910866ab4493319e4439341c71ca733e53"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.517846.png",
+      "sha256": "b3fe0fcf03922a3fe1cfa11a685a259ac07eb54240fdf1688dd6da80726104be"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.342596.png",
+      "sha256": "068a6cb344d722a957d7e18d7dda79e38cc7b94034c0758639f5c1dd6b211087"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.643811.png",
+      "sha256": "2d3719dba12d38171be1418891124a57ae28f911caf9a2d1d2d748ea59c8345b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.533196.png",
+      "sha256": "31e00fecc4b44c019d3d06d27427c8ef34037736ffc4a4b82532bc6daeff29f7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.033022.png",
+      "sha256": "3f192c10f82642e7dec293cd372c0e8bfb97f96752599b03fa8b24c1e851889c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.342273.png",
+      "sha256": "93bd66eb99fa4a53911d6fb549fd87c40c9528c50e2ffa7bc6504734f879cf8c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.733922.png",
+      "sha256": "a060b493a222b294c65641cb2678b31fc88e1dbd8d4579ace58b454cc49c0f5b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.036750.png",
+      "sha256": "bd44d88c09bac52865d7b4298393449c150bf6b59b7cc903273211785b3ce070"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.116213.png",
+      "sha256": "fc942a5b8d3c3f2f16eac39624bcaa6d100457d70c9fe332abbe57808f7306e0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.216865.png",
+      "sha256": "263b969a192e5250da5e93b3516998471acb94f5c9ee54a169095ee10d425b38"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.413311.png",
+      "sha256": "016a75ecf50311f194cd709614782d3dfec6c1265c1c396d60b91072c2674d76"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.743958.png",
+      "sha256": "e1046c738dbc70d116f01b6c4e0582208e50781219443d9fc7e258b7ec4eae15"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.720461.png",
+      "sha256": "69fcf4bf248704ad620d28adc1f78293493153490fac6cc3f2f60f4c66186aa2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.741667.png",
+      "sha256": "794b8c550dcf1d8d305af4a78373bd88f6e00e7c85d09ae58e920c9dac0c09b0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.037068.png",
+      "sha256": "2b733b5be999e337b245c1a4978eb423c49b40537a0fdd920f3093c6c707c8ce"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.937310.png",
+      "sha256": "9514c196c4235f46a8987a6f311c68f5104f29b4da79d841a5c2b71f93da96dd"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.538645.png",
+      "sha256": "37528cb60ab349e6d1f4a7489757be679902c681752f559b153051b8a4768391"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.642759.png",
+      "sha256": "6c37648bb7c00882f5c72d3f792fea2e9814909d8bc121577f1d7321e1fa6954"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.134711.png",
+      "sha256": "3baac207efbb295f44bdb1e397010c2246257c9bb28045d4d96007d5b45363fe"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.337142.png",
+      "sha256": "94f3975772bc5299e94f591ae0bada5c7d0d19392f4be3a9a9cb27fe50a5745f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.233009.png",
+      "sha256": "d4f49cbd3a0450a4b4d9e3cd5a2f76d2dc22f15436ed290c484c0e021cf0aa21"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.547730.png",
+      "sha256": "b13e695e48a69aeba6c0950b6d848a9b27af3d979d230c6b384722221bd3704f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031253.119724.png",
+      "sha256": "9683306a345e98bb92567f45f7cda9cc6ec7d624489e7c87a0c0f3a910a8fb78"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.238575.png",
+      "sha256": "ce27e50b2a528391c2c3e043b0600e83df52c3315f9525a79e32f8afeefb2ed5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.721654.png",
+      "sha256": "cf2be2d94d96526a4fd7978ec30967a1009898161f7f1c142f6ac75674fec847"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.033203.png",
+      "sha256": "516967a81c30fce529c7c0f8461fd71551509ee0d0032c2bbfeaf85209d59232"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.846436.png",
+      "sha256": "7f225e96dc87f8f8b7a7a15fc76b590de7ab294b079f81f27a6865bf6f9a3181"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.932003.png",
+      "sha256": "3d27905971f643b7d98265184fd387088dd6014dc99c3807bd51f50b740ff935"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.647584.png",
+      "sha256": "158eb18c8f53c65c5bcaa757fd75b0c6bd6246a200dc09521ecc61a1a28ffc8d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.338000.png",
+      "sha256": "7383d9f5168162618a06593bd0a4096df9b6584f0f93564b5d4c2c6fa72bdb8b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.046360.png",
+      "sha256": "11ca976053c24e40fccc1cfc4c92962492e0baf32521db82b4217ca87d0ff614"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.714296.png",
+      "sha256": "c2791221870b92ced44e73f2b5e2079284d8fc92c63685ab814fb181358475ef"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.245561.png",
+      "sha256": "5c39414910c4742426a0d97f14fd6c1a13d12caa9ef3865b088545a9cb721a3c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.734437.png",
+      "sha256": "e098cfe9b4f160da2cf6e55a040c362b961178f4ac5383cf642f8f67d4beaa3c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.616453.png",
+      "sha256": "0850d4f92369853fb9c2148e93d5cc283e00ae6547aee04dde78e7b87e39e677"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.433008.png",
+      "sha256": "f9776c6c853484807c7bcaae8e984676009c37ea470819e18c909108dd4ca38e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.120850.png",
+      "sha256": "fa21ce0d069b46b9523e1568dfc331bc3fb47b67750ea17c5b8937eaa582df14"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.947705.png",
+      "sha256": "9aed6d04aec3979530b5e89059544c5f0f5499f57c632f6eb74d8b16ab501636"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.039660.png",
+      "sha256": "b7f36ec063d3f6d4facb235621189cf624bb8698cf14a20d66b53bee72c501ee"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.822405.png",
+      "sha256": "19c1cd1acfd61dccb0829fbe6ae3645f139da1c1cbb71e42ff8efd6db07f9053"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.514228.png",
+      "sha256": "19dc6d9c406a431a6c271465b73b115e15bdc13b63d58eec78cb2dcb3456d91d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.313795.png",
+      "sha256": "cb59ad05fede16fc3f95f351a7562381a9f4c1010535397dec426a2d263a7d03"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.537650.png",
+      "sha256": "09ea41c0d9cb9a1b163ca6785eaa85f39c62a476041644aca7773a4f1b3bfe87"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.030002.png",
+      "sha256": "3f4ca78d92809cef4a06ed28ffe5d79c4e34195ad6b02cf0686f86cf3236112a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.633159.png",
+      "sha256": "29e960b85eb7b50bb8c47e28e06acdbfcd5c2b709e6413539013c0113955dd98"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.717790.png",
+      "sha256": "f74f604cde3f36b5b1ba1da22bea19b60ab1cc20ed9a9de6aaddccc8683081b6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.633649.png",
+      "sha256": "2b6d33db4214642a4ec650b627bf62372aa3b597a244258c39fb9077f0ddbe4d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.143328.png",
+      "sha256": "9aa35229de5a47bf9341d252d6ab0bc4a41dd6fb27af8fbd94f634c0404e1b73"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.433144.png",
+      "sha256": "1c73ea184a8e6c041a9d4100c2db0059e53b45a31c223a47e7fba8b2a14f17fb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.236468.png",
+      "sha256": "d6f95905ce39123b5393930c9d9d29276d3f072df478026e9222283cc3ec8665"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.239315.png",
+      "sha256": "3afe6ca16d8699403a7e37171d3e6ef07299751c19360ef15de0e667a0b3f5b2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.942786.png",
+      "sha256": "91cb279f3e92b90aab29d76a7cc2d876c5f14c0178aa4a88982c47ba4abba0cc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.016440.png",
+      "sha256": "1fd6dab9ca4ec79e8d44965324addb3d156601b79ba626d5eb8a77cbe06eacf9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.436771.png",
+      "sha256": "46c04d71558dea314ed588f5250c62f634e5d4ffb59e1f30648785f4b1312b24"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.920672.png",
+      "sha256": "9d2678cfd5415008adad5e38d2f5abc08b8edab5e6ad3bb3fd633289bb37b6ac"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.339217.png",
+      "sha256": "259e30cfb1bf62939ba2ef2b6fdd62ce24a797b3c6c9b6086ecc572600f1295f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.841822.png",
+      "sha256": "9262966e83ea8871f998c8d32c8eb0439aacfb2877eb3c34375dcce10519b7c7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.538554.png",
+      "sha256": "f8eb14d76ab1e0a9c9b47ea84f5243531c376ea4d4a704b2d9c77c275cc0f937"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.117579.png",
+      "sha256": "8fe73561ce3de0706ac6de2ab060c410fe93e63bf8b53a223573b8b15943b3bc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.112790.png",
+      "sha256": "5d0bc962ac3af57c99bdb464262e63f367bb1ae1742023bfebda3d3ac2a40c8e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.338458.png",
+      "sha256": "c811d96ff7c9eec808157e2717f52968bb1eee49af2041cb796edf403a02c56f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.515431.png",
+      "sha256": "f3dd82e5121ba019b5fd2429fcb673a164eb07aa16d0c0dde28fd1d8d6637fa9"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.222086.png",
+      "sha256": "8af09a3e2c3c057d6e8b7864762db0e8bba50bd940480f6fa619354f00c2cffc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.247809.png",
+      "sha256": "dbf543e920f42e453787216bbd631bb80dff93e61d4e1c9ba81cc4d63deddcd0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.417834.png",
+      "sha256": "7c5fe4c1b7fba718b6f5b530360c03c734eb447aea516d59ca92415931171087"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.022160.png",
+      "sha256": "827ca5ae9337ecb5fdf550c42d28c1b971797ebb69c603104781290e2976355f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.341970.png",
+      "sha256": "233bf8c35963c3bf366bfdee917e626e3e73ab46520e9553b4cdfbaec3ec9727"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.813983.png",
+      "sha256": "e685157484a77ad1a3e32a26d6d8192265ffdf1262389b6775944483f2163eb5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.237570.png",
+      "sha256": "d748c2e38e59629442d650a282f88becdc58f943d11c30a0f2ace4d642622f36"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.537671.png",
+      "sha256": "5412b1114f593752631d92e9a38c284c6f513b315b37f0551214c4247fecfb3e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.816808.png",
+      "sha256": "5de39af312838de6d9b13811ce5430d519af5d0869eb77739fae1c35065d781f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.319004.png",
+      "sha256": "1d7acd708c312df4be8e0975c88f163f2d69a91ddc7aff6722b376d605ab0cb3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.844318.png",
+      "sha256": "77a7f8557082de732cafd5b009018da8990384bb10ebaeae8a78830828519216"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.436858.png",
+      "sha256": "5c54135be8e07b6500a39c34e0fbca4f2acc86d23321b50ff5093591838a0150"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.933000.png",
+      "sha256": "63e692bd32126b9d9ca59a49bc1767c806fc15bf0a36acc0525231f3a7e3e9c6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.945896.png",
+      "sha256": "4afe3dec3b497d3715b0764be3d24a2eba6fb3b15ed5cf71348fde3dbde2739f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.741755.png",
+      "sha256": "91541ee8ceb1fef589aa3ab14d0f83f4903e4c849869e30cd1dcad579bdafc55"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.621303.png",
+      "sha256": "528ebb11e894e34a817cf2d49cb01a2354b4c4e68b5acec87ce8894703a8dbb5"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.842596.png",
+      "sha256": "098fb76178e29c73a3f96853a5ca2a068a8f1282daa71748426bb5715ca106e6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.914000.png",
+      "sha256": "eabe130b656296f99c9092b798cfdfe9252f5845b107ea5e82ff5e962aeb25ed"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.944438.png",
+      "sha256": "fa38fe39ab89312144a0c6c2850ab2a4e9bee93af1c2e3bd9ca77e0ab7086be2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.112356.png",
+      "sha256": "52cb13ef707d775ba277d026fbf78aff5a2c71a4fc655dc0b189abb14165ffa7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.842940.png",
+      "sha256": "96c2dd8ba7ec63ea9a6c3e7baa1d6efbfa6a89d8fe480e0e27cbfc65c58ec5d7"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.216943.png",
+      "sha256": "f9c9f3b32d5ecd20eb3f8056407a75f82ccd4b927efaf37d64c219a5f454b97c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.129935.png",
+      "sha256": "cc8761dfc43a69f6e9198002185ca9d0b5b05695b203d1a1d33cd3018d8971fa"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.818141.png",
+      "sha256": "345b11c051db0ddbadd0168662f05c2b3f355a518c4cee8ee66e4009b5d78214"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.733938.png",
+      "sha256": "dec003295626d670a396115c1548318aa2a8f8ec08be1675aacca1a289cdc79c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.721640.png",
+      "sha256": "7962f99c35cbfc5490908d47fa1766896e90c592359955a5f78a37a5b6e3151a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.312473.png",
+      "sha256": "9c6efe266cd3c4b483215cace66e243102998e06070df019dbd6cb16eb9e5eba"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.814193.png",
+      "sha256": "0d910adad4cfab659942da23dd6632e89c89cc4bdd98bf46e4956baa55e6cb0b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.719923.png",
+      "sha256": "1f70c2aecac1154edee0ea3a6c67a77cb48f987725ba4e86f97b0d0d93a3556b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.831757.png",
+      "sha256": "369101ca5db7ab529c1e62fb7a50b0058cd82be19879b8a02ab21a9971a9fedb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.043140.png",
+      "sha256": "7f07139936652e964bf3241eecec90a41e282b6d35bc0e248210c8e247fdf2eb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.441542.png",
+      "sha256": "b0a79c6353af3be73aaf1805fe68884578bf55cbe95bdf39792e7d6a827aebc6"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.238375.png",
+      "sha256": "ea9cd8b81cc56bcb181e86583ccc7ed846306359effbc3a1eade779124429322"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.836415.png",
+      "sha256": "e484505ec96eaf2d1d8605ab5ab4dcc9c7a5637b68fbe86641da5180b728dfda"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.534161.png",
+      "sha256": "802ef7c009ec270f0d1f2c962d9e98c30ee7f609f75e42c2a1449afd72d470be"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.738797.png",
+      "sha256": "96ea275e8aba9c9ab47aca8e69bc48252b0f3c5696f487a34ae4c702ab65499a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.316181.png",
+      "sha256": "813c3344e40fd25329a98e5f5150c5f994c8a184388346c22fac91c9cea4ea88"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.834645.png",
+      "sha256": "d0e0d7eb889e97ae7ef2afdfa32d39ddaabd38913b215caf0839050a5edef1e3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.843031.png",
+      "sha256": "72c389971460b6fd4dce3d9c444d53c8d154116616498f0e4db7f4c5270e9776"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.642840.png",
+      "sha256": "e52c4fd29616d540fee1512d0ce01d1f4914f589c271687771d2b834ca80919d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.813569.png",
+      "sha256": "1ff16abad13d7cc937a92cbbbee4474496465495232bd1112ab8157b45e45713"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.715961.png",
+      "sha256": "4ac8f016b86870faa060165c4984fa0a2a1d8a43ccd9758e0a0b536222f901cb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031247.917332.png",
+      "sha256": "c2e14fabde6944beacfe9d86c5f4e49f2d09f028da8cc753b728a55c9460a469"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031238.741307.png",
+      "sha256": "ab7c975fe325eab4af6f63c82878933bb2c4c13fae8b5ae24803ae2774352088"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.212401.png",
+      "sha256": "acf802ff2123eabd2d073a235d96b95ca7e80a188ad6c41a458904277d48c342"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.638951.png",
+      "sha256": "90963969c0b1c08a7b920e249bf94b5d70dbb758be8a001b8571f6b33ba9e33c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.146605.png",
+      "sha256": "a608b388d97f6188213356496d041994869eb544cb93142c69061ad6bca9b50d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.715250.png",
+      "sha256": "f0ff761668150344246c9bce121482b3dac2b8a1e92fbbaf24898a3b9bb6e273"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031234.135069.png",
+      "sha256": "e8020bf92c93814366638e40ae7b63da29e24da7b96aee600ddf7ae2d1f59d76"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.716974.png",
+      "sha256": "751d1063f0b746bb20e39af6dbd86bf9ec6f10c02114d109e603883165163d15"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.116884.png",
+      "sha256": "0a2f8b55d9e7d716f49211c8c132fd1e65c3f8949642d6860b250428f3e8ee42"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031233.633041.png",
+      "sha256": "fcab2ba48df5fc3002734d13d27f2411a1cb0b53fd31ea885842ed60b2c89a50"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.229853.png",
+      "sha256": "47979ddbae2ed16f0d894bb5ba65b3f4453e943ffd1d897d6ed29af0ca89362a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031244.445167.png",
+      "sha256": "fb4333d40e05e81d4c0a7cbb25ddea6a3ed63b65bf40f1d63f257dd108b42f44"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031245.610475.png",
+      "sha256": "8febee341282d3068b79b0cec577500632c06914dc4c486033549412bf897531"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.421536.png",
+      "sha256": "e484f9ab336cfb9086618c1595d497c3b335f953bc479953c4c94c364b77728e"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031232.332143.png",
+      "sha256": "5045fb811cd66fe45615e4bcdd4cce16c2bfea2a64ab3073bb25d9a0d8acc2eb"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.515401.png",
+      "sha256": "c8e4369c684aa9c0a55035acc13ab4cac6a41e0920491030d0815fcbf95b186a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.438788.png",
+      "sha256": "c06fdc62c60f5eaf06bde66cf8a85cd847b12d7de8d541e963d728326b814f62"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031229.825630.png",
+      "sha256": "44bb6e99308592a22bda486bc79e302a1f21cef288679d086ed5a9dec3da720d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031231.833292.png",
+      "sha256": "3ad1126dddde34ef425ccfc86367771c76a2427a9e060c489bfda3be68a7268d"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031229.628790.png",
+      "sha256": "2326affe2a64c1cd987b6fd86294d9d87b269e8a95e68fc989d590835882a391"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.618079.png",
+      "sha256": "b5a63be3ecab31ed877e9ff1d3fa6c3aba9a324524610c21f2de238d20fa8468"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.530192.png",
+      "sha256": "14c7f5ccf95014ff0c69489a9d087849e531d3e6549c162f986dab9ad90c8616"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.317434.png",
+      "sha256": "ac544ba22df268ca9282a259b08998f02ca2a69afe2366be69452c6602568293"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031237.137832.png",
+      "sha256": "df5bbb24635a8257e7eeeca28cf84f13fa7868210b188627dca98d699254a9d0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031236.138325.png",
+      "sha256": "353a3b4f622e9cf1066c211e518e079897ec50fd449544581806a63aa4d89954"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.818602.png",
+      "sha256": "a602f3324ff58e5c639d9f500860edb068eaa869584b559f2bad8e1a94c95d77"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031252.122152.png",
+      "sha256": "538a0e1bd5d89cb03773292dac410220ad68d59a805f54fd5ebb0f12dc07479a"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031241.747102.png",
+      "sha256": "ef723e01eeb013719deba0f6718e2887c1482c69f7fcd06e01874f9b89aa5940"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.441786.png",
+      "sha256": "0695ff1f8388edaaa26c13bcde4307cbbac43a0db92e60c20cc29ad256db4e6b"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031253.322007.png",
+      "sha256": "3cf67962c079e42b89c0ba7fe9647710cb5baf2ab81e9f9aa69079281bfaa2be"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031230.733641.png",
+      "sha256": "7721007d6b81e8ecfbfc9a11507d1997aac688a1d711cd08ce64bce5e1363cad"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031248.216769.png",
+      "sha256": "0fea2787455b54f081f10890fc5952b75673d7a48f422e58b3a2e5fb3af30820"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.113615.png",
+      "sha256": "895ebeef459aa7b2da1a05f1e7f205a08c99b01632890278994b9b55fd07f2ce"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.641422.png",
+      "sha256": "0bfe03478ee2da4aa3f79ffc2dd2bc33f24d113de5de731f7a50d29172f8d842"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.320862.png",
+      "sha256": "fca8a4844d33266433dd00bf0b991dd3fd4730c5d81a60332f9bfc9c5597e628"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.121445.png",
+      "sha256": "d6ada671f4b39d6d2ca811e1ff625a5ee42c214b43d5a0d5643197dcac8c5bf4"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.921800.png",
+      "sha256": "ad0c71b47f02fdfed6ac765750233cb553f18b2596af7d8d59893004c6b8a814"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031240.241005.png",
+      "sha256": "39a08f310a7c606ff6870fb6b90d4bc7500ffb3a049afee6bfb150cc5f3e3287"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031253.218027.png",
+      "sha256": "c56bf606eff595eb187058e141b4fe334d591f0d8bb68569845e3af5c640728c"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031243.314271.png",
+      "sha256": "af26f06aac83a57277ecf7316c8b519695744b3ba1a92174bcaf41d085cb8b01"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031251.820979.png",
+      "sha256": "00221c1c5f6a67583f3e45ad965dd59bc727278997ccb07b19eedf9233baa5f3"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.548546.png",
+      "sha256": "2461edd7c88866e2792e3b5191a92130a3ee88599a0375d1b41ed056e5d7cc9f"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031239.940373.png",
+      "sha256": "be5b4eff594f983c6e94d8e57c01a0bb71ad596e8c21d894d184d8672d0eecd0"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031250.221446.png",
+      "sha256": "a775abcc2565bcdc383948524997c17f2a9711f741ea104d017285646bc016f2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031249.016951.png",
+      "sha256": "b174dffe29f38975a50014722aba274d60abd517ea5e94b437f1f6f18067f0cc"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031246.011003.png",
+      "sha256": "4b717bfc7bc18a952e320fbd0eceba444c2cba2b85fc5d486516319849e6d7c2"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.447099.png",
+      "sha256": "650fb75a6d564c2e2803b9ab2fb2e30238b0a4484533b541a2c290871c63dc49"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031235.136271.png",
+      "sha256": "a43dca95efee1b87d6f256ad72533798190fe9038a63a033eb27aa83a06394d4"
+    },
+    {
+      "path": "rgbd_dataset_freiburg1_rpy/depth/1305031242.347127.png",
+      "sha256": "86c259ceaa3a5fe8193a74975ab6a05f2230670bea25cde63bb23a2f2dea378f"
+    }
+  ],
+  "download_and_prepare_seconds": 45.16243049700279,
+  "upstream_documentation": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/file_formats"
+}

@@ -1,0 +1,56 @@
+{
+  "records": [
+    "desk2",
+    "room",
+    "plant",
+    "fr1_teddy",
+    "fr2_xyz",
+    "fr2_desk"
+  ],
+  "methods": [
+    "no_correction",
+    "half",
+    "full",
+    "dual_conservative",
+    "dual_balanced",
+    "dual_gain"
+  ],
+  "profiles": {
+    "dual_conservative": {
+      "name": "conservative",
+      "translation_threshold_m": 0.0103,
+      "rotation_threshold_rad": 0.0038048177693476384,
+      "cosine_threshold": 0.0,
+      "enter_full_frames": 3,
+      "leave_full_frames": 2,
+      "ema_beta": 0.8,
+      "no_correction_on_invalid_half": true
+    },
+    "dual_balanced": {
+      "name": "balanced",
+      "translation_threshold_m": 0.007,
+      "rotation_threshold_rad": 0.004572762640225144,
+      "cosine_threshold": 0.9,
+      "enter_full_frames": 3,
+      "leave_full_frames": 2,
+      "ema_beta": 0.8,
+      "no_correction_on_invalid_half": true
+    },
+    "dual_gain": {
+      "name": "gain",
+      "translation_threshold_m": 0.007,
+      "rotation_threshold_rad": 0.005009094953223725,
+      "cosine_threshold": 0.0,
+      "enter_full_frames": 3,
+      "leave_full_frames": 2,
+      "ema_beta": 0.8,
+      "no_correction_on_invalid_half": true
+    }
+  },
+  "trajectory_run_groups": 216,
+  "expected_run_groups": 216,
+  "frame_rows": 48816,
+  "pair_rows": 50688,
+  "duplicate_frame_rows": 0,
+  "sequence_count": 6
+}

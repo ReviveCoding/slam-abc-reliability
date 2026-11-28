@@ -1,0 +1,26 @@
+{
+  "blind_records_available": false,
+  "balanced_blind_go_passed": false,
+  "pregate_compute_reduction": 0.45664315974882297,
+  "pregate_target": 0.5,
+  "pregate_compute_target_met": false,
+  "local_ba_go": false,
+  "reasons": [
+    "independent blind recordings unavailable",
+    "Balanced blind Go criteria not evaluated/passed",
+    "pre-gate full-computation reduction below target"
+  ],
+  "implemented_contracts": [
+    "one-shot corrected observation",
+    "N/H/F mode metadata",
+    "no-double-correction BA measurement",
+    "Go/No-go receipt"
+  ],
+  "not_implemented_as_per_gate": [
+    "native ORB-SLAM3 integration",
+    "local BA performance experiment",
+    "loop closure",
+    "IMU",
+    "asynchronous mapping queue"
+  ]
+}

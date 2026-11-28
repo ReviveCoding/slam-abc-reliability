@@ -1,0 +1,45 @@
+{
+  "project": "SLAM_A_B_C_v7",
+  "date": "2026-11-27",
+  "timezone": "America/New_York",
+  "scope": {
+    "blind_test": false,
+    "reason": "all six recordings were previously observed; external TUM download was blocked by DNS in the execution environment",
+    "records": ["desk2", "room", "plant", "fr1_teddy", "fr2_xyz", "fr2_desk"],
+    "backend": "research RGB-D ORB correspondence, explicit minimal PnP schedule, LM refinement, keyframe anchoring",
+    "excluded": ["bundle adjustment", "loop closure", "IMU", "native asynchronous mapping", "native ORB-SLAM3"]
+  },
+  "c_v7": {
+    "modes": ["half", "full"],
+    "profiles": {
+      "conservative": {"translation_m": 0.0103, "rotation_deg": 0.218, "cosine": 0.0, "enter": 3, "leave": 2},
+      "balanced": {"translation_m": 0.0070, "rotation_deg": 0.262, "cosine": 0.9, "enter": 3, "leave": 2},
+      "gain": {"translation_m": 0.0070, "rotation_deg": 0.287, "cosine": 0.0, "enter": 3, "leave": 2}
+    },
+    "primary_for_future_blind": "balanced",
+    "sensitivity": ["conservative", "gain"]
+  },
+  "teacher": {
+    "canonical_seed": 11,
+    "canonical_sampler": 101,
+    "exact_horizons": [3, 5],
+    "beam_horizon": 10,
+    "beam_width": 16,
+    "profiles_h3_h5": ["reliability", "balanced", "drift"],
+    "profile_h10": "balanced"
+  },
+  "pregate": {
+    "models": ["logistic", "histogram_gradient_boosting"],
+    "candidate_primary": {"model": "logistic", "threshold": 0.3, "sentinel": 5},
+    "status": "conditional; performance retention met approximately 95%, but full-computation reduction was about 40%, below the prespecified 50% target"
+  },
+  "b_v7": {
+    "removed_feature": "x_remaining_episode_fraction",
+    "mode_scheduler_teacher": "H5 balanced canonical",
+    "keyframe_policy_status": "retrospective only"
+  },
+  "go_no_go": {
+    "native_integration": false,
+    "reason": "no independent blind recordings and pre-gate did not meet all compute-reduction criteria"
+  }
+}

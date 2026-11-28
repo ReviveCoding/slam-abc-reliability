@@ -1,0 +1,100 @@
+{
+  "attempted_at_utc": "2026-11-28T02:28:44Z",
+  "independent_recordings_required": 10,
+  "downloaded": 0,
+  "probe_successes": 0,
+  "blind_test_ready": false,
+  "records": [
+    {
+      "name": "fr1_floor",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_floor.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 0.0021781519999422017
+    },
+    {
+      "name": "fr1_360",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_360.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 5.00631046400008
+    },
+    {
+      "name": "fr1_room",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_room.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 0.0018467649999820424
+    },
+    {
+      "name": "fr2_large_no_loop",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_large_no_loop.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 5.005819175000056
+    },
+    {
+      "name": "fr2_pioneer_slam",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_pioneer_slam.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 0.0013782959999844024
+    },
+    {
+      "name": "fr3_long_office",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_long_office_household.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 5.005426517000046
+    },
+    {
+      "name": "fr3_sitting_static",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_sitting_static.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 0.000824024000053214
+    },
+    {
+      "name": "fr3_walking_xyz",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_walking_xyz.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 5.005337847999954
+    },
+    {
+      "name": "fr3_nostructure_texture_near",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_nostructure_texture_near_withloop.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 0.0007431320000250707
+    },
+    {
+      "name": "fr3_structure_texture_far",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_structure_texture_far.tgz",
+      "success": false,
+      "download_requested": false,
+      "error_type": "gaierror",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "seconds": 5.005367316999923
+    }
+  ],
+  "no_substitution_contract": "Previously observed recordings must not be relabeled as v8 blind test data."
+}

@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "seed": 11,
+      "source": "results/v9_models/frozen_functional_seed_11.npz",
+      "sha256": "c68c52e8de10ac99989ddbd8434c2f06aa4284492c1428b531e6c729a9d28718",
+      "functional_intercept_zero": true,
+      "source_scope": "private_release_artifact"
+    },
+    {
+      "seed": 23,
+      "source": "results/v9_models/frozen_functional_seed_23.npz",
+      "sha256": "36001674a18dab05eefe5a85f36ec791925d780a1758ac540d4cb00b5242bca3",
+      "functional_intercept_zero": true,
+      "source_scope": "private_release_artifact"
+    },
+    {
+      "seed": 37,
+      "source": "results/v9_models/frozen_functional_seed_37.npz",
+      "sha256": "ec6cd3edcc14a8a265d1ec677bcba0c3848b1729b40da21a54e582ad7a80dace",
+      "functional_intercept_zero": true,
+      "source_scope": "private_release_artifact"
+    },
+    {
+      "seed": 53,
+      "source": "results/v9_models/frozen_functional_seed_53.npz",
+      "sha256": "f4c35e4c55be04568da385e61065bb5c715af25a0dd798eb4e6ba33322da554c",
+      "functional_intercept_zero": true,
+      "source_scope": "private_release_artifact"
+    },
+    {
+      "seed": 71,
+      "source": "results/v9_models/frozen_functional_seed_71.npz",
+      "sha256": "3661adadd626e6511f8d9a2e5fe4e8c6e6308c47db4979a482998657b4c0eb3b",
+      "functional_intercept_zero": true,
+      "source_scope": "private_release_artifact"
+    }
+  ],
+  "derivation": "functional nominal uses the v1 robust slopes with a structural zero intercept; legacy coefficients are preserved as comparators"
+}

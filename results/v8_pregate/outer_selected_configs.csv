@@ -1,0 +1,7 @@
+sequence,model,threshold,sentinel,selection_reason,inner_pair_pass,inner_traj_pass
+desk2,logistic_c020,0.3,0,all_inner_constraints_passed,True,True
+room,logistic_c100,0.1,0,all_inner_constraints_passed,True,True
+plant,logistic_c020,0.5,0,no_candidate_passed; maximum minimum retention,True,False
+fr1_teddy,logistic_c100,0.1,0,all_inner_constraints_passed,True,True
+fr2_xyz,logistic_c020,0.1,0,all_inner_constraints_passed,True,True
+fr2_desk,logistic_c100,0.2,0,all_inner_constraints_passed,True,True

@@ -1,0 +1,253 @@
+{
+  "attempted_at_utc": "2026-11-28T07:52:05Z",
+  "download_requested": true,
+  "minimum_independent_recordings": 10,
+  "available_eligible_recordings": 0,
+  "blind_test_ready": false,
+  "records": [
+    {
+      "name": "fr1_floor_new",
+      "filename": "rgbd_dataset_freiburg1_floor.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_floor.tgz",
+          "success": false,
+          "error_type": "OSError",
+          "error": "DNS resolution failed for cvg.cit.tum.de: ",
+          "seconds": 0.002606748999937736
+        },
+        {
+          "url": "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_floor.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for webshare.cvg.cit.tum.de",
+          "seconds": 1.0017343079999819
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr1_360_new",
+      "filename": "rgbd_dataset_freiburg1_360.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_360.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0021193960000119
+        },
+        {
+          "url": "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_360.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for webshare.cvg.cit.tum.de",
+          "seconds": 1.0019199959999696
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr1_room_new",
+      "filename": "rgbd_dataset_freiburg1_room.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_room.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0020369929999333
+        },
+        {
+          "url": "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_room.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for webshare.cvg.cit.tum.de",
+          "seconds": 1.001983307000046
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr2_large_no_loop",
+      "filename": "rgbd_dataset_freiburg2_large_no_loop.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_large_no_loop.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0020995630000016
+        },
+        {
+          "url": "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_large_no_loop.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for webshare.cvg.cit.tum.de",
+          "seconds": 1.002016948000005
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr2_pioneer_slam",
+      "filename": "rgbd_dataset_freiburg2_pioneer_slam.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_pioneer_slam.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.002234260000023
+        },
+        {
+          "url": "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_pioneer_slam.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for webshare.cvg.cit.tum.de",
+          "seconds": 1.002288068000098
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr3_long_office",
+      "filename": "rgbd_dataset_freiburg3_long_office_household.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_long_office_household.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0019809760000271
+        },
+        {
+          "url": "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_long_office_household.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for webshare.cvg.cit.tum.de",
+          "seconds": 1.0021701629999598
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr3_sitting_static",
+      "filename": "rgbd_dataset_freiburg3_sitting_static.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://huggingface.co/lumpin/monst3r_data/resolve/main/tum/rgbd_dataset_freiburg3_sitting_static.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for huggingface.co",
+          "seconds": 1.002032586999917
+        },
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_sitting_static.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0020525349999616
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr3_walking_xyz",
+      "filename": "rgbd_dataset_freiburg3_walking_xyz.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://huggingface.co/lumpin/monst3r_data/resolve/main/tum/rgbd_dataset_freiburg3_walking_xyz.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for huggingface.co",
+          "seconds": 1.0019796059999635
+        },
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_walking_xyz.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0020035380000536
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr3_sitting_rpy",
+      "filename": "rgbd_dataset_freiburg3_sitting_rpy.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://huggingface.co/lumpin/monst3r_data/resolve/main/tum/rgbd_dataset_freiburg3_sitting_rpy.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for huggingface.co",
+          "seconds": 1.0018842919999997
+        },
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_sitting_rpy.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.002055681999991
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr3_walking_static",
+      "filename": "rgbd_dataset_freiburg3_walking_static.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://huggingface.co/lumpin/monst3r_data/resolve/main/tum/rgbd_dataset_freiburg3_walking_static.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for huggingface.co",
+          "seconds": 1.0021256559999756
+        },
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_walking_static.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0019425360000014
+        }
+      ],
+      "source": "unavailable"
+    },
+    {
+      "name": "fr3_sitting_halfsphere",
+      "filename": "rgbd_dataset_freiburg3_sitting_halfsphere.tgz",
+      "development_name_collision": false,
+      "attempts": [
+        {
+          "url": "https://huggingface.co/lumpin/monst3r_data/resolve/main/tum/rgbd_dataset_freiburg3_sitting_halfsphere.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for huggingface.co",
+          "seconds": 1.002132169000106
+        },
+        {
+          "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_sitting_halfsphere.tgz",
+          "success": false,
+          "error_type": "TimeoutError",
+          "error": "DNS resolution timed out for cvg.cit.tum.de",
+          "seconds": 1.0017501110000921
+        }
+      ],
+      "source": "unavailable"
+    }
+  ],
+  "split_manifest_sha256": null,
+  "no_substitution_contract": "Previously observed development recordings must not be relabeled as v9 calibration or blind data."
+}

@@ -1,0 +1,7 @@
+sequence,model,threshold,sentinel,selection_reason,inner_pair_pass,inner_traj_pass
+desk2,logistic_c0.05_g2,0.1,5,no_inner_candidate_passed; selected_maximum_minimum_fidelity,False,True
+room,logistic_c0.05_g2,0.1,5,no_inner_candidate_passed; selected_maximum_minimum_fidelity,False,True
+plant,logistic_c0.05_g0,0.1,0,no_inner_candidate_passed; selected_maximum_minimum_fidelity,False,True
+fr1_teddy,logistic_c0.05_g0,0.1,5,no_inner_candidate_passed; selected_maximum_minimum_fidelity,False,True
+fr2_xyz,logistic_c0.05_g0,0.1,0,no_inner_candidate_passed; selected_maximum_minimum_fidelity,False,True
+fr2_desk,logistic_c0.05_g0,0.1,0,no_inner_candidate_passed; selected_maximum_minimum_fidelity,False,True

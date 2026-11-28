@@ -1,0 +1,66 @@
+{
+  "status": "pass",
+  "records": [
+    "desk2",
+    "room",
+    "plant",
+    "fr1_teddy",
+    "fr2_xyz",
+    "fr2_desk"
+  ],
+  "run_rows": 216,
+  "max_abs_difference_from_v8": 1.7763568394002505e-15,
+  "column_max_abs_differences": {
+    "records": 0.0,
+    "pair_gain": 8.326672684688674e-17,
+    "median_pair_gain": 8.326672684688674e-17,
+    "worst_pair_gain": 9.71445146547012e-17,
+    "pair_harm": 5.551115123125783e-17,
+    "pair_severe": 8.933825901280557e-17,
+    "translation_drift_reduction": 5.551115123125783e-17,
+    "rotation_drift_reduction": 5.551115123125783e-17,
+    "full_fraction": 8.326672684688674e-17,
+    "mode_switches": 1.7763568394002505e-15
+  },
+  "profiles": {
+    "primary": "balanced",
+    "secondary": [
+      "conservative",
+      "gain"
+    ],
+    "profiles": {
+      "conservative": {
+        "name": "conservative",
+        "translation_threshold_m": 0.0103,
+        "rotation_threshold_deg": 0.218,
+        "cosine_threshold": 0.0,
+        "enter_full_frames": 3,
+        "leave_full_frames": 2,
+        "ema_beta": 0.8,
+        "sha256": "ff573538d38fdc47165b13a5e6676a5205c39577366f2153411655beb9208ddd"
+      },
+      "balanced": {
+        "name": "balanced",
+        "translation_threshold_m": 0.007,
+        "rotation_threshold_deg": 0.262,
+        "cosine_threshold": 0.9,
+        "enter_full_frames": 3,
+        "leave_full_frames": 2,
+        "ema_beta": 0.8,
+        "sha256": "ab1de8c992a2748bc733fece89f6fb260873729ed1a7fe6b0ef614ca4b12368f"
+      },
+      "gain": {
+        "name": "gain",
+        "translation_threshold_m": 0.007,
+        "rotation_threshold_deg": 0.287,
+        "cosine_threshold": 0.0,
+        "enter_full_frames": 3,
+        "leave_full_frames": 2,
+        "ema_beta": 0.8,
+        "sha256": "b6192e401870538d2824d5052ce7915f18f49edfaf4d888e6725955675285095"
+      }
+    }
+  },
+  "development_only": true,
+  "blind_test": false
+}

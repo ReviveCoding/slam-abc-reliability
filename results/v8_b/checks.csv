@@ -1,0 +1,7 @@
+check,passed,detail
+future_episode_feature_removed,True,"['x_keyframe_age', 'x_inlier_fraction', 'x_reprojection_rmse', 'x_extra_budget_used', 'x_cumulative_translation', 'x_cumulative_rotation', 'x_recent_inlier_fraction_mean', 'x_recent_inlier_fraction_trend', 'x_recent_rmse_mean', 'x_recent_rmse_trend', 'x_point_geometry_min_eigen_fraction', 'x_current_failure_seconds_over_2', 'x_max_failure_seconds_over_2']"
+source_model_features_exclude_future,True,
+six_record_loro,True,6
+no_failure_increase,True,0.0
+hurdle_nonnegative_records,True,
+wait_redundancy_detected,True,current wait head is behaviorally redundant on the six development records

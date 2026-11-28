@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-27",
+  "attempted": [
+    "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_long_office_household.tgz",
+    "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_long_office_household.tgz",
+    "https://webshare.cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_nostructure_notexture_far_validation.tgz"
+  ],
+  "result": "blocked",
+  "observed_error": "DNS resolution / download failure in execution environment",
+  "consequence": "No new blind recording was substituted; existing six recordings remained development and retrospective diagnostic data."
+}

@@ -1,0 +1,9 @@
+{
+  "checks": 8,
+  "passed": 8,
+  "failed": 0,
+  "teacher_rows": 9233,
+  "replayed_windows": 1197,
+  "mismatches": 0,
+  "h10_replay": "deterministic every 23rd row; H3/H5 every 7th row"
+}

@@ -1,0 +1,9 @@
+check,passed,detail
+teacher_rows_positive,True,9233
+no_duplicate_keys,True,0
+modes_length,True,
+first_mode_matches,True,
+modes_binary,True,
+objective_finite,True,
+six_sequences,True,"['desk2', 'fr1_teddy', 'fr2_desk', 'fr2_xyz', 'plant', 'room']"
+teacher_replay_exact_and_sampled,True,"{'replayed': 1197, 'mismatches': 0}"

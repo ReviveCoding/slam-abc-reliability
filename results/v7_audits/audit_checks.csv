@@ -1,0 +1,41 @@
+name,passed,detail
+pair_cache_records,True,"{'records': ['desk2', 'room', 'plant', 'fr1_teddy', 'fr2_xyz', 'fr2_desk'], 'label_seeds': [11, 23, 37], 'samplers': [101, 211], 'methods': ['baseline', 'half', 'full']}"
+pair_cache_methods,True,
+desk2_pose_shapes,True,
+desk2_refs,True,
+room_pose_shapes,True,
+room_refs,True,
+plant_pose_shapes,True,
+plant_refs,True,
+fr1_teddy_pose_shapes,True,
+fr1_teddy_refs,True,
+fr2_xyz_pose_shapes,True,
+fr2_xyz_refs,True,
+fr2_desk_pose_shapes,True,
+fr2_desk_refs,True,
+trajectory_groups,True,"{'records': ['desk2', 'room', 'plant', 'fr1_teddy', 'fr2_xyz', 'fr2_desk'], 'methods': ['no_correction', 'half', 'full', 'dual_conservative', 'dual_balanced', 'dual_gain'], 'profiles': {'dual_conservative': {'name': 'conservative', 'translation_threshold_m': 0.0103, 'rotation_threshold_rad': 0.0038048177693476384, 'cosine_threshold': 0.0, 'enter_full_frames': 3, 'leave_full_frames': 2, 'ema_beta': 0.8, 'no_correction_on_invalid_half': True}, 'dual_balanced': {'name': 'balanced', 'translation_threshold_m': 0.007, 'rotation_threshold_rad': 0.004572762640225144, 'cosine_threshold': 0.9, 'enter_full_frames': 3, 'leave_full_frames': 2, 'ema_beta': 0.8, 'no_correction_on_invalid_half': True}, 'dual_gain': {'name': 'gain', 'translation_threshold_m': 0.007, 'rotation_threshold_rad': 0.005009094953223725, 'cosine_threshold': 0.0, 'enter_full_frames': 3, 'leave_full_frames': 2, 'ema_beta': 0.8, 'no_correction_on_invalid_half': True}}, 'trajectory_run_groups': 216, 'expected_run_groups': 216, 'frame_rows': 48816, 'pair_rows': 50688, 'duplicate_frame_rows': 0, 'sequence_count': 6}"
+trajectory_duplicates,True,
+trajectory_sequences,True,
+trajectory_frame_unique,True,0
+trajectory_frame_all_sequences,True,['fr2_desk' 'desk2' 'fr1_teddy' 'room' 'plant' 'fr2_xyz']
+trajectory_run_rows,True,216
+trajectory_run_unique,True,
+teacher_canonical,True,"{'records': ['desk2', 'room', 'plant', 'fr1_teddy', 'fr2_xyz', 'fr2_desk'], 'horizons': [3, 5, 10], 'profiles_exact': ['reliability', 'balanced', 'drift'], 'profile_h10': 'balanced', 'rows': 9233, 'beam_width': 16, 'canonical_seed': 11, 'canonical_sampler': 101}"
+teacher_horizons,True,"{10, 3, 5}"
+teacher_mode_lengths,True,
+teacher_modes_valid,True,
+pregate_no_future,True,"['baseline_inliers', 'half_inliers', 'half_baseline_jaccard', 'half_retained', 'half_added', 'half_removed', 'half_p95_residual', 'baseline_reprojection_rmse', 'matches', 'depth_mean', 'depth_cv', 'image_spread', 'correction_mean_px', 'correction_max_px', 'b2h_translation_m', 'b2h_rotation_deg']"
+pregate_records,True,
+pregate_finite,True,
+b_future_removed,True,
+b_feature_absent,True,
+b_records,True,
+b_no_failure_increase,True,
+mode_scheduler_runs,True,144
+mode_scheduler_records,True,
+mode_scheduler_finite,True,
+a_records,True,
+a_rules,True,"{'fixed_half', 'mean', 'fixed_gain', 'worst', 'fixed_balanced', 'reliability'}"
+protocol_not_blind,True,
+external_block_recorded,True,
+source_hash_count,True,

@@ -1,0 +1,29 @@
+{
+  "records": [
+    "desk2",
+    "room",
+    "plant",
+    "fr1_teddy",
+    "fr2_xyz",
+    "fr2_desk"
+  ],
+  "features": [
+    "baseline_inliers",
+    "half_inliers",
+    "half_baseline_jaccard",
+    "half_retained",
+    "half_added",
+    "half_removed",
+    "half_p95_residual",
+    "baseline_reprojection_rmse",
+    "matches",
+    "depth_mean",
+    "depth_cv",
+    "image_spread",
+    "correction_mean_px",
+    "correction_max_px",
+    "b2h_translation_m",
+    "b2h_rotation_deg"
+  ],
+  "teacher": "H5_balanced_canonical"
+}

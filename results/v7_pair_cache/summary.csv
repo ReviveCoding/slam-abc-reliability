@@ -1,0 +1,7 @@
+sequence,split,pairs,rows,baseline_valid,half_valid,full_valid
+desk2,historical,213,1278,1.0,1.0,1.0
+fr1_teddy,prospective_replay,239,1434,1.0,1.0,1.0
+fr2_desk,prospective_replay,239,1434,1.0,1.0,1.0
+fr2_xyz,prospective_replay,239,1434,1.0,1.0,1.0
+plant,historical,239,1434,1.0,1.0,1.0
+room,historical,239,1434,1.0,1.0,1.0

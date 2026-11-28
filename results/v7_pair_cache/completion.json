@@ -1,0 +1,24 @@
+{
+  "records": [
+    "desk2",
+    "room",
+    "plant",
+    "fr1_teddy",
+    "fr2_xyz",
+    "fr2_desk"
+  ],
+  "label_seeds": [
+    11,
+    23,
+    37
+  ],
+  "samplers": [
+    101,
+    211
+  ],
+  "methods": [
+    "baseline",
+    "half",
+    "full"
+  ]
+}

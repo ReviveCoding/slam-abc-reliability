@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Downloaded datasets and generated raw recordings
+data_v9/archives/*
+!data_v9/archives/.gitkeep
+data_v9/recordings/*
+!data_v9/recordings/.gitkeep
+data/raw/
+data/downloads/
+
+# Temporary and local outputs
+.tmp/
+tmp/
+logs/
+*.log
+
+# Private release assets are uploaded through GitHub Releases, not Git history
+release/assets/*.zip
+release/assets/*.tar.gz
+release/assets/*.tgz
+release/PUBLISH_RECEIPT.json
+*.egg-info/
+build/
+dist/

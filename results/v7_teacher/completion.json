@@ -1,0 +1,25 @@
+{
+  "records": [
+    "desk2",
+    "room",
+    "plant",
+    "fr1_teddy",
+    "fr2_xyz",
+    "fr2_desk"
+  ],
+  "horizons": [
+    3,
+    5,
+    10
+  ],
+  "profiles_exact": [
+    "reliability",
+    "balanced",
+    "drift"
+  ],
+  "profile_h10": "balanced",
+  "rows": 9233,
+  "beam_width": 16,
+  "canonical_seed": 11,
+  "canonical_sampler": 101
+}

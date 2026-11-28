@@ -1,0 +1,98 @@
+{
+  "project": "SLAM_A_B_C_v8",
+  "date": "2026-11-27",
+  "timezone": "America/New_York",
+  "status": "preregistered execution with independent-data Go gate",
+  "development_records": [
+    "desk2",
+    "room",
+    "plant",
+    "fr1_teddy",
+    "fr2_xyz",
+    "fr2_desk",
+    "fr1_rpy",
+    "fr1_xyz",
+    "floor",
+    "360"
+  ],
+  "development_records_must_not_be_blind": true,
+  "data_plan": {
+    "minimum_independent_recordings": 10,
+    "calibration_recordings": 4,
+    "blind_test_recordings": 6,
+    "recommended_external_dynamic_recordings": 4,
+    "same_source_corruptions_share_split": true
+  },
+  "profiles": {
+    "primary": "balanced",
+    "secondary": [
+      "conservative",
+      "gain"
+    ],
+    "profiles": {
+      "conservative": {
+        "name": "conservative",
+        "translation_threshold_m": 0.0103,
+        "rotation_threshold_deg": 0.218,
+        "cosine_threshold": 0.0,
+        "enter_full_frames": 3,
+        "leave_full_frames": 2,
+        "ema_beta": 0.8,
+        "sha256": "ff573538d38fdc47165b13a5e6676a5205c39577366f2153411655beb9208ddd"
+      },
+      "balanced": {
+        "name": "balanced",
+        "translation_threshold_m": 0.007,
+        "rotation_threshold_deg": 0.262,
+        "cosine_threshold": 0.9,
+        "enter_full_frames": 3,
+        "leave_full_frames": 2,
+        "ema_beta": 0.8,
+        "sha256": "ab1de8c992a2748bc733fece89f6fb260873729ed1a7fe6b0ef614ca4b12368f"
+      },
+      "gain": {
+        "name": "gain",
+        "translation_threshold_m": 0.007,
+        "rotation_threshold_deg": 0.287,
+        "cosine_threshold": 0.0,
+        "enter_full_frames": 3,
+        "leave_full_frames": 2,
+        "ema_beta": 0.8,
+        "sha256": "b6192e401870538d2824d5052ce7915f18f49edfaf4d888e6725955675285095"
+      }
+    }
+  },
+  "primary": "balanced",
+  "primary_go_criteria": {
+    "all_blind_record_pair_gain_nonnegative": true,
+    "mean_pair_gain_advantage_over_half_percentage_points": 2.0,
+    "worst_record_better_than_half": true,
+    "retain_full_translation_drift_fraction": 0.8,
+    "retain_full_rotation_drift_fraction": 0.8,
+    "pair_harm_increase_over_half_percentage_points_max": 3.0,
+    "severe_pair_harm_max": 0,
+    "estimator_failure_increase_max": 0,
+    "runtime_below_full": true,
+    "beat_compute_matched_extra_ransac": true
+  },
+  "pregate_go_criteria": {
+    "mode_agreement_min": 0.9,
+    "pair_gain_retention_min": 0.95,
+    "trajectory_gain_retention_min": 0.95,
+    "full_computation_reduction_min": 0.5,
+    "severe_harm_max": 0,
+    "worst_record_degradation_percentage_points_max": 1.0
+  },
+  "native_local_ba_go_requires": [
+    "blind Balanced pass",
+    "pre-gate pass"
+  ],
+  "prohibited_features": [
+    "remaining_episode_fraction",
+    "future termination time",
+    "reference pose",
+    "future loss",
+    "future mode"
+  ],
+  "aggregation": "physical-pair repeat mean, then recording mean, then recording-equal mean"
+}

@@ -1,0 +1,16 @@
+{
+  "checks": 6,
+  "passed": 6,
+  "failed": 0,
+  "diagnostics": {
+    "hurdle_total_gain_seconds": 2.898940086364746,
+    "teddy_gain_seconds": 1.89901065826416,
+    "teddy_fraction_of_total": 0.6550706815902181,
+    "hurdle_positive_records": 4,
+    "hurdle_negative_records": 0,
+    "wait_policy_identical_to_gain": true,
+    "fr2_truncated_contract": true,
+    "independent_generalization": false
+  },
+  "decision": "data-collection/audit layer only; learned keyframe scheduler not promoted"
+}

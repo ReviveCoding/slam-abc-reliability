@@ -1,0 +1,12 @@
+{
+  "protocol_v8.json": "aa28d49869721680c6084fc4436909250a8947c62325173ddff603791d16df9b",
+  "slam_reliability/c_v8.py": "1b8ce2c3872463967a32239a3237a324a46480b2e3ddcd59c4093943e4d67e3c",
+  "slam_reliability/native_v8.py": "202a32212035e82a83f0fdeaed1ab7566556e7255e4a8e3fbfe04d6f601b66a7",
+  "scripts/acquire_v8_data.py": "9ab4d2ed753e1e2faad5eeba63ac1fcc3068b0a13a8eb0e2a9ac2f153880ed69",
+  "experiments/run_v8_profile_audit.py": "4cc4162633ab192adfe9f27234ddd8ec6a2a9d56117b7e1684c712d91c3a0f20",
+  "experiments/run_v8_pregate_nested.py": "3f99aa5175841d42c09196898d4cc0d17fd4b6b16cbcd35aa4d0f43893f197fb",
+  "experiments/audit_v8_teacher.py": "1b0e3c66806882619ba07657681016976045d8225f5a94ac82638bf7f215a43d",
+  "experiments/run_b_v8_contract.py": "85fcb1a35914aa2dbfa5f369e4f28f7c7eae3fd8a521db2f0a1ff8641ea0a849",
+  "experiments/run_v8_native_readiness.py": "7955a45a845f9163cbecb32a8aca9b8231bfc3afdbb64b19d0c2f11a032f4ba3",
+  "tests/test_v8_contracts.py": "94cc3b35c184e654f4281bc6a24f84b3f6ee7d9a86e32ec05ce83f74b487e183"
+}

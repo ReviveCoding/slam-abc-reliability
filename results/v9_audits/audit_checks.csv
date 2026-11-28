@@ -1,0 +1,48 @@
+check,passed,detail
+frozen_profile_hashes,True,
+profile_hash_exact,True,
+protocol_project,True,
+protocol_no_substitution,True,
+freeze_receipt_exists,True,
+protocol_hash_matches,True,adde1aa1186bcbcafc23d98d7253d012b0112563dbf507f70a1b7f8ca0a1997e
+acquisition_receipt_exists,True,
+acquisition_candidates_attempted,True,11
+blind_not_fabricated,True,
+zero_eligible_recordings_recorded,True,
+network_failures_preserved,True,11
+no_development_relabel,True,
+development_regression_exists,True,
+development_regression_pass,True,
+development_max_abs_diff,True,1.7763568394002505e-15
+development_not_blind,True,
+pregate_summary_exists,True,
+pregate_forbidden_features_absent,True,
+pregate_outer_results_exists,True,
+pregate_reaggregate_compute_reduction,True,0.24795869592263017 vs 0.24795869592263017
+pregate_reaggregate_important_full_recall,True,0.9170752432613747 vs 0.9170752432613747
+pregate_reaggregate_regret_capture,True,0.9148724336886996 vs 0.9148724336886996
+pregate_reaggregate_pair_retention,True,0.9982515821442096 vs 0.9982515821442098
+pregate_reaggregate_translation_retention,True,0.9917333489524882 vs 0.9917333489524881
+pregate_reaggregate_rotation_retention,True,0.9918277022820922 vs 0.9918277022820919
+pregate_records_six,True,6
+pregate_severe_zero,True,0.0
+pregate_no_go_preserved,True,
+pregate_compute_gate_failed,True,
+pregate_important_recall_failed,True,
+pregate_performance_retention_passed,True,
+blind_completion_exists,True,
+blind_no_go_without_manifest,True,
+native_readiness_exists,True,
+local_ba_accuracy_no_go,True,
+realtime_no_go,True,
+native_experiments_not_fabricated,True,
+model_manifest_five,True,5
+model_zero_intercepts,True,
+model_hash_11,True,
+model_hash_23,True,
+model_hash_37,True,
+model_hash_53,True,
+model_hash_71,True,
+v7_audit_preserved,True,"{'checks': 40, 'passed': 40, 'failed': 0, 'hashes': 11}"
+v8_audit_preserved,True,"{'checks': 43, 'passed': 43, 'failed': 0, 'failed_checks': [], 'source_hashes': 10}"
+teacher_audit_preserved,True,"{'checks': 8, 'passed': 8, 'failed': 0, 'teacher_rows': 9233, 'replayed_windows': 1197, 'mismatches': 0, 'h10_replay': 'deterministic every 23rd row; H3/H5 every 7th row'}"

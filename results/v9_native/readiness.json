@@ -1,0 +1,45 @@
+{
+  "independent_data_acquisition": {
+    "eligible_recordings": 0,
+    "blind_test_ready": false,
+    "blind_records": 0
+  },
+  "accuracy_integration": {
+    "local_ba_accuracy_go": false,
+    "reasons": [
+      "insufficient independent blind recordings",
+      "Balanced accuracy gate not passed",
+      "trajectory gate not passed"
+    ],
+    "balanced_blind_status": "no-go"
+  },
+  "efficiency": {
+    "pregate_efficiency_passed": false,
+    "pregate_status": "no-go",
+    "checks": {
+      "full_computation_reduction": false,
+      "important_full_recall": false,
+      "regret_capture": false,
+      "pair_gain_retention": true,
+      "translation_gain_retention": true,
+      "rotation_gain_retention": true,
+      "severe_harm_zero": true,
+      "worst_record_degradation": true
+    }
+  },
+  "deployment": {
+    "realtime_go": false,
+    "reasons": [
+      "local BA accuracy gate not passed",
+      "pre-gate efficiency gate not passed"
+    ]
+  },
+  "native_actions": {
+    "local_ba_experiment_executed": false,
+    "orb_slam3_integration_executed": false,
+    "loop_closure_executed": false,
+    "imu_executed": false
+  },
+  "decision": "no-go",
+  "contract": "Accuracy integration requires independent blind success. Real-time deployment additionally requires the efficiency gate."
+}

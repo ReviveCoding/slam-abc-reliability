@@ -1,0 +1,26 @@
+{
+  "records": [
+    "desk2",
+    "fr1_teddy",
+    "fr2_desk",
+    "fr2_xyz",
+    "plant",
+    "room"
+  ],
+  "methods": [
+    "dual_balanced",
+    "dual_conservative",
+    "dual_gain",
+    "full",
+    "half",
+    "pregate_logistic_t03_s5"
+  ],
+  "rules": [
+    "mean",
+    "worst",
+    "reliability",
+    "fixed_half",
+    "fixed_balanced",
+    "fixed_gain"
+  ]
+}
