@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.10.0-alpha.1 - 2026-11-28
+
+Independent standard-baseline validation release.
+
+Added:
+
+- four sealed calibration and six sealed blind TUM RGB-D recordings
+- standard OpenCV Iterative, EPnP, AP3P, P3P, and baseline-mask LM comparisons
+- Open3D color and hybrid RGB-D odometry comparisons
+- calibration-only configuration selection and immutable freeze receipts
+- pairwise, trajectory, harm, failure, runtime, memory, and cross-family gates
+- exact-lock `.venv-v10`, environment guards, bootstrap and validation scripts
+- 199 passing tests and independent readback of all sparse and direct blind rows
+
+Result:
+
+- Balanced did not pass the frozen pairwise, trajectory, Tier-1 PnP, or cross-family gates
+- local BA and ORB-SLAM2/3 remained protocol No-go
+- all negative results and evidence boundaries are preserved
+
 ## v0.9.0-alpha.2 - 2026-11-28
 
 Private CI and release-contract patch.

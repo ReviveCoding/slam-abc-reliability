@@ -1,0 +1,15 @@
+{
+  "accuracy_dominance": false,
+  "blind_test": true,
+  "competitive": false,
+  "direct_completion_sha256": "913068acb293a5f664fa5a20c77620292f53d6535eee23372fa446368f72267f",
+  "files": {
+    "CROSS_FAMILY_DECISION.json": "a577e9c8a2be342d66d8b977ea3f4774ce343b4fba47debe7561bd37583269fd",
+    "record_comparison.csv": "d8b57c3d8a4992ec3918f83309a1b63c2e3db292f1177c86e93c29ff5c87b8a5"
+  },
+  "interpretation": "cross-family only; not a same-correspondence ablation",
+  "reliability_efficiency_pareto": false,
+  "sha256": "70402c8bcee002746c1fe05e5bcdbf9784b5ef47d77bf5f271fe7c89748d643d",
+  "sparse_completion_sha256": "aa4f983e4ed5a129c91c3cc468f9843ffd8b7e81705598da0b554cb73d7c9dc9",
+  "split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd"
+}

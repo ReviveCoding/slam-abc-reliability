@@ -1,6 +1,6 @@
 {
   "status": "pass",
-  "files_scanned": 167,
+  "files_scanned": 251,
   "findings": [],
-  "repository_tree_sha256": "4aaf6ec45512111ca280ab940d7b10cd703813dbee1578114ded7c498c4759b0"
+  "repository_tree_sha256": "40280f5ea023cb361666e808a6e8763402558223e84f3c48e1d47d11cc72c659"
 }

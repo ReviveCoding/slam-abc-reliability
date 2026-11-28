@@ -1,0 +1,27 @@
+{
+  "environment_sha256": "6bf1f583dead4f204524712b3ecad9267dba09b350a19bc5622776f4ae938079",
+  "files": [
+    {
+      "bytes": 603244314,
+      "path": "results/v10_baselines/calibration/pair_rows.csv",
+      "sha256": "caaf28baa292675f0b8d1d898c741eea5433e5181074c7a183f8a9bc3fd65d09"
+    },
+    {
+      "bytes": 53223001,
+      "path": "results/v10_baselines/open3d_calibration/pair_rows.csv",
+      "sha256": "268fb569e8c1156c004fa4f6f6c335ec330cb7ba9cf44064eaeea67f93b40dc8"
+    },
+    {
+      "bytes": 193124956,
+      "path": "results/v10_baselines/sparse_blind/pair_rows.csv",
+      "sha256": "d80ec5c100dd6a4f36c89a4b661c1742d9bfb66730d3e5d209ab32e0f0485ef5"
+    },
+    {
+      "bytes": 52944379,
+      "path": "results/v10_baselines/open3d_blind/pair_rows.csv",
+      "sha256": "1bb9131edb8f4ccaf5fdcee93b7af571d1e46fc4306e01799aafa2557c78b964"
+    }
+  ],
+  "schema": "slam-abc-v10-raw-artifacts-1",
+  "sha256": "42ead6c62b2a5ba17652a13c4ab82b59f718120e1d0aed94a1eafe4a60f6b956"
+}

@@ -1,0 +1,37 @@
+{
+  "blind_test": true,
+  "comparisons": 35,
+  "diagnostic": {
+    "balanced_best_pair_gain": 0.1971687811676549,
+    "balanced_best_record": "rgbd_dataset_freiburg3_structure_texture_far",
+    "balanced_leave_best_record_mean_pair_gain": -0.025771692272641623,
+    "balanced_mean_pair_gain": 0.011385053300741133,
+    "balanced_median_pair_gain": -0.00812350760847546,
+    "balanced_negative_records": 4,
+    "balanced_nonnegative_records": 2,
+    "balanced_worst_pair_gain": -0.06175048859030843,
+    "bootstrap_draws": 50000,
+    "bootstrap_seed": 20261128,
+    "claim_boundary": "Six independent recordings support only this frozen blind comparison. The sparse controlled-bias family is not a natural-bias or full-SLAM result.",
+    "independent_records": 6,
+    "primary_comparison": "dual_balanced versus calibration-selected mask_lm_frozen on pair_gain",
+    "primary_exact_permutation_p": 0.96875
+  },
+  "files": {
+    "diagnostic_summary.json": "1235644f501cc9f13639ad017ffa56c70be97aac10ef4dca89c1a19cf93bb8f2",
+    "paired_record_statistics.csv": "38ee517aa06066c293612acf82deb0d330e96e919611391d3f28d2a23ef81a79",
+    "physical_pair_counts.csv": "41639eb5ac58aa6ed2517ea10d8a4e3f4acff3bb3b33ca09f196e95eed04733b",
+    "selected_record_metrics.csv": "490b1754879f76495206ede40b596cbbc5a7698c7d55a82b4572e57bd37e80c1"
+  },
+  "records": [
+    "rgbd_dataset_freiburg3_nostructure_texture_far",
+    "rgbd_dataset_freiburg3_sitting_halfsphere",
+    "rgbd_dataset_freiburg3_sitting_rpy",
+    "rgbd_dataset_freiburg3_structure_texture_far",
+    "rgbd_dataset_freiburg3_walking_halfsphere",
+    "rgbd_dataset_freiburg3_walking_rpy"
+  ],
+  "sha256": "1b7fddd560d32c276423bf9c75fe7e042f26ca3d5cbdbb9ade3b89692a1fdd93",
+  "sparse_completion_sha256": "aa4f983e4ed5a129c91c3cc468f9843ffd8b7e81705598da0b554cb73d7c9dc9",
+  "split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd"
+}

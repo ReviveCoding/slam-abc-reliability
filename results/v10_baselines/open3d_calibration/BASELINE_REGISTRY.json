@@ -1,0 +1,44 @@
+{
+  "open3d_color_d030": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_color",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.03,\"term\":\"color\"}",
+    "sha256": "c86d6726f954ae7028300f83a54984280a66d3e4536d7d6140ea1f800152b269",
+    "variant": "identity"
+  },
+  "open3d_color_d050": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_color",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.05,\"term\":\"color\"}",
+    "sha256": "431ddbdd69b2568c39fd238035d486e36459e1800bbd74f9c1762971a5d1f580",
+    "variant": "identity"
+  },
+  "open3d_color_d070": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_color",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.07,\"term\":\"color\"}",
+    "sha256": "f4f6d0d9a334947a637e1eb7e209e6d7cfc85176e7b0ea03fee43628c2bc92ea",
+    "variant": "identity"
+  },
+  "open3d_hybrid_d030": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_hybrid",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.03,\"term\":\"hybrid\"}",
+    "sha256": "a82f480f471d4239ed0f42cf91779d3f863708e9e61786779620e1e617331155",
+    "variant": "identity"
+  },
+  "open3d_hybrid_d050": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_hybrid",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.05,\"term\":\"hybrid\"}",
+    "sha256": "dfea5d53f633bc266dcbcab1a50c14ad27b5a3f62c4b8395555065a8610a0aff",
+    "variant": "identity"
+  },
+  "open3d_hybrid_d070": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_hybrid",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.07,\"term\":\"hybrid\"}",
+    "sha256": "e6ac42162dab0f94130797edaf1807d648a3f348f8b5582e0202370af0b49af9",
+    "variant": "identity"
+  }
+}

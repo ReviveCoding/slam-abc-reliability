@@ -1,0 +1,206 @@
+{
+  "schema": "slam-abc-v10-portable-data-receipt-1",
+  "source_plan_amendment_sha256": "3d17408a3bb5f4f60fb167486199cddc716b9ec54a42d0ad65e5fb73911b92f3",
+  "subset_preparation_sha256": "dfeda5b2f7ca062d55399cea00b52a1c85ac2fb07772d28cb79c6e115a60d282",
+  "inspection_source_plan_sha256": "3d17408a3bb5f4f60fb167486199cddc716b9ec54a42d0ad65e5fb73911b92f3",
+  "sealed_split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd",
+  "records": [
+    {
+      "name": "fr3_sitting_static",
+      "role": "calibration",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_static",
+      "archive_name": "rgbd_dataset_freiburg3_sitting_static.tgz",
+      "archive_sha256": "6239d4b7f6edcab719b51c76434acdc238d03dad666758b51e6046992a7c3914",
+      "source_content_sha256": "3aa0e1431ca68b283eb9bb945561edcae4667e5d6ccd779b76139fc0dde90bcd",
+      "subset_manifest_sha256": "4f66bd0d6741cd063eb93cee6869d3c7faddc5ad77f42914de3ca15db713fa5c",
+      "readiness": {
+        "valid_physical_pairs": 238,
+        "mean_correspondences": 650.4285714285714,
+        "baseline_pose_valid_fraction": 1.0,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 238,
+        "baseline_end_to_end_seconds_sum": 46.66150450013811
+      }
+    },
+    {
+      "name": "fr3_sitting_xyz",
+      "role": "calibration",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_xyz",
+      "archive_name": "rgbd_dataset_freiburg3_sitting_xyz.tgz",
+      "archive_sha256": "05c071672cda22a668860a935124737a4eb4fa772cbad372e73d5a99ce4be205",
+      "source_content_sha256": "4f43aa2cb2611f28ed2471e75377980ab2f2d2b2b2c00d43048b3d75624ab49e",
+      "subset_manifest_sha256": "43c597c9a04029224852602a48a0e7143d107e8eac3c7228253c3328fed9f7da",
+      "readiness": {
+        "valid_physical_pairs": 235,
+        "mean_correspondences": 364.97058823529414,
+        "baseline_pose_valid_fraction": 1.0,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 238,
+        "baseline_end_to_end_seconds_sum": 46.20551649987465
+      }
+    },
+    {
+      "name": "fr3_walking_static",
+      "role": "calibration",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_static",
+      "archive_name": "rgbd_dataset_freiburg3_walking_static.tgz",
+      "archive_sha256": "8aca832bf01746aa95fcc0b15bf42d78ad3bb8edef672ba4cc94a404b194f6c1",
+      "source_content_sha256": "a54c56d1b4481b2115f0dd1adadc70dacdf64657dede76c0334de300322c0d7f",
+      "subset_manifest_sha256": "e663aadf2c48875f9aefb7614f2c2d0924e13ac30fad131bcb5dc56188fa2097",
+      "readiness": {
+        "valid_physical_pairs": 237,
+        "mean_correspondences": 300.3544303797468,
+        "baseline_pose_valid_fraction": 1.0,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 237,
+        "baseline_end_to_end_seconds_sum": 46.268700900662225
+      }
+    },
+    {
+      "name": "fr3_walking_xyz",
+      "role": "calibration",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_xyz",
+      "archive_name": "rgbd_dataset_freiburg3_walking_xyz.tgz",
+      "archive_sha256": "1459e9488ac0e61a2ec80dfbc35cfb77942f6d8eabded1c8d26a70be650d0e1d",
+      "source_content_sha256": "d508990f415f1d290a6dc1e7236863b2d1ac850280e960b8dbb3e8fd4c58ea3e",
+      "subset_manifest_sha256": "f4002c4fd2aa6707d17f736fa7f3c28d93ed7f019de85bef0198835643eab592",
+      "readiness": {
+        "valid_physical_pairs": 223,
+        "mean_correspondences": 204.78242677824267,
+        "baseline_pose_valid_fraction": 0.9456066945606695,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 239,
+        "baseline_end_to_end_seconds_sum": 43.901366501057055
+      }
+    },
+    {
+      "name": "fr3_sitting_rpy",
+      "role": "blind",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_rpy",
+      "archive_name": "rgbd_dataset_freiburg3_sitting_rpy.tgz",
+      "archive_sha256": "2ac397fff9e21cbfad707d549bc07b83d27fe02f59f3678072e9a7bba684a67e",
+      "source_content_sha256": "21830101a77098f497c3c482dafa15dd981264edb9f7c26af95037c80d2b777e",
+      "subset_manifest_sha256": "7442b18364f8b7a6326496b061069282ffa12115ab540d1849eaf635d2a60877",
+      "readiness": {
+        "valid_physical_pairs": 214,
+        "mean_correspondences": 412.39915966386553,
+        "baseline_pose_valid_fraction": 0.8991596638655462,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 238,
+        "baseline_end_to_end_seconds_sum": 42.899979100271594
+      }
+    },
+    {
+      "name": "fr3_sitting_halfsphere",
+      "role": "blind",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_halfsphere",
+      "archive_name": "rgbd_dataset_freiburg3_sitting_halfsphere.tgz",
+      "archive_sha256": "ba9f0fab0d07e22f04fbfae16eb4e3fb44088a32c920ad36c782b5024ed4b767",
+      "source_content_sha256": "f5ae3a33071334a87d118d1f7807bcfad3ebd4e698ae70c49cc095c6a22b289d",
+      "subset_manifest_sha256": "65c0b769d2be91ee94ce45bba796b8a03996cdce70751cf4257c643f803768fb",
+      "readiness": {
+        "valid_physical_pairs": 231,
+        "mean_correspondences": 423.42857142857144,
+        "baseline_pose_valid_fraction": 0.9831932773109243,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 238,
+        "baseline_end_to_end_seconds_sum": 43.19034350023139
+      }
+    },
+    {
+      "name": "fr3_walking_rpy",
+      "role": "blind",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_rpy",
+      "archive_name": "rgbd_dataset_freiburg3_walking_rpy.tgz",
+      "archive_sha256": "8727e72a01da0150996aa98a63682e1798e4d6d196c30d35e8f693b33fba3d5d",
+      "source_content_sha256": "508671f45599cd29e6f9ab5fdfd92940276fa886393eaa31880e1899ca8eddc8",
+      "subset_manifest_sha256": "7c74ad6de2ebafeb005f16fa03d2b43bf34037cd0e20c96c061415e797fe228f",
+      "readiness": {
+        "valid_physical_pairs": 225,
+        "mean_correspondences": 303.73221757322176,
+        "baseline_pose_valid_fraction": 0.9497907949790795,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 239,
+        "baseline_end_to_end_seconds_sum": 41.87359430058859
+      }
+    },
+    {
+      "name": "fr3_walking_halfsphere",
+      "role": "blind",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_halfsphere",
+      "archive_name": "rgbd_dataset_freiburg3_walking_halfsphere.tgz",
+      "archive_sha256": "c4984f4894724398590dcf18c3d9d54dbb76cce925d51695f44ad8e697fc8458",
+      "source_content_sha256": "75f78eeab60a7ed4af5017b7d94279e537770cea33174424bb6e3d7fc3c03895",
+      "subset_manifest_sha256": "d78e8b1ad4cd69892495e2be4d63d864fe190c6c6cd18a963555b0fde0f663ba",
+      "readiness": {
+        "valid_physical_pairs": 235,
+        "mean_correspondences": 290.50840336134456,
+        "baseline_pose_valid_fraction": 0.9915966386554622,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 238,
+        "baseline_end_to_end_seconds_sum": 42.76355399977183
+      }
+    },
+    {
+      "name": "fr3_nostructure_texture_far",
+      "role": "blind",
+      "canonical_id": "rgbd_dataset_freiburg3_nostructure_texture_far",
+      "archive_name": "rgbd_dataset_freiburg3_nostructure_texture_far.tgz",
+      "archive_sha256": "e4a921052d342fd52fac74509bb75f65149acbda3d31b25f36402041625fdba9",
+      "source_content_sha256": "c574a2e97da5b55c7343192be810a64851991f2764a7649134e6516451d2a121",
+      "subset_manifest_sha256": "90f7348ace5dfd691421624d03fb443298412f6d671d0735f5f635b1204bab16",
+      "readiness": {
+        "valid_physical_pairs": 236,
+        "mean_correspondences": 744.1470588235294,
+        "baseline_pose_valid_fraction": 0.9915966386554622,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 238,
+        "baseline_end_to_end_seconds_sum": 34.78495430009207
+      }
+    },
+    {
+      "name": "fr3_structure_texture_far",
+      "role": "blind",
+      "canonical_id": "rgbd_dataset_freiburg3_structure_texture_far",
+      "archive_name": "rgbd_dataset_freiburg3_structure_texture_far.tgz",
+      "archive_sha256": "3f58c707f54c93b68fecd77293630e96a76d7b0f2703eb8ad9cff45ba4bbb81a",
+      "source_content_sha256": "46ef8a7d44ec3951d3e1fa04117f518295778df910b685acd032b4e03a974887",
+      "subset_manifest_sha256": "8d8baa1974d1554c6be91c596f85a0c54a9f2d40881336cc6251943554221999",
+      "readiness": {
+        "valid_physical_pairs": 238,
+        "mean_correspondences": 1074.2310924369747,
+        "baseline_pose_valid_fraction": 1.0,
+        "intrinsics_verified": true,
+        "depth_scale_verified": true,
+        "runtime_logging_enabled": true,
+        "timed_pairs": 238,
+        "baseline_end_to_end_seconds_sum": 40.222874999279156
+      }
+    }
+  ],
+  "excluded_readiness_record": {
+    "canonical_id": "rgbd_dataset_freiburg3_nostructure_notexture_far",
+    "mean_correspondences": 9.235294117647058,
+    "baseline_pose_valid_fraction": 0.6848739495798319,
+    "reason": "failed preregistered readiness before any method-loss evaluation"
+  },
+  "sha256": "660bf4198bf7497af5434254b4b2e68f1a3b3209b01f1c65d7b1117638a2ccf6"
+}

@@ -1,0 +1,74 @@
+{
+  "calibration_sha256": "cb757c25b23204d7c2862ef94672fb0b2a6cb89456b9b13fea97bb6ce24f1988",
+  "config": {
+    "ap3p": {
+      "confidence": 0.99,
+      "iterations": 100,
+      "lm_iterations": 50,
+      "reprojection_px": 6.0
+    },
+    "epnp": {
+      "confidence": 0.99,
+      "iterations": 300,
+      "lm_iterations": 50,
+      "reprojection_px": 2.0
+    },
+    "iterative": {
+      "confidence": 0.99,
+      "iterations": 100,
+      "lm_iterations": 50,
+      "reprojection_px": 3.0
+    },
+    "mask_lm": {
+      "confidence": 0.99,
+      "iterations": 100,
+      "lm_iterations": 50,
+      "reprojection_px": 8.0
+    },
+    "p3p": {
+      "confidence": 0.99,
+      "iterations": 300,
+      "lm_iterations": 50,
+      "reprojection_px": 6.0
+    }
+  },
+  "config_hashes": {
+    "ap3p_frozen": "e8d60c09f3c8a32f0ba00146f1683b6b227d25310e431ea4365fe2dd9ee9554c",
+    "epnp_frozen": "93d01034336db05e9aff0b2e15ab40a9a512efda5d02946216a35635490328b3",
+    "iterative_frozen": "353cb77f9bd8da41d9f0ed43220f75d167f7a25da01295c90d6a1be845ea67ae",
+    "mask_lm_frozen": "8976f7a9d6329cc4e6b29f6fcd9dafb216e50dc4574ab51e42720075ff65b0c0",
+    "p3p_frozen": "c23baa5f9ea460f945fe311c2059b550125e348d0a44daac3ad1f06c0939254d"
+  },
+  "files": {
+    "CONFIG_HASHES.txt": "39b6d597ded2930d84973a55d4c5d894e830a49a47d585d7415866dad73a003d"
+  },
+  "primary_tier1": {
+    "candidate": "mask_lm_c1",
+    "config_sha256": "0e849d11a1da2455663df1e9b48346cc466baa4fceb00af1ecc1664fa680bd01",
+    "method": "mask_lm_frozen",
+    "selection_order": [
+      "severe_harm",
+      "failures",
+      "worst_record_loss",
+      "record_equal_loss",
+      "runtime"
+    ],
+    "solver": "mask_lm"
+  },
+  "selection": {
+    "ap3p": "ap3p_c7",
+    "epnp": "epnp_c11",
+    "iterative": "iterative_c3",
+    "mask_lm": "mask_lm_c1",
+    "p3p": "p3p_c17"
+  },
+  "selection_order": [
+    "severe_harm",
+    "failures",
+    "worst_record_loss",
+    "record_equal_loss",
+    "runtime"
+  ],
+  "sha256": "7e70138add55ab09b48f6275bc6d6d2d4a2c55231dc8d3a39f862e69e49ae878",
+  "split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd"
+}

@@ -1,0 +1,21 @@
+{
+  "decisions": {
+    "cross_family_competitive": false,
+    "local_ba_accuracy_go": false,
+    "natural_bias_pilot_go": false,
+    "orb_slam2_full_system_go": false,
+    "orb_slam2_odometry_go": false,
+    "orb_slam3_go": false,
+    "pairwise_accuracy_passed": false,
+    "pregate_v10_efficiency_go": false,
+    "runtime_contract_passed": true,
+    "trajectory_accuracy_passed": false
+  },
+  "files": {
+    "DOWNSTREAM_READINESS.json": "92e078885f263ef9a781917700bf0411ce82a33bd1d8b1cffdae89ddde5ba611"
+  },
+  "no_go_is_protocol_enforcement": true,
+  "sha256": "1667fc9a4d0ebd670afdf6214bb914b68d017731b77af3b7e4a45851db9f3d72",
+  "sparse_completion_sha256": "aa4f983e4ed5a129c91c3cc468f9843ffd8b7e81705598da0b554cb73d7c9dc9",
+  "split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd"
+}

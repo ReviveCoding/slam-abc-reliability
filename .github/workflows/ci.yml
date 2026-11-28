@@ -2,7 +2,7 @@ name: private-ci
 
 on:
   push:
-    branches: [main]
+    branches: [main, exp/v10-standard-baselines]
   pull_request:
   workflow_dispatch:
 
@@ -31,3 +31,29 @@ jobs:
           OPENBLAS_NUM_THREADS: "1"
           OMP_NUM_THREADS: "1"
         run: python scripts/audit_v9.py
+
+  v10-contract:
+    if: github.ref == 'refs/heads/exp/v10-standard-baselines' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11.9"
+          cache: pip
+          cache-dependency-path: requirements-v10-lock.txt
+      - name: Install frozen v10 environment
+        run: |
+          python -m venv .venv-v10
+          .venv-v10/bin/python -m pip install --upgrade pip
+          .venv-v10/bin/python -m pip install -r requirements-v10-lock.txt
+      - name: V10 tests and smoke
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+          MKL_NUM_THREADS: "1"
+        run: |
+          .venv-v10/bin/python -m pytest -q
+          .venv-v10/bin/python scripts/check_v10_environment.py --environment-only
+          .venv-v10/bin/python experiments/run_v10_baseline_smoke.py

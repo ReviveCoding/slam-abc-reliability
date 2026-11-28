@@ -1,0 +1,639 @@
+{
+  "ap3p_c0": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "16476c7e37431edf8d15967d95cda2c9b926ed2fb98447e1bad0af10912e1605",
+    "variant": "candidate"
+  },
+  "ap3p_c1": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "e1100f338b13fba711678a7d82f43b820a737241d2e0a6a83592dcecec1e0d49",
+    "variant": "candidate"
+  },
+  "ap3p_c10": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "1f70f0acd8f57a12eb4baacde0591a69e32b95591c5f12b85127ef219ce7a313",
+    "variant": "candidate"
+  },
+  "ap3p_c11": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "f12daae1181c482ca302193d076d0ce7e60326ac76d4bc256a6400e35d0aab96",
+    "variant": "candidate"
+  },
+  "ap3p_c12": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "236fbb390c889d4409e341e32be55a433a7de6ba771ddb1981d56617a551f3be",
+    "variant": "candidate"
+  },
+  "ap3p_c13": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "210c2d350739863b2c33c90f930350ba1de2c5f2ffa1f24c6d5e731ffbb46ec4",
+    "variant": "candidate"
+  },
+  "ap3p_c14": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "a58068f6bf44d45d708048a96dac9ea4d7fb5e5b01dc12419b08b216b045ae14",
+    "variant": "candidate"
+  },
+  "ap3p_c15": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "1d03a26bb76d7f5452047ea88e98ff3f7e4eddf0da6779af9b7a9c7a18bc8004",
+    "variant": "candidate"
+  },
+  "ap3p_c16": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "3dbb7ee663f2a1d304807a7bd658723ffbd445f1bda8de19322d8620ad3b0755",
+    "variant": "candidate"
+  },
+  "ap3p_c17": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "ee9473289c63663cb40a972912f59f267d9ce673fa27bab6b77fe6677e5651c9",
+    "variant": "candidate"
+  },
+  "ap3p_c18": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "f8b720f1288462c729eb2d08857e7000f76db2ac9829af4af943bf1bf6507ab7",
+    "variant": "candidate"
+  },
+  "ap3p_c19": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "901ee84a058e9ed11d9b81ef4c3fe82b9b6e4ba121a2a13a6b6b4a861562f4e9",
+    "variant": "candidate"
+  },
+  "ap3p_c2": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "c5605b884c774814bbcf3b8480fc4cce22b54e8d7e270bd647708c6da1586633",
+    "variant": "candidate"
+  },
+  "ap3p_c3": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "aba0e56bd3691e9f6ec26833fe60e6484691f32f5834a3304516c2fadc09102d",
+    "variant": "candidate"
+  },
+  "ap3p_c4": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "c5b0fed08e395798a01badc275aa210246fd17c9355da6b0d2f06459fae0c8fc",
+    "variant": "candidate"
+  },
+  "ap3p_c5": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "2fcfeac870b66025b715b61f483d3465c24aed32feeb05c78c6bc82de2ac194a",
+    "variant": "candidate"
+  },
+  "ap3p_c6": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "ca838cd3e6c1d510ad17b67c2fb2f3c4d48c5e6bc4b9fe6c4c70f009217b1bb0",
+    "variant": "candidate"
+  },
+  "ap3p_c7": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "d94dd4a3a24d6ddaaa531e92f55b96eb0934d3af40687ffa0574f61a5e13387f",
+    "variant": "candidate"
+  },
+  "ap3p_c8": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "ed54ba0ed09f57e5f6b1d76bf0fb63cb766348315494829a03670924489a0daa",
+    "variant": "candidate"
+  },
+  "ap3p_c9": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "dad7c23fbded9ebdd1b6d5dfaa9124cf1fadeeec0d6e9357c69f6cd1fccd3820",
+    "variant": "candidate"
+  },
+  "ap3p_default": {
+    "library": "opencv-4.10.0",
+    "method": "ap3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "a0628bbaa4d1f1244ee2792d92ca02ab35a2e7633695320633bfff7d7292a884",
+    "variant": "library_default"
+  },
+  "epnp_c0": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "39a181d69f8acd88da9f3426d7b5293fa7cc75a6c06d91fe883e07f42309496c",
+    "variant": "candidate"
+  },
+  "epnp_c1": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "30cf413e6b3263199ebd09e69d43a93949629d3554317951cc17f486b1ce2dfe",
+    "variant": "candidate"
+  },
+  "epnp_c10": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "c69237d06bc5fef0d1221ee5f0b11831ed51baf9a911109897a5a82d016a65bf",
+    "variant": "candidate"
+  },
+  "epnp_c11": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "cee4538fef59c01b0f4d3b01dfdf0bba31dfe8704ef0346371490aabb6ce412a",
+    "variant": "candidate"
+  },
+  "epnp_c12": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "ad8f496a19938664911697192d04d431d4817011a60fd28482bf7c3425a8b9f2",
+    "variant": "candidate"
+  },
+  "epnp_c13": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "ba6239a19cb2390501beb9d43dee1c2fa2ffee7fd7f6fb9b1a4f577a983f7a24",
+    "variant": "candidate"
+  },
+  "epnp_c14": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "c2b1f53c79de60de0b92e3e878ec9760dc50b74b65db5bbae28fb4a63a16a0ff",
+    "variant": "candidate"
+  },
+  "epnp_c15": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "6e1226759d719a260b8bf3b675616f989a11d00501e6f0eec4c269f17a7bd66f",
+    "variant": "candidate"
+  },
+  "epnp_c16": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "dc37feabaa10fd7200f8a0e63b862d6740fd160d0c0feda4c7cf265a3455c45e",
+    "variant": "candidate"
+  },
+  "epnp_c17": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "5fbea3f4b5fd3c8ae3c5b034a62f573f727ad1ef62be1fa42f6ca943ed2efde2",
+    "variant": "candidate"
+  },
+  "epnp_c18": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "67cba03fdd086ee3cdc34a770cb181a978d5b94711e28ddf63f4d76d9314cca9",
+    "variant": "candidate"
+  },
+  "epnp_c19": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "41c772975aa13cccfb538cd305750f1e9e14ab980e90477fb13fd9eb6eb8b737",
+    "variant": "candidate"
+  },
+  "epnp_c2": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "fa02bcb36821d5543277b3815f3929db807ed35aec7da53b287f791348f16162",
+    "variant": "candidate"
+  },
+  "epnp_c3": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "f2487a795f5497e4eaf10df61a10bba90c61c1172b217fde832e56339d034845",
+    "variant": "candidate"
+  },
+  "epnp_c4": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "b14155bf822306d3e563f2d43edd0f3a527f15ab7f114b6d900d55effdaa63ae",
+    "variant": "candidate"
+  },
+  "epnp_c5": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "169beefbf84139190d33684e182423654cdc912883d76ef1af6c81829d4cb4f0",
+    "variant": "candidate"
+  },
+  "epnp_c6": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "59b81128ee4c9e569a40c223f31ed61750524fe73ba019231da1da2324defcfd",
+    "variant": "candidate"
+  },
+  "epnp_c7": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "f43ff18d0c25ad571ae2d5f446786f952467de65a66962ac6b2351ef372d9f69",
+    "variant": "candidate"
+  },
+  "epnp_c8": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "cbe32115f10d3e03476858fdcb9acc29aa2e43fac39eb82ffacf91de702ac865",
+    "variant": "candidate"
+  },
+  "epnp_c9": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "f15ba5e67cb165a53933f10e74ce8f2e669fc9f0fb1c736ca882d7a6e70ff515",
+    "variant": "candidate"
+  },
+  "epnp_default": {
+    "library": "opencv-4.10.0",
+    "method": "epnp",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "9f41e18bf322ace68c8ac9033ee796aeb763becbe871af9cc14b43be3a611215",
+    "variant": "library_default"
+  },
+  "iterative_c0": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "be1eb6cc051bd63f58b03683eb6e481a6ee999c89d7f916d7f1d53b9c860e2f9",
+    "variant": "candidate"
+  },
+  "iterative_c1": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "330ae623d6b709347ce089da1de10980b214535e5403f5f8b81e6b3a8629adbf",
+    "variant": "candidate"
+  },
+  "iterative_c10": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "524171464049f011f41593c4ce5bc686d5d4e480f163f22f483c872336786a92",
+    "variant": "candidate"
+  },
+  "iterative_c11": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "aae1aa34defb9bd0f1a603419faa74063258332b41065335754328fb3a447089",
+    "variant": "candidate"
+  },
+  "iterative_c12": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "0b9ed1f5fe92aa42a1fe05903fee61673ad33da000c54330743ae7236fb1e457",
+    "variant": "candidate"
+  },
+  "iterative_c13": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "27f5e5cb648af2d8f4562b6356a256bf5a8d5e3857e90680a39f065f4dd94880",
+    "variant": "candidate"
+  },
+  "iterative_c14": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "69a4c718d45832f65c627d982a6b3d1ccbff83d0cf516717abdfa8d866115152",
+    "variant": "candidate"
+  },
+  "iterative_c15": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "294e83adb0af1b0df37c4a9d8bb81ffc64edaccb03351670457616a03b18974b",
+    "variant": "candidate"
+  },
+  "iterative_c16": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "bf246f68fbe692d4e213ef49ef1de2f3167859faf610314be374131bce530d0d",
+    "variant": "candidate"
+  },
+  "iterative_c17": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "edd360c63e0b967909079754147b95e62e21fce784847665ee62ff17e53c34e8",
+    "variant": "candidate"
+  },
+  "iterative_c18": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "13aa7157d1d778d53c5c2b6ce40bd9d7a88e63f06094d8a9102485a8faa502f6",
+    "variant": "candidate"
+  },
+  "iterative_c19": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "7489795c4cea4d72f50960eb1a07c889812e3876c6dcc9ca6103f6d4c87af681",
+    "variant": "candidate"
+  },
+  "iterative_c2": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "98447bd85ba32faca3b1d49410e2b6ede5ef938779c07fec041424ca7dc1f10d",
+    "variant": "candidate"
+  },
+  "iterative_c3": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "880f23d45fa742ed17a49d9db13f95131345981a1f4f4a1a482e5446c4c3dfcd",
+    "variant": "candidate"
+  },
+  "iterative_c4": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "3b955a5723a6c225c65e69d54163a6c78088f3458ffba1bbe5918d9d32dc0a98",
+    "variant": "candidate"
+  },
+  "iterative_c5": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "695ae0ac9225a5d732c6f5c3fb743e5d9619610a7451b2c7b17d56eab8a40666",
+    "variant": "candidate"
+  },
+  "iterative_c6": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "c2f1a101e55ea69b45240deb8864b9dd74cbfc830863905e25821d36a0ae718e",
+    "variant": "candidate"
+  },
+  "iterative_c7": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "e3ca89f7601c4fdeab606dc148be771e988edd1fcfead1f3f8769a193b192949",
+    "variant": "candidate"
+  },
+  "iterative_c8": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "e4d9dc35df45c39e4ab9e1efbec39faeb33b4df7dd11e460f9ee1b923023ed01",
+    "variant": "candidate"
+  },
+  "iterative_c9": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "58d113e14918ba7bb7e7fde78a8f35e5456b35ed62c5023e93e85f0b91b2b8fa",
+    "variant": "candidate"
+  },
+  "iterative_default": {
+    "library": "opencv-4.10.0",
+    "method": "iterative",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "66108298c4521710d04d537064e1f5881bc6fed939fb37a2dbc8a486f7dca9f6",
+    "variant": "library_default"
+  },
+  "mask_lm_c0": {
+    "library": "opencv-4.10.0",
+    "method": "mask_lm",
+    "parameters_json": "{\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"ransac\":false}",
+    "sha256": "7a530d2537211dbe0ac160bdd96d7f3424b3629a6f9de09b6acb70f5d8697cb9",
+    "variant": "candidate"
+  },
+  "mask_lm_c1": {
+    "library": "opencv-4.10.0",
+    "method": "mask_lm",
+    "parameters_json": "{\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"ransac\":false}",
+    "sha256": "0e849d11a1da2455663df1e9b48346cc466baa4fceb00af1ecc1664fa680bd01",
+    "variant": "candidate"
+  },
+  "mask_lm_default": {
+    "library": "opencv-4.10.0",
+    "method": "mask_lm",
+    "parameters_json": "{\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"ransac\":false}",
+    "sha256": "41a0f0d2d7931be37989e5cc7e8713bae818d823ebbeccd5dacd83debe3e9513",
+    "variant": "library_default"
+  },
+  "open3d_color_identity": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_color",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.03,\"term\":\"color\"}",
+    "sha256": "c86d6726f954ae7028300f83a54984280a66d3e4536d7d6140ea1f800152b269",
+    "variant": "identity"
+  },
+  "open3d_color_pnp": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_color",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"pnp\",\"iterations\":[20,10,5],\"max_depth_diff\":0.03,\"term\":\"color\"}",
+    "sha256": "1473d206804ca77a71f6f535368c7a3fe33c468128b81b37b96b3a5f6bb7eceb",
+    "variant": "pnp"
+  },
+  "open3d_hybrid_identity": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_hybrid",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"identity\",\"iterations\":[20,10,5],\"max_depth_diff\":0.03,\"term\":\"hybrid\"}",
+    "sha256": "a82f480f471d4239ed0f42cf91779d3f863708e9e61786779620e1e617331155",
+    "variant": "identity"
+  },
+  "open3d_hybrid_pnp": {
+    "library": "open3d-0.19.0",
+    "method": "open3d_hybrid",
+    "parameters_json": "{\"depth_scale\":5000.0,\"depth_trunc\":4.0,\"initialization\":\"pnp\",\"iterations\":[20,10,5],\"max_depth_diff\":0.03,\"term\":\"hybrid\"}",
+    "sha256": "2a41957b78b0fa558caa075c038d44a4623e9029c4e099d0b576262da5be96d6",
+    "variant": "pnp"
+  },
+  "p3p_c0": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "4ad5eeb0d5fb1c7a8192da7d4df390b7170339630451d6e813f8ea80ca10d9f3",
+    "variant": "candidate"
+  },
+  "p3p_c1": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "176eb4a9638a9d59ed186a409107bee6680caecb3cd32c78fdb61b78676451da",
+    "variant": "candidate"
+  },
+  "p3p_c10": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":2.0}",
+    "sha256": "df1d08c68ac3680a4585f8499624ca97a50841b99932c077998cc970ba098618",
+    "variant": "candidate"
+  },
+  "p3p_c11": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":2.0}",
+    "sha256": "25b09d2f9602c113674ffb4cd1cf293007a869087e89bde87347dbb7c00bd6aa",
+    "variant": "candidate"
+  },
+  "p3p_c12": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "fdf74e323081efbbc66f650c1b78978643d9cc7ecda7ad3c28aedc671fec96fb",
+    "variant": "candidate"
+  },
+  "p3p_c13": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "ceebe1ae9bb2dce1f12404750371e9ad9ec84564da0838ba20e1c4bcd9f84276",
+    "variant": "candidate"
+  },
+  "p3p_c14": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "3cd8fb2e926a40fb400e76d5669493873ad2a078311f34003b3ab5ecd8b64b43",
+    "variant": "candidate"
+  },
+  "p3p_c15": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "c61cea831d950d8aee4cad387e34c87af7ab29cb65f7f8fe27677ddf0e0b7d1f",
+    "variant": "candidate"
+  },
+  "p3p_c16": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "8d5bbfa7c24f3b4a39b84df87f21b79a9acdf6e6b2ab548e98fa0d33bdc438f3",
+    "variant": "candidate"
+  },
+  "p3p_c17": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "1e5c83b33985cc961c02f855bb7f6cec3529c011d55afe56cb4528b968f4ccea",
+    "variant": "candidate"
+  },
+  "p3p_c18": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "52fdc6a13375880f9cbda7dfe9daf4a3b35c18a94265e4006f527d5f5abdb124",
+    "variant": "candidate"
+  },
+  "p3p_c19": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":300,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "81d9c3833799481f43df83f396e0e6eddc98cedb25764cfb6c089b36b87c0d53",
+    "variant": "candidate"
+  },
+  "p3p_c2": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":3.0}",
+    "sha256": "b3025f66e0b596675541311039ccf52cd2182ecd4e886059c46c8fe15b1cb67c",
+    "variant": "candidate"
+  },
+  "p3p_c3": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":3.0}",
+    "sha256": "b33f3002f91832c296990084d43bf5a834f6972fae2be0a00e8e3f7db0c5d121",
+    "variant": "candidate"
+  },
+  "p3p_c4": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":4.0}",
+    "sha256": "850abb351fc1bc12206e8526333dbf8dc05dab4068953b111a8873c0b82ec8af",
+    "variant": "candidate"
+  },
+  "p3p_c5": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":4.0}",
+    "sha256": "d49448acbd640d16603f344c55f8905e2c5c235a32890e097ccdc9fe23ddbc4f",
+    "variant": "candidate"
+  },
+  "p3p_c6": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":6.0}",
+    "sha256": "d201efa397bfbb0248a0b0ae067e5abe0168e55e15b770b26b820bc16f9a4fe6",
+    "variant": "candidate"
+  },
+  "p3p_c7": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":6.0}",
+    "sha256": "2432926a7adc8847d9bb3d1d8142ef386a7534e58ed62f268d02fb06f8e84a82",
+    "variant": "candidate"
+  },
+  "p3p_c8": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "0f6a80d564acc7fd414506cdceec366ec442cb3c79f822f30e5dc0874e0698f1",
+    "variant": "candidate"
+  },
+  "p3p_c9": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":50,\"reprojection_px\":8.0}",
+    "sha256": "982b6437aa108d1524a352ab1d4e4484516dd37d2e1e3b729ac8916f364bc689",
+    "variant": "candidate"
+  },
+  "p3p_default": {
+    "library": "opencv-4.10.0",
+    "method": "p3p",
+    "parameters_json": "{\"confidence\":0.99,\"iterations\":100,\"lm_epsilon\":1.1920928955078125e-07,\"lm_iterations\":20,\"reprojection_px\":8.0}",
+    "sha256": "3c02427b0d64994b3a23d4a0dc067b40e1f5efe5f73af2d002b0edf289f16628",
+    "variant": "library_default"
+  }
+}

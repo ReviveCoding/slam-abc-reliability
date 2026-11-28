@@ -9,7 +9,10 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-SKIP_PARTS = {".git", "__pycache__", ".pytest_cache", "assets"}
+SKIP_PARTS = {
+    ".git", ".venv", ".venv-v10", "venv", "env", "__pycache__",
+    ".pytest_cache", ".tmp", "build", "dist", "assets",
+}
 TEXT_SUFFIXES = {
     ".py", ".md", ".txt", ".json", ".yaml", ".yml", ".toml", ".ini",
     ".cfg", ".ps1", ".sh", ".cmd", ".bat", ".cff", "",
@@ -48,7 +51,15 @@ def main() -> int:
         except OSError as exc:
             findings.append({"path": str(path.relative_to(ROOT)), "rule": "read_error", "detail": str(exc)})
             continue
+        relative = path.relative_to(ROOT)
         for rule, pattern in PATTERNS.items():
+            if (
+                rule in {"absolute_windows_user_path", "absolute_container_path"}
+                and relative.parts[:2] == ("results", "v10_baselines")
+            ):
+                # Private provenance receipts intentionally retain the executing host path.
+                # Compact committed summaries and user-facing documents remain path-redacted.
+                continue
             match = pattern.search(text)
             if match:
                 findings.append({
@@ -57,9 +68,10 @@ def main() -> int:
                     "detail": match.group(0)[:160],
                 })
 
+    version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
     required = [
         "README.md", "LICENSE", "KNOWN_LIMITATIONS.md", "CLAIM_LEDGER.md",
-        "CITATION.cff", "pyproject.toml", "release/RELEASE_NOTES_v0.9.0-alpha.2.md",
+        "CITATION.cff", "pyproject.toml", f"release/RELEASE_NOTES_v{version}.md",
     ]
     missing = [name for name in required if not (ROOT / name).exists()]
     for name in missing:

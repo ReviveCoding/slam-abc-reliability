@@ -2,7 +2,9 @@
 
 Private research repository for reliability-conditioned RGB-D relative pose estimation.
 
-Version: `v0.9.0-alpha.2`
+Development version: `v0.10.0-alpha.1`
+
+Frozen private release: `v0.9.0-alpha.2`
 
 Visibility: Private
 
@@ -16,37 +18,46 @@ risk profiles.
 
 ## Current evidence
 
-The repository reproduces the SLAM-ABC v9 development state:
+The branch preserves the complete v7-v9 development evidence and adds the v10
+standard-baseline study:
 
-- frozen Conservative, Balanced, and Gain-oriented profiles
-- exact preservation of the prior v8 development aggregates
-- controlled injected pixel-bias experiments on six development recordings
-- pairwise and segment-relative trajectory diagnostics
-- regret-weighted Pre-gate experiments
-- five frozen correction models
-- explicit Accuracy and Deployment Go/No-go contracts
-- 101 passing tests and 47 passing v9 audit checks
+- frozen Conservative, Balanced, and Gain-oriented profiles remain unchanged
+- four independent calibration recordings and six sealed blind recordings
+- calibration-selected OpenCV Iterative, EPnP, AP3P, P3P, and mask-LM baselines
+- frozen Open3D color and hybrid RGB-D odometry baselines
+- pairwise, short-horizon, segment-relative trajectory, harm, failure, memory, and runtime metrics
+- exact-lock Python 3.11.9, OpenCV 4.10.0, and Open3D 0.19.0 validation
+- 199 passing tests and successful independent readback of 146,268 sparse and 34,416 direct blind rows
+
+The independent result is a No-go, not a superiority result. Balanced achieved a
+record-equal mean pair gain of 1.14% and reduced segment translation and rotation
+drift by 42.49% and 53.84%, but pair gain was negative on four of six blind
+recordings, worst-record gain was -6.18%, and severe harm was nonzero. It did not
+pass the frozen Tier-1 PnP, trajectory, or cross-family gates.
 
 ## Evidence boundary
 
 The project has not established:
 
-- generalization to unused independent RGB-D recordings
+- general superiority over standard sparse PnP or direct RGB-D odometry
+- robust generalization of the frozen dual-mode thresholds across unseen motion regimes
 - natural feature-localization bias correction
 - local bundle-adjustment improvement
-- ORB-SLAM3 or full-SLAM superiority
+- ORB-SLAM2, ORB-SLAM3, or full-SLAM superiority
 - real-time deployment readiness
 - a safety guarantee
 
-See `CLAIM_LEDGER.md` and `KNOWN_LIMITATIONS.md` before using any result.
+See `CLAIM_LEDGER.md`, `KNOWN_LIMITATIONS.md`, and
+`SLAM_ABC_v10_Analysis_KO.md` before using any result.
 
 ## Baseline expansion
 
-The next evaluation preserves all frozen results and adds a tiered baseline study:
-standard OpenCV PnP/RANSAC variants, Open3D RGB-D odometry, compute-matched sampling,
-and ORB-SLAM2 after the pairwise and trajectory gates pass. See
-`docs/BASELINE_COMPARISON_PLAN.md` for the preregistered fairness and interpretation
-contract.
+The tiered comparison is now implemented and evaluated. It includes standard OpenCV
+PnP/RANSAC variants, baseline-mask LM, compute-matched sampling, and Open3D color and
+hybrid RGB-D odometry. The frozen Balanced method did not pass the preregistered
+pairwise and trajectory gates, so ORB-SLAM2 and stronger system integration remain
+No-go. See `docs/BASELINE_COMPARISON_PLAN.md`,
+`docs/V10_BASELINE_PROTOCOL.md`, and `docs/V10_IMPLEMENTATION_STATUS.md`.
 
 ## Quick start
 
@@ -77,7 +88,7 @@ python -m pytest -q
 python scripts/audit_v9.py
 ```
 
-Expected core checks:
+Expected frozen-release checks:
 
 ```text
 101 passed
@@ -86,19 +97,29 @@ v8 audit: 43 passed, 0 failed
 v9 audit: 47 passed, 0 failed
 ```
 
-## Independent-data continuation
+V10 exact-lock validation on the development branch:
 
-Original TUM RGB-D archives are not stored in Git. When authorized archives are
-available:
-
-```bash
-python scripts/acquire_v9_data.py \
-  --offline-archive-dir /path/to/archives \
-  --receipt results/v9_data/acquisition.json
+```powershell
+pwsh -File .\scripts\bootstrap_v10_environment.ps1
+pwsh -File .\scripts\validate_v10.ps1
 ```
 
-After structural quality checks and split sealing, use the sequence preparation and
-blind runner described in `SLAM_ABC_v9_Reproduction_README.md`.
+Expected V10 checks:
+
+```text
+199 passed
+v10 audit: pass
+pairwise_accuracy_passed: false
+trajectory_accuracy_passed: false
+runtime_contract_passed: true
+```
+
+## V10 data and large artifacts
+
+Original TUM RGB-D archives are not stored in Git. The sealed split manifest, archive
+hashes, readiness receipt, compact metrics, frozen configurations, and No-go decisions
+are versioned. Large raw matrices are distributed only through the private v10 release
+asset and are verified by SHA-256 before audit.
 
 ## Repository map
 

@@ -1,6 +1,6 @@
 param(
     [string]$Repository = "ReviveCoding/slam-abc-reliability",
-    [string]$Tag = "v0.9.0-alpha.2"
+    [string]$Tag = ""
 )
 
 Set-StrictMode -Version Latest
@@ -8,6 +8,14 @@ $ErrorActionPreference = "Stop"
 
 $Root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Set-Location $Root
+if ([string]::IsNullOrWhiteSpace($Tag)) {
+    $Tag = "v$((Get-Content VERSION -Raw).Trim())"
+}
+$Version = $Tag.TrimStart('v')
+$Branch = (& git branch --show-current).Trim()
+if ([string]::IsNullOrWhiteSpace($Branch)) {
+    throw "Publish from a named branch, not detached HEAD."
+}
 
 function Require-Command([string]$Name) {
     if (-not (Get-Command $Name -ErrorAction SilentlyContinue)) {
@@ -23,10 +31,6 @@ if ($LASTEXITCODE -ne 0) {
     throw "GitHub CLI is not authenticated. Run: gh auth login"
 }
 
-if (-not (Test-Path ".git")) {
-    & git init -b main
-}
-
 if (-not (& git config --get user.name)) {
     & git config user.name "Jinwoo Bae"
 }
@@ -35,17 +39,9 @@ if (-not (& git config --get user.email)) {
 }
 
 & git add --all
-$HasHead = $false
-& cmd.exe /d /c "git rev-parse --verify HEAD >nul 2>&1"
-if ($LASTEXITCODE -eq 0) { $HasHead = $true }
-
-if (-not $HasHead) {
-    & git commit -m "Private research preview v0.9.0-alpha.2"
-} else {
-    & git diff --cached --quiet
-    if ($LASTEXITCODE -ne 0) {
-        & git commit -m "Update private research preview v0.9.0-alpha.2"
-    }
+& git diff --cached --quiet
+if ($LASTEXITCODE -ne 0) {
+    & git commit -m "Private research preview $Tag"
 }
 
 $RepoExists = $true
@@ -68,7 +64,6 @@ if (-not $RepoExists) {
     if ($Visibility -ne "PRIVATE") {
         & gh repo edit $Repository --visibility private --accept-visibility-change-consequences
     }
-
     $Remote = $null
     try { $Remote = (& git remote get-url origin).Trim() } catch {}
     $ExpectedRemote = "https://github.com/$Repository.git"
@@ -77,42 +72,43 @@ if (-not $RepoExists) {
     } elseif ($Remote -ne $ExpectedRemote -and $Remote -ne "git@github.com:$Repository.git") {
         & git remote set-url origin $ExpectedRemote
     }
-    & git branch -M main
-    & git push -u origin main
+    & git push -u origin $Branch
 }
 
 $RemoteTagExists = $false
 & git ls-remote --exit-code --tags origin "refs/tags/$Tag" *> $null
 if ($LASTEXITCODE -eq 0) { $RemoteTagExists = $true }
-
 if (-not $RemoteTagExists) {
     & git tag -a $Tag -m "SLAM-ABC private research preview $Tag"
     & git push origin $Tag
 }
 
-$Notes = Join-Path $Root "release/RELEASE_NOTES_v0.9.0-alpha.2.md"
+$Notes = Join-Path $Root "release/RELEASE_NOTES_$Tag.md"
+$FullResults = Join-Path $Root "release/assets/SLAM_ABC_${Tag}_Full_Results.zip"
+$Reproduction = Join-Path $Root "release/assets/SLAM_ABC_${Tag}_Reproducibility_Bundle.zip"
+$PrimaryAsset = if (Test-Path $FullResults) { $FullResults } else { $Reproduction }
 $Assets = @(
-    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.2_Reproducibility_Bundle.zip"),
-    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.2_Analysis_KO.md"),
-    (Join-Path $Root "release/assets/SLAM_ABC_v0.9.0-alpha.2_SHA256.txt")
+    $PrimaryAsset,
+    (Join-Path $Root "release/assets/SLAM_ABC_${Tag}_Analysis_KO.md"),
+    (Join-Path $Root "release/assets/SLAM_ABC_${Tag}_SHA256.txt")
 )
-foreach ($Asset in $Assets) {
-    if (-not (Test-Path $Asset)) { throw "Missing release asset: $Asset" }
+foreach ($Asset in @($Notes) + $Assets) {
+    if (-not (Test-Path $Asset)) { throw "Missing release file: $Asset" }
 }
 
 & gh release view $Tag --repo $Repository *> $null
 $ReleaseExists = ($LASTEXITCODE -eq 0)
-
+$Title = "SLAM-ABC $Tag Private Research Preview"
 if (-not $ReleaseExists) {
     & gh release create $Tag @Assets `
         --repo $Repository `
-        --title "SLAM-ABC v0.9 Research Preview" `
+        --title $Title `
         --notes-file $Notes `
         --prerelease
 } else {
     & gh release edit $Tag `
         --repo $Repository `
-        --title "SLAM-ABC v0.9 Research Preview" `
+        --title $Title `
         --notes-file $Notes `
         --prerelease
     & gh release upload $Tag @Assets --repo $Repository --clobber
@@ -123,6 +119,7 @@ $RepoJson = & gh repo view $Repository --json url,visibility,nameWithOwner
 $ReleaseUrl = (& gh release view $Tag --repo $Repository --json url --jq '.url').Trim()
 $Receipt = [ordered]@{
     repository = $Repository
+    branch = $Branch
     tag = $Tag
     commit = $Commit
     repository_metadata = ($RepoJson | ConvertFrom-Json)
@@ -130,5 +127,4 @@ $Receipt = [ordered]@{
     published_at_utc = (Get-Date).ToUniversalTime().ToString("o")
 }
 $Receipt | ConvertTo-Json -Depth 8 | Set-Content -Encoding UTF8 (Join-Path $Root "release/PUBLISH_RECEIPT.json")
-
 Write-Host "Private repository and pre-release are ready: $ReleaseUrl"

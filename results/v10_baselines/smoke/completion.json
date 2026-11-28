@@ -1,0 +1,14 @@
+{
+  "blind_test": false,
+  "convention": "T_reference_current (current camera to reference camera, metres)",
+  "family": "synthetic",
+  "files": {
+    "BASELINE_REGISTRY.json": "99c75cb79d5e04668d026af23aa2609e34c734da00db4630e26c0d4a96d3a13a",
+    "pair_rows.csv": "de9b3332174bc3a0da54dbc0365b2b68b3ad7682a82bea6b4b1ecddab536c2d0",
+    "physical_pairs.csv": "649036cd89e36b1db263b9b7e9667389a6d322c5c3a9f5de16cd54124c63f925",
+    "record_metrics.csv": "db0e0376c6893325d4594fae354b19b8e61577c4b3c9b5135d57cd433272d81b",
+    "summary.csv": "7bbe93d147e10e2ce71b5fc54ad8c1165f9ee73396e3f8134918e52fd796bd2b"
+  },
+  "process_peak_rss_bytes": 115384320,
+  "sha256": "bf5a919e09a368b3e69ceffd706de15ac2cab0ff9270eb2530d7659ce4116520"
+}

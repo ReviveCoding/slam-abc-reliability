@@ -1,0 +1,13 @@
+{
+  "calibration_records": 0,
+  "config_hash_scope": "registered defaults and candidates",
+  "files": {
+    "BASELINE_REGISTRY.json": "3334c4ba5ebb7edde434410f24442c028659e24fe810b489fa6765fc9f75c5dc",
+    "CALIBRATION_RESULTS.csv": "3ac324c0117e072257bfa7a3e74a5925fa080d7ce3f9b072031ff949e6409413",
+    "CONFIG_HASHES.txt": "1862a918d68c862d73953424c5ce3aeb3ade0c49fa3ffc0c293514e7880990d3"
+  },
+  "frozen": false,
+  "selection": {},
+  "sha256": "2ae0b54b8b46be1e08d73e2ad54fc63dfa6aaddc74be75a5b5be24bea0554339",
+  "status": "blocked_no_sealed_calibration"
+}

@@ -11,6 +11,7 @@ htmlcov/
 
 # Environments
 .venv/
+.venv-v10/
 venv/
 env/
 
@@ -42,6 +43,22 @@ data/downloads/
 tmp/
 logs/
 *.log
+
+# V10 raw matrices are uploaded through GitHub Releases, not Git history
+results/v10_baselines/calibration/pair_rows.csv
+results/v10_baselines/open3d_calibration/pair_rows.csv
+results/v10_baselines/sparse_blind/pair_rows.csv
+results/v10_baselines/open3d_blind/pair_rows.csv
+
+# V10 private provenance receipts retain local execution paths and ship only in release assets
+results/v10_baselines/audit.json
+results/v10_baselines/calibration/calibration.json
+results/v10_baselines/open3d_calibration/calibration.json
+results/v10_baselines/sparse_blind/completion.json
+results/v10_baselines/open3d_blind/completion.json
+results/v10_baselines/split/manifest.json
+results/v10_baselines/data/*EXECUTION_RECEIPT.json
+results/v10_baselines/data/V10_ENVIRONMENT_VALIDATION.json
 
 # Private release assets are uploaded through GitHub Releases, not Git history
 release/assets/*.zip

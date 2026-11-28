@@ -1,0 +1,26 @@
+{
+  "decisions": {
+    "cross_family_competitive": false,
+    "local_ba_accuracy_go": false,
+    "natural_bias_pilot_go": false,
+    "orb_slam2_full_system_go": false,
+    "orb_slam2_odometry_go": false,
+    "orb_slam3_go": false,
+    "pairwise_accuracy_passed": false,
+    "pregate_v10_efficiency_go": false,
+    "runtime_contract_passed": true,
+    "trajectory_accuracy_passed": false
+  },
+  "no_go_is_protocol_enforcement": true,
+  "reasons": {
+    "local_ba": "requires frozen independent pairwise, trajectory and runtime gates",
+    "natural_bias_pilot": "requires an independent AprilGrid/checkerboard anchor manifest",
+    "orb_slam2_full_system": "requires successful ORB-SLAM2 odometry integration first",
+    "orb_slam2_odometry": "requires local BA accuracy go under the v10 protocol",
+    "orb_slam3": "requires successful ORB-SLAM2 full-system gate first",
+    "pregate_v10_efficiency": "accuracy gate must pass before deployment-efficiency optimization"
+  },
+  "schema": "slam-abc-v10-downstream-readiness-1",
+  "sparse_completion_sha256": "aa4f983e4ed5a129c91c3cc468f9843ffd8b7e81705598da0b554cb73d7c9dc9",
+  "split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd"
+}

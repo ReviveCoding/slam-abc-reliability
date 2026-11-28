@@ -1,0 +1,410 @@
+{
+  "audit": {
+    "audited": {
+      "open3d_blind": {
+        "family": "open3d",
+        "methods": 4,
+        "observations": 34416,
+        "physical_method_pairs": 5716,
+        "retained_failures": 0
+      },
+      "smoke": {
+        "family": "synthetic",
+        "methods": 5,
+        "observations": 80,
+        "physical_method_pairs": 40,
+        "retained_failures": 20
+      },
+      "sparse_blind": {
+        "family": "sparse",
+        "methods": 17,
+        "observations": 146268,
+        "physical_method_pairs": 24293,
+        "retained_failures": 5196
+      }
+    },
+    "environment_sha256": "6bf1f583dead4f204524712b3ecad9267dba09b350a19bc5622776f4ae938079",
+    "status": "pass"
+  },
+  "blind": {
+    "cross_family": {
+      "accuracy_dominance": false,
+      "checks": {
+        "at_least_two_pareto_advantages": true,
+        "better_worst_record_loss": false,
+        "dominates_mean_loss": false,
+        "dominates_rotation_rmse_deg": false,
+        "dominates_translation_rmse_m": false,
+        "failure_noninferior": false,
+        "failure_rate_noninferior": false,
+        "lower_pair_harm": true,
+        "lower_runtime": true,
+        "retains_mean_loss": false,
+        "retains_rotation_rmse_deg": true,
+        "retains_translation_rmse_m": true,
+        "severe_harm_noninferior": true,
+        "severe_noninferior": true
+      },
+      "competitive": false,
+      "details": {
+        "accuracy_fraction_threshold": 0.95,
+        "direct_end_to_end_seconds": 1.3848540677133812,
+        "direct_failure_rate": 0.0,
+        "direct_mean_loss": 0.006166181411049487,
+        "direct_method": "open3d_hybrid_frozen",
+        "direct_pair_harm": 0.40156229855959125,
+        "direct_pair_severe": 0.18530173575706432,
+        "direct_rotation_rmse_deg": 19.706003294689427,
+        "direct_translation_rmse_m": 0.8086086090735843,
+        "direct_worst_record_loss": 0.02171177489283997,
+        "mean_loss_accuracy_fraction": 0.12807120007600067,
+        "measurement_family_warning": "Sparse uses controlled post-matching pixel bias; direct Open3D uses sealed raw RGB-D. This is a cross-family comparison, not a same-correspondence ablation.",
+        "pareto_advantage_count": 2,
+        "records": 6,
+        "rotation_rmse_deg_accuracy_fraction": 1.894479197766738,
+        "sparse_end_to_end_seconds": 0.20064599418725879,
+        "sparse_failure_rate": 0.04335290601596287,
+        "sparse_mean_loss": 0.048146510748632944,
+        "sparse_method": "dual_balanced",
+        "sparse_pair_harm": 0.28340834241646445,
+        "sparse_pair_severe": 0.02098203298055624,
+        "sparse_rotation_rmse_deg": 10.401805054349177,
+        "sparse_translation_rmse_m": 0.32849208949724346,
+        "sparse_worst_record_loss": 0.10867974520108052,
+        "translation_rmse_m_accuracy_fraction": 2.4615771122865038
+      },
+      "reliability_efficiency_pareto": false
+    },
+    "direct_completion_sha256": "913068acb293a5f664fa5a20c77620292f53d6535eee23372fa446368f72267f",
+    "downstream": {
+      "cross_family_competitive": false,
+      "local_ba_accuracy_go": false,
+      "natural_bias_pilot_go": false,
+      "orb_slam2_full_system_go": false,
+      "orb_slam2_odometry_go": false,
+      "orb_slam3_go": false,
+      "pairwise_accuracy_passed": false,
+      "pregate_v10_efficiency_go": false,
+      "runtime_contract_passed": true,
+      "trajectory_accuracy_passed": false
+    },
+    "gate": {
+      "checks": {
+        "all_record_pair_gain_nonnegative": false,
+        "balanced_within_2x_full": true,
+        "complete_end_to_end": true,
+        "failure_increase_zero": true,
+        "finite_pair_metrics": true,
+        "harm_increase_within_limit": true,
+        "pair_advantage_over_half": false,
+        "rotation_retention": false,
+        "rotation_worst_record": true,
+        "runtime_repeats_complete": true,
+        "severe_pair_harm_zero": false,
+        "translation_retention": true,
+        "translation_worst_record": true,
+        "worst_record_better_than_half": true
+      },
+      "efficiency_checks": {
+        "independent_efficiency_evidence": false
+      },
+      "independent_blind": true,
+      "local_ba_accuracy_go": false,
+      "pairwise_accuracy_passed": false,
+      "realtime_deployment_go": false,
+      "runtime_contract_passed": true,
+      "trajectory_accuracy_passed": false
+    },
+    "sparse_completion_sha256": "aa4f983e4ed5a129c91c3cc468f9843ffd8b7e81705598da0b554cb73d7c9dc9",
+    "standard_pnp_gate": {
+      "balanced_runtime_seconds": 0.20064599418725876,
+      "balanced_worst_pair_gain": -0.06175048859030843,
+      "checks": {
+        "all_balanced_record_gains_nonnegative": false,
+        "failure_increase_zero": false,
+        "finite_metrics": true,
+        "harm_increase_within_3pp": false,
+        "mean_gain_advantage_at_least_2pp": false,
+        "rotation_drift_improved": true,
+        "runtime_complete": true,
+        "severe_harm_zero": false,
+        "translation_drift_improved": true,
+        "worst_record_noninferior": false
+      },
+      "independent_blind": true,
+      "passed": false,
+      "primary_tier1_method": "mask_lm_frozen",
+      "record_equal_pair_gain_advantage": 0.011380958098044298,
+      "standard_runtime_seconds": 0.17811335503185644,
+      "standard_worst_pair_gain": -1.2383869806282286e-13
+    }
+  },
+  "calibration": {
+    "direct_calibration_sha256": "b2173ec22c42ab83c4f9c39270237c8dd96a261a2d634cbd7c45b86cd29570b1",
+    "direct_freeze_sha256": "c3c97fa1354b9361ddc5c8c8f0bcff41dfdc4061d44b7783140b5c91bac39be4",
+    "grid_candidates": 82,
+    "primary_direct": "open3d_hybrid_frozen",
+    "primary_tier1": {
+      "candidate": "mask_lm_c1",
+      "config_sha256": "0e849d11a1da2455663df1e9b48346cc466baa4fceb00af1ecc1664fa680bd01",
+      "method": "mask_lm_frozen",
+      "selection_order": [
+        "severe_harm",
+        "failures",
+        "worst_record_loss",
+        "record_equal_loss",
+        "runtime"
+      ],
+      "solver": "mask_lm"
+    },
+    "records": [
+      "rgbd_dataset_freiburg3_sitting_static",
+      "rgbd_dataset_freiburg3_sitting_xyz",
+      "rgbd_dataset_freiburg3_walking_static",
+      "rgbd_dataset_freiburg3_walking_xyz"
+    ],
+    "sha256": "cb757c25b23204d7c2862ef94672fb0b2a6cb89456b9b13fea97bb6ce24f1988",
+    "sparse_freeze_sha256": "7e70138add55ab09b48f6275bc6d6d2d4a2c55231dc8d3a39f862e69e49ae878"
+  },
+  "claim_boundary": "Independent controlled-bias baseline evidence. No natural-bias, local-BA, ORB-SLAM, real-time, or safety claim.",
+  "environment": {
+    "lock_sha256": "e318062fd2d7e7ca283a8a371a7512b9cf3dd1ef100e707f9e575eafa97f920e",
+    "opencv_runtime_version": "4.10.0",
+    "packages": {
+      "matplotlib": "3.10.9",
+      "numpy": "2.2.6",
+      "open3d": "0.19.0",
+      "opencv-contrib-python": "4.10.0.84",
+      "pandas": "2.3.2",
+      "pytest": "9.2.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.16.3"
+    },
+    "python_version": "3.11.9",
+    "receipt_sha256": "6bf1f583dead4f204524712b3ecad9267dba09b350a19bc5622776f4ae938079",
+    "thread_variables": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "raw_artifacts": {
+    "environment_sha256": "6bf1f583dead4f204524712b3ecad9267dba09b350a19bc5622776f4ae938079",
+    "files": [
+      {
+        "bytes": 603244314,
+        "path": "results/v10_baselines/calibration/pair_rows.csv",
+        "sha256": "caaf28baa292675f0b8d1d898c741eea5433e5181074c7a183f8a9bc3fd65d09"
+      },
+      {
+        "bytes": 53223001,
+        "path": "results/v10_baselines/open3d_calibration/pair_rows.csv",
+        "sha256": "268fb569e8c1156c004fa4f6f6c335ec330cb7ba9cf44064eaeea67f93b40dc8"
+      },
+      {
+        "bytes": 193124956,
+        "path": "results/v10_baselines/sparse_blind/pair_rows.csv",
+        "sha256": "d80ec5c100dd6a4f36c89a4b661c1742d9bfb66730d3e5d209ab32e0f0485ef5"
+      },
+      {
+        "bytes": 52944379,
+        "path": "results/v10_baselines/open3d_blind/pair_rows.csv",
+        "sha256": "1bb9131edb8f4ccaf5fdcee93b7af571d1e46fc4306e01799aafa2557c78b964"
+      }
+    ],
+    "schema": "slam-abc-v10-raw-artifacts-1",
+    "sha256": "42ead6c62b2a5ba17652a13c4ab82b59f718120e1d0aed94a1eafe4a60f6b956"
+  },
+  "schema": "slam-abc-v10-compact-summary-1",
+  "sha256": "4d93289b77c5bdec926ad1d932b3fe0d78c9a55575665c029de8bb1981ec1ab3",
+  "split": {
+    "counts": {
+      "blind": 6,
+      "calibration": 4
+    },
+    "original_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd",
+    "records": [
+      {
+        "archive_sha256": "6239d4b7f6edcab719b51c76434acdc238d03dad666758b51e6046992a7c3914",
+        "canonical_id": "rgbd_dataset_freiburg3_sitting_static",
+        "name": "fr3_sitting_static",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 46.66150450013811,
+          "baseline_pose_valid_fraction": 1.0,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 650.4285714285714,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 238,
+          "valid_physical_pairs": 238
+        },
+        "role": "calibration",
+        "source_content_sha256": "3aa0e1431ca68b283eb9bb945561edcae4667e5d6ccd779b76139fc0dde90bcd",
+        "subset_manifest_sha256": "4f66bd0d6741cd063eb93cee6869d3c7faddc5ad77f42914de3ca15db713fa5c"
+      },
+      {
+        "archive_sha256": "05c071672cda22a668860a935124737a4eb4fa772cbad372e73d5a99ce4be205",
+        "canonical_id": "rgbd_dataset_freiburg3_sitting_xyz",
+        "name": "fr3_sitting_xyz",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 46.20551649987465,
+          "baseline_pose_valid_fraction": 1.0,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 364.97058823529414,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 238,
+          "valid_physical_pairs": 235
+        },
+        "role": "calibration",
+        "source_content_sha256": "4f43aa2cb2611f28ed2471e75377980ab2f2d2b2b2c00d43048b3d75624ab49e",
+        "subset_manifest_sha256": "43c597c9a04029224852602a48a0e7143d107e8eac3c7228253c3328fed9f7da"
+      },
+      {
+        "archive_sha256": "8aca832bf01746aa95fcc0b15bf42d78ad3bb8edef672ba4cc94a404b194f6c1",
+        "canonical_id": "rgbd_dataset_freiburg3_walking_static",
+        "name": "fr3_walking_static",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 46.268700900662225,
+          "baseline_pose_valid_fraction": 1.0,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 300.3544303797468,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 237,
+          "valid_physical_pairs": 237
+        },
+        "role": "calibration",
+        "source_content_sha256": "a54c56d1b4481b2115f0dd1adadc70dacdf64657dede76c0334de300322c0d7f",
+        "subset_manifest_sha256": "e663aadf2c48875f9aefb7614f2c2d0924e13ac30fad131bcb5dc56188fa2097"
+      },
+      {
+        "archive_sha256": "1459e9488ac0e61a2ec80dfbc35cfb77942f6d8eabded1c8d26a70be650d0e1d",
+        "canonical_id": "rgbd_dataset_freiburg3_walking_xyz",
+        "name": "fr3_walking_xyz",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 43.901366501057055,
+          "baseline_pose_valid_fraction": 0.9456066945606695,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 204.78242677824267,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 239,
+          "valid_physical_pairs": 223
+        },
+        "role": "calibration",
+        "source_content_sha256": "d508990f415f1d290a6dc1e7236863b2d1ac850280e960b8dbb3e8fd4c58ea3e",
+        "subset_manifest_sha256": "f4002c4fd2aa6707d17f736fa7f3c28d93ed7f019de85bef0198835643eab592"
+      },
+      {
+        "archive_sha256": "2ac397fff9e21cbfad707d549bc07b83d27fe02f59f3678072e9a7bba684a67e",
+        "canonical_id": "rgbd_dataset_freiburg3_sitting_rpy",
+        "name": "fr3_sitting_rpy",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 42.899979100271594,
+          "baseline_pose_valid_fraction": 0.8991596638655462,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 412.39915966386553,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 238,
+          "valid_physical_pairs": 214
+        },
+        "role": "blind",
+        "source_content_sha256": "21830101a77098f497c3c482dafa15dd981264edb9f7c26af95037c80d2b777e",
+        "subset_manifest_sha256": "7442b18364f8b7a6326496b061069282ffa12115ab540d1849eaf635d2a60877"
+      },
+      {
+        "archive_sha256": "ba9f0fab0d07e22f04fbfae16eb4e3fb44088a32c920ad36c782b5024ed4b767",
+        "canonical_id": "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "name": "fr3_sitting_halfsphere",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 43.19034350023139,
+          "baseline_pose_valid_fraction": 0.9831932773109243,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 423.42857142857144,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 238,
+          "valid_physical_pairs": 231
+        },
+        "role": "blind",
+        "source_content_sha256": "f5ae3a33071334a87d118d1f7807bcfad3ebd4e698ae70c49cc095c6a22b289d",
+        "subset_manifest_sha256": "65c0b769d2be91ee94ce45bba796b8a03996cdce70751cf4257c643f803768fb"
+      },
+      {
+        "archive_sha256": "8727e72a01da0150996aa98a63682e1798e4d6d196c30d35e8f693b33fba3d5d",
+        "canonical_id": "rgbd_dataset_freiburg3_walking_rpy",
+        "name": "fr3_walking_rpy",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 41.87359430058859,
+          "baseline_pose_valid_fraction": 0.9497907949790795,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 303.73221757322176,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 239,
+          "valid_physical_pairs": 225
+        },
+        "role": "blind",
+        "source_content_sha256": "508671f45599cd29e6f9ab5fdfd92940276fa886393eaa31880e1899ca8eddc8",
+        "subset_manifest_sha256": "7c74ad6de2ebafeb005f16fa03d2b43bf34037cd0e20c96c061415e797fe228f"
+      },
+      {
+        "archive_sha256": "c4984f4894724398590dcf18c3d9d54dbb76cce925d51695f44ad8e697fc8458",
+        "canonical_id": "rgbd_dataset_freiburg3_walking_halfsphere",
+        "name": "fr3_walking_halfsphere",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 42.76355399977183,
+          "baseline_pose_valid_fraction": 0.9915966386554622,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 290.50840336134456,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 238,
+          "valid_physical_pairs": 235
+        },
+        "role": "blind",
+        "source_content_sha256": "75f78eeab60a7ed4af5017b7d94279e537770cea33174424bb6e3d7fc3c03895",
+        "subset_manifest_sha256": "d78e8b1ad4cd69892495e2be4d63d864fe190c6c6cd18a963555b0fde0f663ba"
+      },
+      {
+        "archive_sha256": "e4a921052d342fd52fac74509bb75f65149acbda3d31b25f36402041625fdba9",
+        "canonical_id": "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "name": "fr3_nostructure_texture_far",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 34.78495430009207,
+          "baseline_pose_valid_fraction": 0.9915966386554622,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 744.1470588235294,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 238,
+          "valid_physical_pairs": 236
+        },
+        "role": "blind",
+        "source_content_sha256": "c574a2e97da5b55c7343192be810a64851991f2764a7649134e6516451d2a121",
+        "subset_manifest_sha256": "90f7348ace5dfd691421624d03fb443298412f6d671d0735f5f635b1204bab16"
+      },
+      {
+        "archive_sha256": "3f58c707f54c93b68fecd77293630e96a76d7b0f2703eb8ad9cff45ba4bbb81a",
+        "canonical_id": "rgbd_dataset_freiburg3_structure_texture_far",
+        "name": "fr3_structure_texture_far",
+        "readiness": {
+          "baseline_end_to_end_seconds_sum": 40.222874999279156,
+          "baseline_pose_valid_fraction": 1.0,
+          "depth_scale_verified": true,
+          "intrinsics_verified": true,
+          "mean_correspondences": 1074.2310924369747,
+          "runtime_logging_enabled": true,
+          "timed_pairs": 238,
+          "valid_physical_pairs": 238
+        },
+        "role": "blind",
+        "source_content_sha256": "46ef8a7d44ec3951d3e1fa04117f518295778df910b685acd032b4e03a974887",
+        "subset_manifest_sha256": "8d8baa1974d1554c6be91c596f85a0c54a9f2d40881336cc6251943554221999"
+      }
+    ]
+  },
+  "version": "v0.10.0-alpha.1"
+}
