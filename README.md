@@ -40,6 +40,14 @@ The project has not established:
 
 See `CLAIM_LEDGER.md` and `KNOWN_LIMITATIONS.md` before using any result.
 
+## Baseline expansion
+
+The next evaluation preserves all frozen results and adds a tiered baseline study:
+standard OpenCV PnP/RANSAC variants, Open3D RGB-D odometry, compute-matched sampling,
+and ORB-SLAM2 after the pairwise and trajectory gates pass. See
+`docs/BASELINE_COMPARISON_PLAN.md` for the preregistered fairness and interpretation
+contract.
+
 ## Quick start
 
 ```bash

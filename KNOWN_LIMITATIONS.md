@@ -6,6 +6,9 @@
   recordings, not independent blind-sequence evidence.
 - The method has not established improvement over native ORB-SLAM3, local bundle
   adjustment, loop closure, or visual-inertial SLAM.
+- The frozen study has not yet completed the planned standard-baseline matrix covering
+  OpenCV PnP/RANSAC variants, Open3D RGB-D odometry, and ORB-SLAM2. The comparison
+  contract is preserved in `docs/BASELINE_COMPARISON_PLAN.md`.
 - Natural feature-localization bias has not been validated. Current correction evidence
   uses controlled injected pixel bias.
 - No safety guarantee is established for selected corrections.
