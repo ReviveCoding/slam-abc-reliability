@@ -1,0 +1,18 @@
+{
+  "candidates_sha256": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+  "evidence_role": "development_only",
+  "files": {
+    "ANALYSIS.md": "5aa55f174171eaba0f9abc65c4ef56cd8f78bdc23aa78e49d5759c3fbebe4957",
+    "GO_NO_GO.json": "1b0f34800b42d1e800cb56cec1c4f68051678c1028cb78a92037570052441c62",
+    "feature_contract.json": "c3ae1053dc6344f99d33d21aeb8b5f2badf60b0e3e7bf78ed37dc96ac0799943",
+    "gaps_by_record_and_regime.csv": "07e9553ed9c5fbada2fb63569a1894c3f18d429c3151612793fb1668f2c72bfd",
+    "objective_by_record.csv": "d7983dbe818bb962e36e340f41f53343f2fb1d5f1bd5d08c6706188917886496",
+    "objective_by_record_and_regime.csv": "fea2c33ab50fcd5b335fba60708db1b82183ff5218605206be27c54913d32fe0",
+    "objective_windows.csv.gz": "82e1d27513b047b22043a8be5e759882affb14b83096c99abc98d43b0339d235",
+    "online.csv.gz": "840c073cfea8fecf3cc512b3c005845045cceb1e3324e18fefe2e76b3a963335",
+    "pair_gaps.csv.gz": "cd3ce0ecdc4e56102cb7d30e7173e885aee54961aa706147ef93c38fdab28812",
+    "pair_oracle_action_counts.csv": "918c7b173cc748d4af2137959c750df6a05e5b5e13c288692313f1adf2ce85b7",
+    "regime_atlas.csv.gz": "e3404a9f94994da26bac711738f2e158de114e70240363263c6e65641233c7d9"
+  },
+  "sha256": "88735604292c1941f9d74bd84835f91b9991f54d293dd1fb905edd98c707e3f4"
+}

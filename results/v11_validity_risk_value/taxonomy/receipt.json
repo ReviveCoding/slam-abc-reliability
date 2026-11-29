@@ -1,0 +1,10 @@
+{
+  "candidates_sha256": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+  "evidence_role": "development_only",
+  "files": {
+    "ANALYSIS.md": "e981a6b4686d8dda5f66b2b7e8869a810d27d51794db0413aa891440b53d1b12",
+    "frequencies.csv": "1be6f567ee1f47d92f5a1b722e46c8a10a61b277ed3461191a741ffb1462b906",
+    "severe_rows.csv.gz": "4245f24a58f03be9b8399e65db5cb00a13a58fc3142131ae4458c9ab9ed49acc"
+  },
+  "sha256": "89501537d727d723b50c3aef8d5fb22be061ae6ebe1eb4f7651407def94ea51b"
+}

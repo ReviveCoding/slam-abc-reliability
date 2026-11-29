@@ -1,0 +1,14 @@
+{
+  "bundles": {
+    "candidates": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+    "context": "88735604292c1941f9d74bd84835f91b9991f54d293dd1fb905edd98c707e3f4",
+    "taxonomy": "89501537d727d723b50c3aef8d5fb22be061ae6ebe1eb4f7651407def94ea51b",
+    "trust_region": "472f2a340849e3bf239f85be4a9c0772ddb510d5befb39323c5d4e404e5e10d4"
+  },
+  "decision": "Go",
+  "folds": 10,
+  "physical_pairs": 2381,
+  "scope": "canonical development artifact audit",
+  "sha256": "a744a72d25ce75dbe35f6d653b14d87aed99ef86d348ec00562df542997e4b00",
+  "verified_decisions": 30953
+}

@@ -1,0 +1,35 @@
+{
+  "canonical_loro_checks": {
+    "failures_each": true,
+    "gain_concentration": false,
+    "h10_retention": false,
+    "h10_strict_improvement": true,
+    "h5_retention": false,
+    "h5_strict_improvement": true,
+    "nonnegative_each": true,
+    "severe_each": true,
+    "worst_gain_exceeds_H": true
+  },
+  "decision": "No-go",
+  "endpoint_retention": {
+    "10": {
+      "M": 0.11187758929556393,
+      "constrained_oracle": 0.10627770793646538,
+      "fraction": 0.35016645727630147,
+      "selected": 0.10991669867888079
+    },
+    "5": {
+      "M": 0.0736783180729517,
+      "constrained_oracle": 0.07155689661416995,
+      "fraction": 0.24458055352763225,
+      "selected": 0.07315945963829747
+    }
+  },
+  "evidence_role": "development_only",
+  "full_repeat_schedule": "unevaluated",
+  "larger_mean_component": "selector",
+  "leave_one_regime_out": "unevaluated",
+  "record_equal_candidate_regret": 8.51115063383911e-06,
+  "record_equal_selector_regret": 0.00021796848176810726,
+  "scope": "confirmatory execution"
+}

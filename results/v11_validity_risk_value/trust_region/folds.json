@@ -1,0 +1,337 @@
+{
+  "folds": [
+    {
+      "held_out": "rgbd_dataset_freiburg3_nostructure_texture_far",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_sitting_halfsphere",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_sitting_rpy",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "wide",
+        "applicable_else_N": "wide",
+        "guarded_F": "wide",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_sitting_static",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_sitting_xyz",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_structure_texture_far",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_walking_halfsphere",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "wide",
+        "applicable_else_N": "wide",
+        "guarded_F": "wide",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_walking_rpy",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_static",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_walking_static",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_xyz"
+      ]
+    },
+    {
+      "held_out": "rgbd_dataset_freiburg3_walking_xyz",
+      "selected_rule": "max_safe_partial",
+      "thresholds": {
+        "F": "fixed",
+        "H": "fixed",
+        "M": "fixed",
+        "N": "fixed",
+        "P100": "fixed",
+        "P25": "fixed",
+        "P50": "fixed",
+        "P75": "fixed",
+        "applicable_else_M": "tight",
+        "applicable_else_N": "tight",
+        "guarded_F": "tight",
+        "max_safe_partial": "middle"
+      },
+      "training_records": [
+        "rgbd_dataset_freiburg3_nostructure_texture_far",
+        "rgbd_dataset_freiburg3_sitting_halfsphere",
+        "rgbd_dataset_freiburg3_sitting_rpy",
+        "rgbd_dataset_freiburg3_sitting_static",
+        "rgbd_dataset_freiburg3_sitting_xyz",
+        "rgbd_dataset_freiburg3_structure_texture_far",
+        "rgbd_dataset_freiburg3_walking_halfsphere",
+        "rgbd_dataset_freiburg3_walking_rpy",
+        "rgbd_dataset_freiburg3_walking_static"
+      ]
+    }
+  ],
+  "limits": {
+    "middle": {
+      "max_condition": 200.0,
+      "max_crossing": 0.25,
+      "max_motion_m": 0.15,
+      "max_motion_rad": 0.15,
+      "max_px": 4.0,
+      "max_shift_m": 0.015,
+      "max_shift_rad": 0.01,
+      "min_inliers": 20,
+      "min_jaccard": 0.6
+    },
+    "tight": {
+      "max_condition": 80.0,
+      "max_crossing": 0.1,
+      "max_motion_m": 0.05,
+      "max_motion_rad": 0.05,
+      "max_px": 2.0,
+      "max_shift_m": 0.005,
+      "max_shift_rad": 0.003,
+      "min_inliers": 32,
+      "min_jaccard": 0.8
+    },
+    "wide": {
+      "max_condition": 500.0,
+      "max_crossing": 0.45,
+      "max_motion_m": 0.3,
+      "max_motion_rad": 0.3,
+      "max_px": 6.0,
+      "max_shift_m": 0.04,
+      "max_shift_rad": 0.025,
+      "min_inliers": 12,
+      "min_jaccard": 0.4
+    }
+  },
+  "order": [
+    "severe_pairs",
+    "failures",
+    "worst_record_loss",
+    "horizon_loss",
+    "mean_pair_loss",
+    "runtime_s"
+  ]
+}

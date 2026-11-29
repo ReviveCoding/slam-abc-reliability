@@ -1,0 +1,12 @@
+{
+  "confirmatory_eligible": false,
+  "counts": {
+    "candidates": 30953,
+    "covered": 2381,
+    "frozen_comparisons": 10516,
+    "scheduled": 2390
+  },
+  "decision": "Go",
+  "scope": "canonical development readback",
+  "split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd"
+}

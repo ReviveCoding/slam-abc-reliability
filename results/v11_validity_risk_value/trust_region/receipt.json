@@ -1,0 +1,14 @@
+{
+  "candidates_sha256": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+  "evidence_role": "development_only",
+  "files": {
+    "ANALYSIS.md": "a202a8a3e5928c2ae8691029baedaf0b919cd9c6b78cb6095fc8ba7872835461",
+    "GO_NO_GO.json": "bfaf117aa7b74a9406ef5f9b4e75fac022c28ec5125e8cd0fd3eff8020346fa7",
+    "folds.json": "91c40da29ef033a416383a7cfe3620c3e1c453d2b85e6ddfc325dc834ec205e4",
+    "held_out_predictions.csv.gz": "7ec74c80b946479a246a049ea9f6c8a92a004b52dd40be42e886b50016a32a7f",
+    "held_out_records.csv": "30a89463ad383c04eeca55dc52635c8183c166177f626d9ded2b3020864cbfb2",
+    "summary.csv": "7428aa2368b53bfd7971b5a429bc9251b411d2b734d38372758036fb7e4a9508",
+    "training_scores.csv": "5f2a0b9e152545a03db325976b0fae626b6999dca0d287b69980367b6568c1ea"
+  },
+  "sha256": "472f2a340849e3bf239f85be4a9c0772ddb510d5befb39323c5d4e404e5e10d4"
+}

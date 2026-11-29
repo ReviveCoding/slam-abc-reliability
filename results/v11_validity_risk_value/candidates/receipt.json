@@ -1,0 +1,131 @@
+{
+  "candidate_rows": 30953,
+  "canonical_repeat": [
+    11,
+    101
+  ],
+  "covered": 2381,
+  "environment": {
+    "lock_sha256": "e318062fd2d7e7ca283a8a371a7512b9cf3dd1ef100e707f9e575eafa97f920e",
+    "packages": {
+      "matplotlib": "3.10.9",
+      "numpy": "2.2.6",
+      "open3d": "0.19.0",
+      "opencv-contrib-python": "4.10.0.84",
+      "pandas": "2.3.2",
+      "pytest": "9.2.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.16.3"
+    },
+    "python_version": "3.11.9",
+    "virtual_environment_name": ".venv-v10"
+  },
+  "evidence_role": "development_only",
+  "files": {
+    "canonical.csv.gz": "5ba4aba172c2ac9241fe184003e2926be504ce6761d840ba6371ec1ab5fd1d8a",
+    "pairs.csv.gz": "945879cce1c155e82f0e7159a0fac22753b38aaae62bf3dbb6c08d08e1a9c078"
+  },
+  "freeze_sha256": "7e70138add55ab09b48f6275bc6d6d2d4a2c55231dc8d3a39f862e69e49ae878",
+  "injection_source_sha256": "da275641a3ee8d3fad6f9615c24a6956b640a1f5e9d94fa477da02b367fee4fc",
+  "invalid": 1055,
+  "model_sha256": "c68c52e8de10ac99989ddbd8434c2f06aa4284492c1428b531e6c729a9d28718",
+  "raw_manifest_sha256": "42ead6c62b2a5ba17652a13c4ab82b59f718120e1d0aed94a1eafe4a60f6b956",
+  "raw_sources": [
+    {
+      "bytes": 603244314,
+      "path": "results/v10_baselines/calibration/pair_rows.csv",
+      "sha256": "caaf28baa292675f0b8d1d898c741eea5433e5181074c7a183f8a9bc3fd65d09"
+    },
+    {
+      "bytes": 193124956,
+      "path": "results/v10_baselines/sparse_blind/pair_rows.csv",
+      "sha256": "d80ec5c100dd6a4f36c89a4b661c1742d9bfb66730d3e5d209ab32e0f0485ef5"
+    }
+  ],
+  "scheduled": 2390,
+  "sha256": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+  "sources": [
+    {
+      "archive_sha256": "6239d4b7f6edcab719b51c76434acdc238d03dad666758b51e6046992a7c3914",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_static",
+      "role": "calibration",
+      "source_content_sha256": "3aa0e1431ca68b283eb9bb945561edcae4667e5d6ccd779b76139fc0dde90bcd",
+      "subset_manifest_sha256": "4f66bd0d6741cd063eb93cee6869d3c7faddc5ad77f42914de3ca15db713fa5c"
+    },
+    {
+      "archive_sha256": "05c071672cda22a668860a935124737a4eb4fa772cbad372e73d5a99ce4be205",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_xyz",
+      "role": "calibration",
+      "source_content_sha256": "4f43aa2cb2611f28ed2471e75377980ab2f2d2b2b2c00d43048b3d75624ab49e",
+      "subset_manifest_sha256": "43c597c9a04029224852602a48a0e7143d107e8eac3c7228253c3328fed9f7da"
+    },
+    {
+      "archive_sha256": "8aca832bf01746aa95fcc0b15bf42d78ad3bb8edef672ba4cc94a404b194f6c1",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_static",
+      "role": "calibration",
+      "source_content_sha256": "a54c56d1b4481b2115f0dd1adadc70dacdf64657dede76c0334de300322c0d7f",
+      "subset_manifest_sha256": "e663aadf2c48875f9aefb7614f2c2d0924e13ac30fad131bcb5dc56188fa2097"
+    },
+    {
+      "archive_sha256": "1459e9488ac0e61a2ec80dfbc35cfb77942f6d8eabded1c8d26a70be650d0e1d",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_xyz",
+      "role": "calibration",
+      "source_content_sha256": "d508990f415f1d290a6dc1e7236863b2d1ac850280e960b8dbb3e8fd4c58ea3e",
+      "subset_manifest_sha256": "f4002c4fd2aa6707d17f736fa7f3c28d93ed7f019de85bef0198835643eab592"
+    },
+    {
+      "archive_sha256": "2ac397fff9e21cbfad707d549bc07b83d27fe02f59f3678072e9a7bba684a67e",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_rpy",
+      "role": "blind",
+      "source_content_sha256": "21830101a77098f497c3c482dafa15dd981264edb9f7c26af95037c80d2b777e",
+      "subset_manifest_sha256": "7442b18364f8b7a6326496b061069282ffa12115ab540d1849eaf635d2a60877"
+    },
+    {
+      "archive_sha256": "ba9f0fab0d07e22f04fbfae16eb4e3fb44088a32c920ad36c782b5024ed4b767",
+      "canonical_id": "rgbd_dataset_freiburg3_sitting_halfsphere",
+      "role": "blind",
+      "source_content_sha256": "f5ae3a33071334a87d118d1f7807bcfad3ebd4e698ae70c49cc095c6a22b289d",
+      "subset_manifest_sha256": "65c0b769d2be91ee94ce45bba796b8a03996cdce70751cf4257c643f803768fb"
+    },
+    {
+      "archive_sha256": "8727e72a01da0150996aa98a63682e1798e4d6d196c30d35e8f693b33fba3d5d",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_rpy",
+      "role": "blind",
+      "source_content_sha256": "508671f45599cd29e6f9ab5fdfd92940276fa886393eaa31880e1899ca8eddc8",
+      "subset_manifest_sha256": "7c74ad6de2ebafeb005f16fa03d2b43bf34037cd0e20c96c061415e797fe228f"
+    },
+    {
+      "archive_sha256": "c4984f4894724398590dcf18c3d9d54dbb76cce925d51695f44ad8e697fc8458",
+      "canonical_id": "rgbd_dataset_freiburg3_walking_halfsphere",
+      "role": "blind",
+      "source_content_sha256": "75f78eeab60a7ed4af5017b7d94279e537770cea33174424bb6e3d7fc3c03895",
+      "subset_manifest_sha256": "d78e8b1ad4cd69892495e2be4d63d864fe190c6c6cd18a963555b0fde0f663ba"
+    },
+    {
+      "archive_sha256": "e4a921052d342fd52fac74509bb75f65149acbda3d31b25f36402041625fdba9",
+      "canonical_id": "rgbd_dataset_freiburg3_nostructure_texture_far",
+      "role": "blind",
+      "source_content_sha256": "c574a2e97da5b55c7343192be810a64851991f2764a7649134e6516451d2a121",
+      "subset_manifest_sha256": "90f7348ace5dfd691421624d03fb443298412f6d671d0735f5f635b1204bab16"
+    },
+    {
+      "archive_sha256": "3f58c707f54c93b68fecd77293630e96a76d7b0f2703eb8ad9cff45ba4bbb81a",
+      "canonical_id": "rgbd_dataset_freiburg3_structure_texture_far",
+      "role": "blind",
+      "source_content_sha256": "46ef8a7d44ec3951d3e1fa04117f518295778df910b685acd032b4e03a974887",
+      "subset_manifest_sha256": "8d8baa1974d1554c6be91c596f85a0c54a9f2d40881336cc6251943554221999"
+    }
+  ],
+  "split_sha256": "63ae668b8a4cf50f8e2d3ede15d57e175eb5c47628e3f22339ddbfd48f8dc3cd",
+  "threads": {
+    "BLIS_NUM_THREADS": "1",
+    "GOTO_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "verified_v10_method_rows": 10516,
+  "workers": 2
+}
