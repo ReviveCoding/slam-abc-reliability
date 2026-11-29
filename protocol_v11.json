@@ -1,0 +1,53 @@
+{
+  "version": "11-phase-1",
+  "evidence_role": "development_diagnostic_only",
+  "deployable_oracle": false,
+  "source_tag": "v0.10.0-alpha.1",
+  "source": "results/v10_baselines/sparse_blind/pair_rows.csv",
+  "source_bytes": 193124956,
+  "source_sha256": "d80ec5c100dd6a4f36c89a4b661c1742d9bfb66730d3e5d209ab32e0f0485ef5",
+  "development_only": {
+    "v10_calibration": [
+      "rgbd_dataset_freiburg3_sitting_static",
+      "rgbd_dataset_freiburg3_sitting_xyz",
+      "rgbd_dataset_freiburg3_walking_static",
+      "rgbd_dataset_freiburg3_walking_xyz"
+    ],
+    "v10_blind_reused_in_phase_1": [
+      "rgbd_dataset_freiburg3_nostructure_texture_far",
+      "rgbd_dataset_freiburg3_sitting_halfsphere",
+      "rgbd_dataset_freiburg3_sitting_rpy",
+      "rgbd_dataset_freiburg3_structure_texture_far",
+      "rgbd_dataset_freiburg3_walking_halfsphere",
+      "rgbd_dataset_freiburg3_walking_rpy"
+    ]
+  },
+  "confirmatory_eligibility": "Only previously unused recordings after selector freeze. All ten v10 recordings are ineligible.",
+  "physical_pair_range_inclusive": [1, 239],
+  "label_seeds": [11, 23, 37],
+  "sampler_seeds": [101, 211],
+  "canonical_repeat": [11, 101],
+  "actions": {"N": "no_correction", "M": "mask_lm_frozen", "H": "half", "F": "full"},
+  "profiles": {"Balanced": "dual_balanced", "Gain": "dual_gain"},
+  "tie_order": ["N", "M", "H", "F"],
+  "rotation_weight_rad_squared": 0.1,
+  "failure_loss": 1.0,
+  "severe_delta": 0.001,
+  "severe_comparator": "no_correction",
+  "horizons": {"exact": [3, 5], "beam": 10, "beam_width": 64},
+  "sequence_objective": "Weighted squared translation and principal rotation error of the composed window endpoint",
+  "sequence_constraints": ["unconstrained", "no_severe_pair_vs_N"],
+  "promotion": {
+    "applies_to": "future frozen reference-free selector in both leave-one-record-out and leave-one-regime-out development predictions",
+    "primary": "record gain versus M from repeat-averaged physical-pair losses",
+    "minimum_gain_each_held_out_record": 0.0,
+    "maximum_failure_rate_increase_vs_M_each_record": 0.0,
+    "maximum_severe_rate_increase_vs_M_each_record": 0.0,
+    "worst_record_gain_strictly_better_than_H": true,
+    "endpoint_horizons_strictly_improved_vs_M": [5, 10],
+    "minimum_fraction_of_positive_constrained_oracle_improvement_vs_M": 0.8,
+    "maximum_single_record_share_of_positive_gains": 0.5,
+    "incomplete_or_failed_gate": "No-go for confirmatory execution",
+    "phase_1_oracle_eligible_for_promotion": false
+  }
+}
