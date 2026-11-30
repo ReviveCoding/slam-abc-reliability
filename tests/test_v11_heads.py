@@ -91,6 +91,8 @@ def test_denominators_actions_and_blocked_chain():
     decisions = decisions_document({k:{"all_pass":k=="LORO"} for k in ("LORO","LORGO")})
     assert all(d["decision"] == "No-go" for d in decisions.values())
     assert not decisions["CONFIRMATORY"]["executed"]
+    missing = decisions_document({k:{"all_pass":True,"checks":{"failures_each":True}} for k in ("LORO","LORGO")})
+    assert missing["FULL_REPEAT"]["status"] == "ineligible"
 
 
 def test_smoothing_cannot_revive_an_unsafe_action():
@@ -166,3 +168,21 @@ def test_promotion_threshold_equality_and_missing_record_fail_closed():
         promotion(r,w.iloc[1:],["a","b"])
     with pytest.raises(ValueError,match="denominator"):
         promotion(r.assign(h10_loss=np.nan),w,["a","b"])
+
+
+def test_published_v11_development_receipts_and_score_denominators():
+    from experiments.run_v11_phase2 import RESULTS, read_csv
+    from slam_reliability.evaluation.artifacts import read_json, read_receipt
+    from slam_reliability.v11.head_contracts import DESIGNS, PROMOTION_CHECKS
+    for name in ("risk","value","selector","promotion","diagnostics"):
+        assert read_receipt(RESULTS/name,"receipt.json")["evidence_role"]=="development_only"
+    doc=read_json(RESULTS/"promotion/DEVELOPMENT_GO_NO_GO.json")
+    folds=doc["checks_by_design"]
+    assert set(folds)==set(DESIGNS)
+    for col in folds.values():
+        assert set(col["checks"])==PROMOTION_CHECKS
+        assert col["all_pass"]==all(col["checks"].values())
+    assert doc==decisions_document(folds)["DEVELOPMENT"]
+    totals=read_csv(RESULTS/"selector/records.csv")
+    actual=totals.groupby(["design","policy"])[["scheduled","pairs","h3_windows","h5_windows","h10_windows"]].sum()
+    assert (actual.to_numpy()==[2390,2381,2361,2341,2291]).all()

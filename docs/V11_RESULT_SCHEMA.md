@@ -4,7 +4,7 @@ The canonical key is recording, physical pair and repeat (11, 101). Each design 
 
 | Artifact | Unique key beyond design, recording and pair | Contents and denominator |
 | --- | --- | --- |
-| Risk predictions | Action, model | Three calibrated event probabilities and three upper estimates on every scheduled step. Outcomes are present only for covered steps. Severe is strict delta above N + 0.001 in loss units. Invalidity is a failed pose. Tail is strict excess of the fit-only action cutoff. |
+| Risk predictions | Action, model | Three calibrated event probabilities and three upper estimates on every scheduled step. Outcomes are present only for covered steps. Severe means that candidate loss exceeds N loss by more than 0.001. Invalidity is a failed pose. Tail means that signed delta exceeds the fit-only action cutoff. |
 | Value predictions | Action, horizon, component | First-action gain over all-M, component endpoint, eligibility, window coverage and four forecasts. For combined value the row includes the ungated ridge and calibrated lower prediction. Combined failure loss is 1.0. Squared metres and squared radians require valid transforms. |
 | Selector decisions | Policy | Dispatched action, failure, severe, measured cost and realized loss. The learned policy includes raw winner, safe bit mask, lower value, risk upper estimate, cost conversion and final score. Uncovered rows still carry learned decisions. Offline pair oracles and Phase 2 rules have no action on unscored rows. |
 | Selector windows | Policy, H, start pair replaces pair | Every scheduled start. Coverage, failed path, component errors and combined endpoint follow chronological composition. The constrained oracle column is joined from the frozen window receipt. |

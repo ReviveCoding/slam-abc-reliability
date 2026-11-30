@@ -1,0 +1,42 @@
+{
+  "decision": "No-go",
+  "eligible": false,
+  "evidence_role": "development_only",
+  "executed": false,
+  "prerequisite": "confirmatory accuracy and risk",
+  "schema": "slam-abc-v11-promotion-1",
+  "stage": "downstream",
+  "stages": [
+    {
+      "decision": "No-go",
+      "eligible": false,
+      "evidence_role": "development_only",
+      "executed": false,
+      "prerequisite": "confirmatory accuracy and risk",
+      "schema": "slam-abc-v11-promotion-1",
+      "stage": "efficiency",
+      "status": "ineligible"
+    },
+    {
+      "decision": "No-go",
+      "eligible": false,
+      "evidence_role": "development_only",
+      "executed": false,
+      "prerequisite": "confirmatory pairwise and trajectory gates",
+      "schema": "slam-abc-v11-promotion-1",
+      "stage": "local_BA",
+      "status": "ineligible"
+    },
+    {
+      "decision": "No-go",
+      "eligible": false,
+      "evidence_role": "development_only",
+      "executed": false,
+      "prerequisite": "local_BA passes",
+      "schema": "slam-abc-v11-promotion-1",
+      "stage": "ORB_SLAM",
+      "status": "ineligible"
+    }
+  ],
+  "status": "ineligible"
+}

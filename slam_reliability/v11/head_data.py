@@ -39,6 +39,12 @@ def environment():
             or env["lock_sha256"] != "e318062fd2d7e7ca283a8a371a7512b9cf3dd1ef100e707f9e575eafa97f920e"
             or any(os.environ.get(v) != "1" for v in THREADS)):
         raise RuntimeError("v11 environment mismatch")
+    for path, digest in (
+        ("protocol_v11.json","e51390abdd92532ee7f52f0b7c8a42772041a69c509bbdd8ffa6af029556da8e"),
+        ("docs/V11_HEAD_PROTOCOL.md","54f4f759d175b59fd1f2f2fec1eddb5322fbd87c3c2f93fece4d5c6d6e2b64b9"),
+    ):
+        if sha256_file(ROOT/path) != digest:
+            raise ValueError(f"preregistered protocol changed: {path}")
     return env
 
 

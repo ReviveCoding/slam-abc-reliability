@@ -17,7 +17,7 @@ $env:GOTO_NUM_THREADS = '1'
 $env:PYTHONDONTWRITEBYTECODE = '1'
 $env:PYTHONUTF8 = '1'
 $v11 = 'results/v11_validity_risk_value'
-.\.venv-v10\Scripts\python.exe -m pytest -p no:cacheprovider -q tests/test_v11_heads.py tests/test_v11_phase2.py tests/test_v11_oracle_reuse.py tests/test_v10_environment.py *> "$v11/focused.log"
+.\.venv-v10\Scripts\python.exe -m pytest -p no:cacheprovider -q tests/test_v11_heads.py tests/test_v11_independent_summary.py tests/test_v11_phase2.py tests/test_v11_oracle_reuse.py tests/test_v10_environment.py *> "$v11/focused.log"
 .\.venv-v10\Scripts\python.exe experiments/run_v11_heads.py *> "$v11/heads.log"
 .\.venv-v10\Scripts\python.exe scripts/diagnose_v11_heads.py *> "$v11/diagnostics.log"
 .\.venv-v10\Scripts\python.exe scripts/audit_v11_heads.py --save *> "$v11/audit.log"
@@ -33,9 +33,28 @@ Check each process exit code before continuing. The risk predictions contain one
 | `selector/` | Training/calibration/tuning/test IDs, fit medians/scales, measured costs, exact decisions, all overlapping windows, record and atlas summaries, schemas and checks |
 | `promotion/` | Eligibility and execution status for development, six repeats, confirmation and each downstream prerequisite |
 | `diagnostics/` | Admission and ranking components of regret, sensitivity to the lower estimate, cost and smoothing |
-| `audit/FINAL_AUDIT.json` | Independent readback counts, release and raw-file hashes, signed bundle digests and development decision |
+| [audit/FINAL_AUDIT.json](results/v11_validity_risk_value/audit/FINAL_AUDIT.json) | Final independent readback counts, release and raw-file hashes, SHA-256 bundle digests and development decision |
+| [audit/INITIAL_AUDIT.json](results/v11_validity_risk_value/audit/INITIAL_AUDIT.json) | Preserved receipt from before summary, promotion metadata and diagnostic arithmetic checks were expanded |
+| [audit/FULL_TEST_RECEIPT.json](results/v11_validity_risk_value/audit/FULL_TEST_RECEIPT.json) | Full-suite command, 301-test outcome, source hashes and final-audit binding |
+| [audit/FULL_TESTS.xml](results/v11_validity_risk_value/audit/FULL_TESTS.xml) and [audit/FULL_TEST_OUTPUT.txt](results/v11_validity_risk_value/audit/FULL_TEST_OUTPUT.txt) | JUnit counts and original pytest output |
 
 The development table includes all 239 scheduled steps per recording. The primary loss and severe-harm counts exclude the nine steps with a sealed missing reference. A window spanning one of those steps remains in scheduled counts and has an empty objective. A failed estimate within a fully referenced window incurs the penalty. For component targets, two valid composed endpoints are needed. Record-equal trajectory means are computed after averaging within each record. Risk and value prediction diagnostics also report pooled counts to make denominators inspectable.
+
+## Independent verification and CI
+
+The enhanced independent audit completed on 2026-11-30 with status `verified`; its receipt digest is `095a56c6ec51fd3c31a8e5047160a99daef387b0e18ac192035f949c26246d66`. It checked 15 folds, 114,720 risk rows, 344,160 value rows and 76,480 decision rows against the canonical 2,390 scheduled and 2,381 covered pairs. The development decision remains No-go.
+
+The full regression suite completed on 2026-11-30 with 301 passed, zero failures, zero errors and zero skipped tests. Pytest reported 57.55 seconds; the receipt records approximately 60.26 seconds for the complete wrapper. The source hashes checked before and after the run were unchanged. See the full-test receipt, JUnit XML and original output linked above.
+
+The [readback script](scripts/audit_v11_heads.py) reconstructs targets, chronological dispatch and trajectories and recomputes risk diagnostics, selected value diagnostics, record-equal selector summaries, promotion decisions and the gate/ranking decomposition. The [independent summary tests](tests/test_v11_independent_summary.py) use hand-calculated examples and deliberate changes to detect pooled-versus-record-equal weighting errors, changed denominators, stale promotion metadata and altered diagnostics. These checks use the saved forecasts; they do not independently refit the learned heads or probability calibration. Secondary risk-budget tuning scores and some value statistics are not independently rederived. A matching file digest alone is not a numerical check of every field.
+
+Preserve both audit receipts. `audit_v11_heads.py --save` refuses to overwrite a different existing final receipt. For a changed audit implementation or a different reproduction bundle, preserve the previous receipt and use a separately identified audit destination; do not silently replace earlier evidence.
+
+The [v11 CI workflow](.github/workflows/v11-ci.yml) is configured for pushes to `exp/v11-validity-risk-value`, relevant pull requests and manual dispatch. A clean checkout uses full Git history, Python 3.11.9 and the frozen numerical lock. The unchanged original alpha.1 archive is retained at [release/assets/SLAM_ABC_v0.9.0-alpha.1_Reproducibility_Bundle.zip](release/assets/SLAM_ABC_v0.9.0-alpha.1_Reproducibility_Bundle.zip), because the original releases do not provide a downloadable copy. Its SHA-256 is `bee618d423ce354aea5412ab246d27d810e7345678e37a1fa68fbeba0a7a271a`, as pinned in the [historical manifest](release/assets/SLAM_ABC_v0.9.0-alpha.1_SHA256.txt). CI downloads the historical v0.9.0-alpha.2 reproducibility bundle and v0.10.0-alpha.1 full-results archive when absent, verifies all three historical SHA-256 manifests, and restores only missing `results/v10_baselines/` files from the verified archive. It checks the complete 55-file inventory and every restored or existing file's archive hash before running the full suite and the upstream/latest readbacks.
+
+CI logs and JUnit output are collected under `.tmp/v11-ci/` and retained as `v11-verification-<run_id>` for 14 days, including failed runs. A configured workflow does not establish a successful remote run; inspect the actual run status and its retained logs.
+
+The next study is specified in [V11_NEXT_EXPERIMENT_PROTOCOL.md](docs/V11_NEXT_EXPERIMENT_PROTOCOL.md). It has not been implemented or executed and does not change the current No-go or authorize repeats, confirmation or downstream integration.
 
 ## Reproduce the upstream canonical geometry
 

@@ -1,0 +1,23 @@
+{
+  "evidence_role": "development_only",
+  "files": {
+    "ANALYSIS.md": "ef27c68781f614fa9ddd7fb00e984a74baced52762f87939b26a1b92467a43ee",
+    "budget_curves.csv": "0ee50d93152bb9bb0fa2d7b6317b046ff0895c27b2f3f4db764eb461ea940bc7",
+    "calibration.csv": "1fefcb7c03c9815964349469f734f1b300f879648df1390c82a6626713b542bd",
+    "metrics.csv": "09d452c514966c0482fc3ebd472ef51f3ac288d8090ecb2a5b46f5bef41cfedb",
+    "predictions.csv.gz": "740365f6206ddf8340d4b53ab84987f376653fcf1125cc078c77d6e286529cd0",
+    "thresholds.csv": "4dc3f8ea83beafce9469c06e2381898356219cf29146e7836ec5f9476cf0f08f"
+  },
+  "protocol_sha256": "54f4f759d175b59fd1f2f2fec1eddb5322fbd87c3c2f93fece4d5c6d6e2b64b9",
+  "schema": "slam-abc-v11-risk-1",
+  "seed": 110101,
+  "sha256": "b3c89def8fdaeb6159796a6e8c79b38f84c9b82dff94b0130aef3efd6ae18c97",
+  "status": "evaluated",
+  "upstream": {
+    "candidates": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+    "context": "88735604292c1941f9d74bd84835f91b9991f54d293dd1fb905edd98c707e3f4",
+    "taxonomy": "89501537d727d723b50c3aef8d5fb22be061ae6ebe1eb4f7651407def94ea51b",
+    "trust_region": "472f2a340849e3bf239f85be4a9c0772ddb510d5befb39323c5d4e404e5e10d4"
+  },
+  "workers": 1
+}

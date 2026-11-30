@@ -1,0 +1,139 @@
+{
+  "base_key": [
+    "design",
+    "sequence",
+    "pair"
+  ],
+  "statuses": {
+    "audit": [
+      "verified"
+    ],
+    "execution": [
+      "evaluated",
+      "ineligible",
+      "pending"
+    ],
+    "promotion": [
+      "Go",
+      "No-go"
+    ],
+    "regime": [
+      "evaluated"
+    ],
+    "risk": [
+      "evaluated"
+    ],
+    "selector": [
+      "evaluated"
+    ],
+    "value": [
+      "fitted",
+      "empty_safe_fit",
+      "identity"
+    ]
+  },
+  "tables": {
+    "risk": {
+      "allowed_levels": [
+        [
+          "logistic",
+          "hgb",
+          "threshold"
+        ],
+        [
+          "N",
+          "M",
+          "P25",
+          "P50",
+          "P75",
+          "P100",
+          "H",
+          "F"
+        ]
+      ],
+      "key_extension": [
+        "model",
+        "action"
+      ],
+      "required": [
+        "covered",
+        "p_severe",
+        "p_invalid",
+        "p_tail",
+        "safe"
+      ]
+    },
+    "selector": {
+      "allowed_levels": [
+        [
+          "constrained",
+          "pre_smoothing",
+          "value_only",
+          "simple_regime",
+          "full_use_rate",
+          "risk_only",
+          "N",
+          "M",
+          "H",
+          "F",
+          "Balanced",
+          "Gain",
+          "max_safe_partial",
+          "guarded_F",
+          "pair_greedy",
+          "pair_oracle"
+        ]
+      ],
+      "key_extension": [
+        "policy"
+      ],
+      "required": [
+        "action",
+        "loss",
+        "valid",
+        "severe",
+        "measured_geometry_s"
+      ]
+    },
+    "value": {
+      "allowed_levels": [
+        [
+          3,
+          5,
+          10
+        ],
+        [
+          "translation",
+          "rotation",
+          "combined"
+        ],
+        [
+          "N",
+          "M",
+          "P25",
+          "P50",
+          "P75",
+          "P100",
+          "H",
+          "F"
+        ]
+      ],
+      "key_extension": [
+        "horizon",
+        "component",
+        "action"
+      ],
+      "required": [
+        "eligible",
+        "window",
+        "target",
+        "endpoint",
+        "ridge",
+        "hgb",
+        "motion_bin",
+        "full_rate"
+      ]
+    }
+  },
+  "version": 1
+}

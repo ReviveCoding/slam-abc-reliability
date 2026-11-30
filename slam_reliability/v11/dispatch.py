@@ -111,7 +111,8 @@ def dispatch_fold(data, safe, upper, heads, masks, tag):
 
 def evaluation(data, decisions):
     records, windows = [], []
-    objective = data.objectives.set_index(["sequence", "horizon", "constraint", "start_pair"], verify_integrity=True)
+    objective = data.objectives.set_index(
+        ["sequence", "horizon", "constraint", "start_pair"], verify_integrity=True).sort_index()
     names = data.meta.groupby("sequence").indices
     for (design, name, policy), g in decisions.groupby(["design", "sequence", "policy"]):
         g = g.sort_values("pair")

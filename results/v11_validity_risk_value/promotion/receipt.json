@@ -1,0 +1,21 @@
+{
+  "evidence_role": "development_only",
+  "files": {
+    "CONFIRMATORY_GO_NO_GO.json": "aa8b9d4ffe32c78bf0e18b31b5f7aecf2c1dd229030bb192b8a3edbd2eded127",
+    "DEVELOPMENT_GO_NO_GO.json": "61720a85bc9f4248a3f419ee273548c252b180c76e15f401139a66886c015b0b",
+    "DOWNSTREAM_GO_NO_GO.json": "e9ee936fd6a851e7b563a1f3b0dfde61b1128d8115fb2ba817639ebb218a8ef5",
+    "FULL_REPEAT_GO_NO_GO.json": "2d4b3d92edc4decfe5b3bfbf239914a2746f0339689de7ac963a31d2fd621909"
+  },
+  "protocol_sha256": "54f4f759d175b59fd1f2f2fec1eddb5322fbd87c3c2f93fece4d5c6d6e2b64b9",
+  "schema": "slam-abc-v11-promotion-1",
+  "seed": 110101,
+  "sha256": "8974f849dd4f0f11adb28ca2ac9769adc96610e0868d5b043d8282230f6ff225",
+  "status": "evaluated",
+  "upstream": {
+    "candidates": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+    "context": "88735604292c1941f9d74bd84835f91b9991f54d293dd1fb905edd98c707e3f4",
+    "taxonomy": "89501537d727d723b50c3aef8d5fb22be061ae6ebe1eb4f7651407def94ea51b",
+    "trust_region": "472f2a340849e3bf239f85be4a9c0772ddb510d5befb39323c5d4e404e5e10d4"
+  },
+  "workers": 1
+}

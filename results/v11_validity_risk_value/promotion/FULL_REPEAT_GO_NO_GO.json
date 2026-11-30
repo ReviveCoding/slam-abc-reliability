@@ -1,0 +1,10 @@
+{
+  "decision": "No-go",
+  "eligible": false,
+  "evidence_role": "development_only",
+  "executed": false,
+  "prerequisite": "all canonical LORO and LORGO checks",
+  "schema": "slam-abc-v11-promotion-1",
+  "stage": "full_repeat",
+  "status": "ineligible"
+}

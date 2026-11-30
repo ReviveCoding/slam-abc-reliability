@@ -7,6 +7,9 @@ from .head_data import COMPONENTS, HORIZONS
 from .risk_heads import MODELS
 
 DESIGNS = ("LORO", "LORGO")
+PROMOTION_CHECKS = {"nonnegative_each", "failures_each", "severe_each", "worst_gain_exceeds_H",
+                    "gain_concentration", "h5_strict_improvement", "h5_retention",
+                    "h10_strict_improvement", "h10_retention"}
 POLICIES = ("constrained", "pre_smoothing", "value_only", "simple_regime", "full_use_rate",
             "risk_only", "N", "M", "H", "F", "Balanced", "Gain", "max_safe_partial", "guarded_F",
             "pair_greedy", "pair_oracle")
@@ -42,7 +45,9 @@ def check_table(kind, frame, meta):
 
 
 def decisions_document(checks):
-    passed = all(v["all_pass"] for v in checks.values()) and set(checks) == set(DESIGNS)
+    passed = set(checks) == set(DESIGNS) and all(
+        set(v.get("checks",{})) == PROMOTION_CHECKS and all(flag is True for flag in v["checks"].values())
+        and v.get("all_pass") is True for v in checks.values())
     shared = dict(schema="slam-abc-v11-promotion-1", evidence_role="development_only")
     dev = dict(**shared, stage="development", executed=True, status="evaluated", checks_by_design=checks,
                schedule="canonical 11/101", decision="Go" if passed else "No-go")

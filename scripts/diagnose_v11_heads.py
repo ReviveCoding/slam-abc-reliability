@@ -19,6 +19,29 @@ from slam_reliability.v11.head_data import environment
 from slam_reliability.v11.phase2_reports import table, write
 
 
+def informative_choices(values):
+    """Remove forced choices and numerical ties only for the descriptive ranking diagnostic."""
+    usable=values[(values.component=="combined") & values.eligible & values.window].copy()
+    models=["ridge","hgb","motion_bin","full_rate"]
+    usable=usable.dropna(subset=["target",*models])
+    usable["order"]=usable.action.map({a:i for i,a in enumerate(("M",*(a for a in ONLINE if a!="M")))})
+    usable.sort_values(["sequence","pair","order"],inplace=True)
+    rows=[]
+    for (design,h),block in usable.groupby(["design","horizon"]):
+        keys=["sequence","pair"]
+        by_start=block.groupby(keys).target
+        best=by_start.transform("max")
+        varied=(best-by_start.transform("min"))>1e-12
+        opportunities=block[varied].assign(best=best[varied])
+        for model in models:
+            win=opportunities.loc[opportunities.groupby(keys)[model].idxmax()]
+            rows.append(dict(design=design,horizon=h,model=model,covered_starts=by_start.ngroups,
+                             informative_starts=len(win),top_correct=int(win.target.eq(win.best).sum()),
+                             top_accuracy=win.target.eq(win.best).mean(),realized_value=win.target.mean(),
+                             best_eligible_value=win.best.mean()))
+    return pd.DataFrame(rows)
+
+
 def diagnose(root):
     environment()
     sources={k:read_receipt(root/k,"receipt.json")["sha256"] for k in ("risk","value","selector")}
@@ -69,10 +92,12 @@ def diagnose(root):
     aggregate=record.groupby(level="design").mean()
     counts=measurements.groupby(level="design")[["point_to_lower_changed","cost_changed","smoothing_changed",
                                                "fallback_M","correction_admitted","admitted_severe"]].sum()
+    informative=informative_choices(value)
     with staging(root) as stage:
         csv(stage/"by_record.csv",record.reset_index())
         csv(stage/"record_equal.csv",aggregate.reset_index())
         csv(stage/"counts.csv",counts.reset_index())
+        csv(stage/"informative_choices.csv",informative)
         write(stage/"ANALYSIS.md","# Attribution of the frozen development decisions",
               "The legal pair minimum measures remaining choice within the existing eight actions. "
               "The admitted minimum additionally enforces the held-out risk/applicability mask and offers fallback M. "
@@ -84,7 +109,10 @@ def diagnose(root):
                       int(counts.loc[d,"smoothing_changed"])) for d,r in aggregate.iterrows()]),
               "LCB changes compare the safe-set point winner with the residual-adjusted winner. Cost changes compare "
               "the latter with the recorded pre-smoothing decision. These sensitivity counts use the frozen predictions. "
-              "All regret means give each recording equal weight. Failures remain at 1.0.")
+              "All regret means give each recording equal weight. Failures remain at 1.0.",
+              "The informative-choice table conditions on starts with at least two scored eligible choices whose "
+              "first-action combined values differ by more than 1e-12. It shows how often each value head selects "
+              "the best eligible action when the ranking can change the outcome. The promotion denominators include every scored start.")
         write_json(stage/"receipt.json",manifest(stage,schema="slam-abc-v11-attribution-1",upstream=sources,
                    context_sha256=context["sha256"],evidence_role="development_only",eligible_for_promotion=False))
         dest = root/"diagnostics"

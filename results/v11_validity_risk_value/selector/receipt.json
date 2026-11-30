@@ -1,0 +1,30 @@
+{
+  "evidence_role": "development_only",
+  "files": {
+    "ANALYSIS.md": "7723afd835a7c6a91352d2c18932f610ba601c54e8fca8b5b37d73523e05e879",
+    "costs.csv": "b15bc24d7ed4981f782f3fd86e11999bc62c229cf6a6bd787353596babc88acc",
+    "decisions.csv.gz": "2ee3d629e8d4969c67522c188d810506e204c327baf59b3d6e0cf362adf2664f",
+    "folds.json": "f0db47a0984a76f0970b7fbbe07c96ce4c0f361bf7971cc8e63a53d7bcbf220c",
+    "horizon_by_motion.csv": "79a258821f3825d47dfd84111fbfe4fb375d2871273efeef4376a3f9cfe46a81",
+    "horizon_oracles.csv": "3e91af3719d8aa2b126f07f748f4cb918baad75a35ae20a3f5cee2ed31f25435",
+    "promotion_checks.json": "e0a35cbe6e9caa3674e4f596a59abce19169e6a37c24fa85416a31edc358c8cf",
+    "records.csv": "c117824a54ce9d311e6f99368480eb3fa951e6f1e3815bbba3413c6411baa690",
+    "regimes.csv": "9a06b733d1a0892b373f5f0719cae822769dbc21fcd3030ca57a37f9abaa9e10",
+    "schemas.json": "d64afbaebbc154e6c63a8772f3a676f3f48728c26367a0ed787575f36cb5b3b3",
+    "summary.csv": "4a141305be9936d1392946d4bc77acc0963b47bbc4ecacb058d7a02bfcbfae73",
+    "training_grid.csv": "70a49003f8c405164fcc86281132e25caa5ab7a41481a2ed1ee9c682abf5e4dd",
+    "windows.csv.gz": "0484c7585b7a3482ef5693fda78a9f428c0326709d2050a91512b6f2faad58c7"
+  },
+  "protocol_sha256": "54f4f759d175b59fd1f2f2fec1eddb5322fbd87c3c2f93fece4d5c6d6e2b64b9",
+  "schema": "slam-abc-v11-selector-1",
+  "seed": 110101,
+  "sha256": "67b7133f0e7798436b3e600cc63056acb03aa40c716bf5fa2b5b7dd10f5f3378",
+  "status": "evaluated",
+  "upstream": {
+    "candidates": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+    "context": "88735604292c1941f9d74bd84835f91b9991f54d293dd1fb905edd98c707e3f4",
+    "taxonomy": "89501537d727d723b50c3aef8d5fb22be061ae6ebe1eb4f7651407def94ea51b",
+    "trust_region": "472f2a340849e3bf239f85be4a9c0772ddb510d5befb39323c5d4e404e5e10d4"
+  },
+  "workers": 1
+}

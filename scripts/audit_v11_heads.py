@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -10,7 +11,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from slam_reliability.v11.head_environment import configure
+from slam_reliability.v11.head_environment import THREAD_LIMITS, configure
 
 configure()
 from experiments.run_v11_phase2 import RESULTS, read_csv
@@ -18,7 +19,7 @@ from experiments.run_v11_phase2 import RESULTS, read_csv
 import numpy as np
 import pandas as pd
 
-from slam_reliability.contracts.dataset import signed
+from slam_reliability.contracts.dataset import signed, verified
 from slam_reliability.dataset_v9 import sha256_file
 from slam_reliability.evaluation.artifacts import read_json, read_receipt, write_json
 from slam_reliability.v11.candidates import ONLINE
@@ -41,6 +42,35 @@ def equal(actual, expected):
     np.testing.assert_allclose(actual, expected, rtol=2e-12, atol=1e-14, equal_nan=True)
 
 
+def numeric_table(root, name, expected, keys):
+    """Require the complete saved denominator before comparing any numeric aggregate."""
+    actual=read_csv(root/name)
+    need(set(actual.columns)==set(expected.columns),name+" columns differ")
+    actual=actual.set_index(keys,verify_integrity=True).sort_index()
+    expected=expected.set_index(keys,verify_integrity=True).sort_index()
+    need(actual.index.equals(expected.index),name+" row denominator differs")
+    equal(actual.loc[:,expected.columns].to_numpy(dtype=float),expected.to_numpy(dtype=float))
+
+
+def document_equal(actual, expected, label):
+    """Check booleans and nulls strictly; allow only the audit's numeric tolerance."""
+    if isinstance(expected,dict):
+        need(isinstance(actual,dict) and set(actual)==set(expected),label+" fields differ")
+        for key,value in expected.items():
+            document_equal(actual[key],value,label+"/"+key)
+    elif isinstance(expected,list):
+        need(isinstance(actual,list) and len(actual)==len(expected),label+" items differ")
+        for i,value in enumerate(expected):
+            document_equal(actual[i],value,label+f"/{i}")
+    elif expected is None or isinstance(expected,bool):
+        need(actual is expected,label+" boolean or null differs")
+    elif isinstance(expected,(int,float,np.number)):
+        need(isinstance(actual,(int,float)) and not isinstance(actual,bool),label+" numeric type differs")
+        equal(actual,expected)
+    else:
+        need(actual==expected,label+" value differs")
+
+
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
 
@@ -51,9 +81,21 @@ def frozen():
     # Three user-requested shared documents must retain their complete original bytes as a prefix.
     for path in DOCS:
         need((ROOT/path).read_bytes().startswith(git("show", TAG+":"+path)), f"old text changed in {path}")
-    paths = git("ls-tree","-r","--name-only",TAG).decode().splitlines()
+    tree = {line.split("\t",1)[1]: line.split("\t",1)[0].split()[2]
+            for line in git("ls-tree","-r",TAG).decode().splitlines()}
+    paths = sorted(tree)
     changed=set(git("diff","--name-only",TAG,"--").decode().splitlines()).intersection(paths)
     need(changed<=DOCS, "a frozen tracked path changed")
+    physical={}
+    for name in sorted(set(paths)-DOCS):
+        raw=(ROOT/name).read_bytes()
+        physical[name]=hashlib.sha256(raw).hexdigest()
+        # Account for the two CRLF working copies observed before editing. The released Git blobs use LF.
+        if name in ("CREATE_PRIVATE_REPO.cmd","release/PRIVATE_RELEASE_AUDIT.json") and b"\r\n" in raw:
+            need(raw.count(b"\r\n")==raw.count(b"\n")>0,"frozen checkout newline mismatch")
+            raw=raw.replace(b"\r\n",b"\n")
+        blob=hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()
+        need(blob==tree[name],"frozen worktree bytes differ in "+name)
     tags = git("show-ref","--tags").decode().splitlines()
     need("95904486f9352b74c57f17c14bd40c42ad414e08 refs/tags/v0.10.0-alpha.1" in tags and
          "4b68e62540f77e6422b222a75b2a2310cc43c4ef refs/tags/v0.9.0-alpha.2" in tags, "tag object changed")
@@ -79,10 +121,21 @@ def frozen():
     expected = {p.relative_to(ROOT).as_posix() for p in (ROOT/"results/v10_baselines").rglob("*") if p.is_file()}
     need(set(files)==expected,"v10 result/archive inventory differs")
     return dict(tag=TAG, tag_objects=tags, tracked_release_paths=len(paths), preserved_text_prefixes=sorted(DOCS),
+                frozen_worktree_sha256=physical,
                 release_assets=hashes, v10_files=files)
 
 
-def partitions(root, meta, risk, values, decisions):
+def weighted_order_statistic(values, records, quantile):
+    sort=np.argsort(values,kind="stable")
+    groups=pd.Series(records)
+    w=groups.map(1/groups.value_counts()).to_numpy()
+    # Match the fit convention of weights summing to the sample count before accumulating.
+    w=(w/w.mean())[sort]
+    cdf=np.cumsum(w)
+    return values[sort[np.searchsorted(cdf,quantile*cdf[-1])]]
+
+
+def partitions(root, meta, risk, values, decisions, scheduled, losses):
     spec = read_json(root/"selector/folds.json")
     need(tuple(spec["inputs"])==INPUTS, "online feature contract changed")
     records=set(meta.sequence)
@@ -96,6 +149,24 @@ def partitions(root, meta, risk, values, decisions):
         available=sorted(records-set(test),key=lambda s: hashlib.sha256(f"{SEED}/{s}".encode()).digest())
         need([f[k] for k in ("test","calibration","tuning","fit")]==[test,available[:2],available[2:4],available[4:]],
              "split leakage or missing recording")
+        fit=scheduled[scheduled.reference_valid & scheduled.sequence.isin(f["fit"])]
+        raw=fit.loc[:,INPUTS].to_numpy()
+        records_fit=fit.sequence.to_numpy()
+        medians=[weighted_order_statistic(v[np.isfinite(v)],records_fit[np.isfinite(v)],.5)
+                 if np.isfinite(v).any() else 0. for v in raw.T]
+        equal(f["median"],medians)
+        filled=np.column_stack([np.where(np.isnan(raw),medians,raw),np.isnan(raw)])
+        w=fit.sequence.map(1/fit.sequence.value_counts()).to_numpy()
+        w=w/w.mean()
+        center=np.average(filled,axis=0,weights=w)
+        scale=np.sqrt(np.average((filled-center)**2,axis=0,weights=w))
+        equal(f["center"],center)
+        equal(f["scale"],np.where(scale<1e-12,1.,scale))
+        selected=losses.unstack().reindex(pd.MultiIndex.from_frame(fit[KEY]))
+        saved=risk[(risk.design==design)&(risk.held==held)]
+        for action in ONLINE:
+            cutoff=max(0.,weighted_order_statistic((selected[action]-selected.N).to_numpy(),records_fit,.9))
+            equal(saved.loc[saved.action==action,"tail_cut"],cutoff)
         for frame in (risk,values,decisions):
             need(set(frame.loc[(frame.design==design)&(frame.held==held),"sequence"])==set(test),"fold ID mismatch")
     need(seen=={("LORO",s) for s in records}|{("LORGO",s) for s in meta.motion},"missing outer fold")
@@ -113,6 +184,9 @@ def read_risk(root, risk, losses, validity):
     equal(risk.severe,np.where(cov,label>nloss+.001,np.nan))
     equal(risk.invalid,1-validity.reindex(lookup))
     equal(risk["tail"],np.where(cov,delta>risk.tail_cut,np.nan))
+    for target in ("invalid","severe","tail"):
+        point,high=risk["p_"+target],risk["upper_"+target]
+        need((point.between(0,1)&high.between(0,1)&(point<=high)).all(),"invalid probability or upper estimate")
     thresholds=read_csv(root/"risk/thresholds.csv")
     ids=["design","held","model","action"]
     best=thresholds.sort_values(["unsafe_mass","missed_severe_fraction","coverage","budget"],
@@ -197,12 +271,15 @@ def value_readback(root, values):
 
 def replay(root, decisions, values, risk, data_cost, groups):
     basekey=["design",*KEY]
-    safe=risk[risk.model=="logistic"].pivot(index=basekey,columns="action",values="safe").loc[:,ONLINE]
+    primary=risk[risk.model=="logistic"].copy()
+    safe=primary.pivot(index=basekey,columns="action",values="safe").loc[:,ONLINE]
+    primary["upper"]=primary[["upper_invalid","upper_severe"]].max(axis=1)
+    upper=primary.pivot(index=basekey,columns="action",values="upper").loc[:,ONLINE]
     joined=values.join(safe.stack().rename("admitted"),on=[*basekey,"action"],validate="many_to_one")
     equal(joined.eligible,joined.admitted|joined.action.eq("M"))
     both=values[(values.component=="combined")&values.horizon.isin([5,10])]
     means=both.pivot(index=basekey,columns=["horizon","action"],values="lower")
-    lower=(means[5]+means[10]).loc[:,ONLINE]
+    lower=((means[5]+means[10])/2).loc[:,ONLINE]
     decision=decisions[decisions.policy=="constrained"].set_index(basekey,verify_integrity=True).sort_index()
     costs=read_csv(root/"selector/costs.csv").pivot(index=["design","held"],columns="action",values="fit_extra_s")
     grid=read_csv(root/"selector/training_grid.csv")
@@ -214,10 +291,14 @@ def replay(root, decisions, values, risk, data_cost, groups):
         equal(costs.loc[tag,list(ONLINE)],expected.loc[list(ONLINE)])
     for (design,seq),g in decision.groupby(level=["design","sequence"]):
         tag=(design,g.held.iloc[0])
-        inc=costs.loc[tag,list(ONLINE)].to_numpy()
-        inc-=inc[1]
-        score=lower.loc[g.index].to_numpy()-conversion[tag]*inc
-        score=np.where(safe.loc[g.index].to_numpy() & np.isfinite(score),score,-np.inf)
+        measured=costs.loc[tag,list(ONLINE)].to_numpy()
+        inc=measured-measured[1]
+        gate=safe.loc[g.index].to_numpy()
+        lb=lower.loc[g.index].to_numpy()
+        ub=upper.loc[g.index].to_numpy()
+        equal(g.safe_mask,gate @ (1<<np.arange(len(ONLINE))))
+        score=lb-conversion[tag]*inc
+        score=np.where(gate & np.isfinite(score),score,-np.inf)
         score[:,1]=0.
         previous=1
         for i,(row,s) in enumerate(zip(g.itertuples(),score,strict=True)):
@@ -225,6 +306,8 @@ def replay(root, decisions, values, risk, data_cost, groups):
             need(row.raw_action==ONLINE[best],"raw action replay mismatch")
             final=previous if s[previous]>0 and s[previous]>=s[best]-.000001 else best
             need(row.action==ONLINE[final],"constrained action replay mismatch")
+            need(bool(row.fallback)==(final==1),"incorrect fallback indicator")
+            equal([row.selected_upper,row.selected_lower],[ub[i,final],lb[i,final]])
             equal([row.score,row.fit_relative_s,row.conversion],[s[final],inc[final],conversion[tag]])
             previous=final
 
@@ -245,13 +328,18 @@ def trajectories(root, decisions, meta, refs, poses, losses, validity):
         base=losses.xs("N",level="action").reindex(ix.droplevel("action")).to_numpy()
         m=losses.xs("M",level="action").reindex(ix.droplevel("action")).to_numpy()
         covered=np.isfinite(m)
+        equal(g.covered,covered)
         equal(g.loss,loss)
         equal(g.valid,valid)
         severe=loss>base+.001
         equal(g.severe,np.where(covered,severe,np.nan))
         rec=records.loc[key]
-        equal([rec.pairs,rec.failures,rec.severe_pairs,rec.gain_vs_M,rec.mean_pair_loss],
-              [covered.sum(),(valid==0).sum(),severe.sum(),np.nansum(m-loss)/max(np.nansum(m),1e-30),np.nanmean(loss)])
+        need(rec.motion==meta.loc[meta.sequence==seq,"motion"].iloc[0],"record motion differs")
+        equal([rec.scheduled,rec.pairs,rec.loss_sum,rec.failures,rec.harm_pairs,rec.severe_pairs,
+               rec.gain_vs_M,rec.mean_pair_loss,rec.full_rate,rec.runtime_s],
+              [len(g),covered.sum(),np.nansum(loss),(valid[covered]==0).sum(),(loss[covered]>base[covered]).sum(),
+               severe[covered].sum(),np.nansum(m-loss)/max(np.nansum(m),1e-30),np.nanmean(loss),
+               g.loc[covered,"action"].eq("F").mean(),g.loc[covered,"measured_geometry_s"].mean()])
         j=physical[seq]
         chosen=poses[j,pd.Index(ONLINE).get_indexer(g.action)]
         for h in HORIZONS:
@@ -272,39 +360,67 @@ def trajectories(root, decisions, meta, refs, poses, losses, validity):
             equal([rec[f"h{h}_windows"],rec[f"h{h}_loss"]],[ok.sum(),np.nanmean(loss_h)])
             n+=len(w)
     need(n==len(windows),"extra or missing dispatched windows")
+    need(len(records)==decisions.groupby(["design","sequence","policy"]).ngroups,"extra record summaries")
     return records, oracle
 
 
+def summary_readback(root, records):
+    rows=[]
+    for (design,policy),group in records.groupby(level=["design","policy"]):
+        gain=group.gain_vs_M.to_numpy()
+        rows.append(dict(design=design,policy=policy,records=len(group),pairs=int(group.pairs.sum()),
+                         severe=int(group.severe_pairs.sum()),failures=int(group.failures.sum()),
+                         mean_gain=np.mean(gain),median_gain=np.median(gain),worst_gain=np.min(gain),
+                         mean_loss=group.mean_pair_loss.mean(),h3=group.h3_loss.mean(),
+                         h5=group.h5_loss.mean(),h10=group.h10_loss.mean(),runtime_s=group.runtime_s.mean()))
+    numeric_table(root,"selector/summary.csv",pd.DataFrame(rows),["design","policy"])
+
+
 def gates(root, records, oracle):
-    dev=read_json(root/"promotion/DEVELOPMENT_GO_NO_GO.json")
-    flags=[]
+    expected={}
     for design in DESIGNS:
         r=records.xs(design,level="design")
         s,m,h=[r.xs(policy,level="policy") for policy in ("constrained","M","H")]
         positive=s.gain_vs_M[s.gain_vs_M>0]
+        share=float(positive.max()/positive.sum()) if len(positive) else None
         checks=dict(nonnegative_each=bool((s.gain_vs_M>=0).all()), severe_each=bool((s.severe_pairs<=m.severe_pairs).all()),
                     failures_each=bool((s.failures<=m.failures).all()), worst_gain_exceeds_H=bool(s.gain_vs_M.min()>h.gain_vs_M.min()),
-                    gain_concentration=bool(len(positive) and positive.max()/positive.sum()<=.5))
+                    gain_concentration=bool(share is not None and share<=.5))
+        horizons={}
         for horizon in (5,10):
             col=f"h{horizon}_loss"
             reference=oracle.xs(horizon,level="horizon").groupby("sequence").oracle_loss.mean().mean()
-            gain=m[col].mean()-s[col].mean()
-            possible=m[col].mean()-reference
+            baseline,selected=m[col].mean(),s[col].mean()
+            gain=baseline-selected
+            possible=baseline-reference
+            fraction=gain/possible if possible>0 else None
             checks[f"h{horizon}_strict_improvement"]=bool(gain>0)
-            checks[f"h{horizon}_retention"]=bool(possible<=0 or gain/possible>=.8)
-            evidence=dev["checks_by_design"][design]["horizons"][str(horizon)]
-            equal([evidence["M"],evidence["selected"],evidence["oracle"]],[m[col].mean(),s[col].mean(),reference])
-            if possible>0:
-                equal(evidence["fraction"],gain/possible)
-        need(checks==dev["checks_by_design"][design]["checks"],"promotion gate arithmetic mismatch")
-        flags.extend(checks.values())
-    need((dev["decision"]=="Go")==all(flags),"development decision mismatch")
-    if not all(flags):
-        for name in ("FULL_REPEAT","CONFIRMATORY","DOWNSTREAM"):
-            receipt=read_json(root/f"promotion/{name}_GO_NO_GO.json")
-            for d in [receipt,*receipt.get("stages",[])]:
-                need(d["decision"]=="No-go" and d["status"]=="ineligible" and not d["executed"],"invalid prerequisite receipt")
-    return dev["decision"]
+            checks[f"h{horizon}_retention"]=bool(fraction is None or fraction>=.8)
+            horizons[str(horizon)]=dict(M=baseline,selected=selected,oracle=reference,fraction=fraction)
+        expected[design]=dict(checks=checks,all_pass=all(checks.values()),horizons=horizons,
+                              max_positive_share=share,worst_gain=s.gain_vs_M.min(),worst_H_gain=h.gain_vs_M.min(),
+                              severe=int(s.severe_pairs.sum()),failures=int(s.failures.sum()),
+                              negative_records=int((s.gain_vs_M<0).sum()))
+    document_equal(read_json(root/"selector/promotion_checks.json"),expected,"selector promotion")
+    passed=all(row["all_pass"] for row in expected.values())
+    shared=dict(schema="slam-abc-v11-promotion-1",evidence_role="development_only")
+    development=dict(**shared,stage="development",executed=True,status="evaluated",checks_by_design=expected,
+                     schedule="canonical 11/101",decision="Go" if passed else "No-go")
+    document_equal(read_json(root/"promotion/DEVELOPMENT_GO_NO_GO.json"),development,"development promotion")
+    def pending(stage,prerequisite,eligible=False):
+        return dict(**shared,stage=stage,prerequisite=prerequisite,eligible=eligible,executed=False,
+                    status="pending" if eligible else "ineligible",decision="Go" if eligible else "No-go")
+    downstream=pending("downstream","confirmatory accuracy and risk")
+    downstream["stages"]=[pending("efficiency","confirmatory accuracy and risk"),
+                          pending("local_BA","confirmatory pairwise and trajectory gates"),
+                          pending("ORB_SLAM","local_BA passes")]
+    confirmatory=pending("confirmatory","all canonical and six-repeat development checks")
+    confirmatory.update(archives_searched=0,records_sealed=0,runs=0)
+    receipts=dict(FULL_REPEAT=pending("full_repeat","all canonical LORO and LORGO checks",passed),
+                  CONFIRMATORY=confirmatory,DOWNSTREAM=downstream)
+    for name,expected_receipt in receipts.items():
+        document_equal(read_json(root/f"promotion/{name}_GO_NO_GO.json"),expected_receipt,name+" promotion")
+    return development["decision"]
 
 
 def regime_readback(root, decisions):
@@ -320,8 +436,96 @@ def regime_readback(root, decisions):
         equal(indexed.mean_loss,groups.loss.mean())
 
 
+def diagnostics_readback(root, decisions, risk, values, losses, validity):
+    """Rebuild attribution from audited physical outcomes and held-out forecast rows."""
+    keys=["design",*KEY]
+    selected=decisions[decisions.policy=="constrained"].set_index(keys,verify_integrity=True).sort_index()
+    primary=risk[risk.model=="logistic"]
+    primary_safe=primary.pivot(index=keys,columns="action",values="safe").reindex(selected.index).loc[:,ONLINE].to_numpy(dtype=bool)
+    allowed=primary_safe.copy()
+    baseline=ONLINE.index("M")
+    allowed[:,baseline]=True
+    physical_index=selected.index.droplevel("design")
+    loss=losses.unstack("action").reindex(physical_index).loc[:,ONLINE].to_numpy()
+    valid=validity.unstack("action").reindex(physical_index).loc[:,ONLINE].to_numpy()
+    chosen=pd.Index(ONLINE).get_indexer(selected.action)
+    need((chosen>=0).all(),"diagnostic selector action missing")
+    row=np.arange(len(selected))
+    actual=loss[row,chosen]
+    covered=np.isfinite(loss[:,baseline])
+    legal=np.full(len(selected),np.nan)
+    admitted=legal.copy()
+    legal[covered]=np.min(loss[covered],axis=1)
+    admitted[covered]=np.min(np.where(allowed[covered],loss[covered],np.inf),axis=1)
+    forecasts=values[(values.component=="combined")&values.horizon.isin([5,10])]
+    forecast=forecasts.pivot(index=keys,columns=["horizon","action"],values=["ridge","lower"]).reindex(selected.index).sort_index(axis=1)
+    winners={}
+    for field in ("ridge","lower"):
+        average=(forecast[field,5].loc[:,ONLINE].to_numpy()+forecast[field,10].loc[:,ONLINE].to_numpy())/2
+        score=np.where(allowed & np.isfinite(average),average,-np.inf)
+        score[:,baseline]=0.
+        winners[field]=np.where(score.max(axis=1)>0,score.argmax(axis=1),baseline)
+    raw_point,raw_lower=winners["ridge"],winners["lower"]
+    severe=loss>loss[:,ONLINE.index("N"),None]+.001
+    measurements=pd.DataFrame(dict(
+        candidate_regret_sel=actual-legal,admission_regret=admitted-legal,ranking_regret=actual-admitted,
+        correction_admitted=allowed[:,[ONLINE.index(a) for a in ("P25","P50","P75","P100","H","F")]].any(axis=1),
+        point_to_lower_changed=raw_point!=raw_lower,
+        cost_changed=np.asarray(ONLINE)[raw_lower]!=selected.raw_action.to_numpy(),
+        smoothing_changed=selected.raw_action.to_numpy()!=selected.action.to_numpy(),
+        selected_F=selected.action.eq("F"),fallback_M=selected.action.eq("M"),
+        uncosted_raw_loss=loss[row,raw_lower],point_raw_loss=loss[row,raw_point],selected_loss=actual,
+        unsafe_dispatched=severe[row,chosen]|(valid[row,chosen]==0),
+        admitted_severe=(primary_safe & severe).any(axis=1)),index=selected.index)
+    measurements=measurements[np.isfinite(loss[:,baseline])]
+    columns=list(measurements.columns)
+    records=[]
+    for (design,sequence),block in measurements.groupby(level=["design","sequence"]):
+        records.append(dict(design=design,sequence=sequence,**dict(zip(columns,block.to_numpy(dtype=float).mean(axis=0)))))
+    records=pd.DataFrame(records)
+    numeric_table(root,"diagnostics/by_record.csv",records,["design","sequence"])
+    averages=[]
+    counts=[]
+    counted=["point_to_lower_changed","cost_changed","smoothing_changed","fallback_M","correction_admitted","admitted_severe"]
+    for design,block in records.groupby("design"):
+        averages.append(dict(design=design,**dict(zip(columns,block[columns].to_numpy().mean(axis=0)))))
+        raw=measurements.xs(design,level="design")[counted]
+        counts.append(dict(design=design,**dict(zip(counted,raw.to_numpy(dtype=int).sum(axis=0)))))
+    numeric_table(root,"diagnostics/record_equal.csv",pd.DataFrame(averages),["design"])
+    numeric_table(root,"diagnostics/counts.csv",pd.DataFrame(counts),["design"])
+    models=["ridge","hgb","motion_bin","full_rate"]
+    usable=values[(values.component=="combined")&values.eligible&values.window].dropna(subset=["target",*models]).copy()
+    usable["priority"]=usable.action.map({a:i for i,a in enumerate(("M",*(a for a in ONLINE if a!="M")))})
+    usable.sort_values([*keys,"priority"],inplace=True)
+    informative=[]
+    for (design,horizon),block in usable.groupby(["design","horizon"]):
+        correct=np.zeros(len(models),dtype=int)
+        realized=np.zeros(len(models))
+        optimal=0.
+        informative_starts=0
+        starts=block.groupby(KEY)
+        for _,choices in starts:
+            target=choices.target.to_numpy()
+            best=float(target.max())
+            if best-float(target.min())<=1e-12:
+                continue
+            informative_starts+=1
+            winner=choices[models].to_numpy().argmax(axis=0)
+            outcome=target[winner]
+            correct+=outcome==best
+            realized+=outcome
+            optimal+=best
+        for i,model in enumerate(models):
+            informative.append(dict(design=design,horizon=horizon,model=model,covered_starts=starts.ngroups,
+                informative_starts=informative_starts,top_correct=int(correct[i]),
+                top_accuracy=correct[i]/informative_starts if informative_starts else np.nan,
+                realized_value=realized[i]/informative_starts if informative_starts else np.nan,
+                best_eligible_value=optimal/informative_starts if informative_starts else np.nan))
+    numeric_table(root,"diagnostics/informative_choices.csv",pd.DataFrame(informative),["design","horizon","model"])
+
+
 def audit(root):
-    environment()
+    runtime=environment()
     old=frozen()
     hashes={}
     for folder in (*PINS,"risk","value","selector","promotion","diagnostics"):
@@ -332,6 +536,13 @@ def audit(root):
             need(hashes[folder]==PINS[folder],"changed frozen source")
         else:
             need(set(receipt["files"])=={p.name for p in source.iterdir()}-{"receipt.json"},"incomplete manifest")
+    phase1=RESULTS/"oracle_reuse/summary.json"
+    need(phase1.read_bytes()==git("show","2c64c26:"+phase1.relative_to(ROOT).as_posix()),"Phase 1 summary changed")
+    for file,digest in read_json(phase1)["table_sha256"].items():
+        need(sha256_file(phase1.parent/file)==digest,"Phase 1 oracle table changed")
+    earlier=read_json(RESULTS/"trust_region/AUDIT.json")
+    verified(earlier)
+    need(earlier["bundles"]==PINS and earlier["verified_decisions"]==30953,"Phase 2 audit mismatch")
     scheduled=read_csv(RESULTS/"candidates/pairs.csv.gz").sort_values(KEY)
     meta=scheduled[KEY].reset_index(drop=True)
     atlas=read_csv(RESULTS/"context/regime_atlas.csv.gz")[["sequence","motion"]].drop_duplicates()
@@ -347,7 +558,7 @@ def audit(root):
     decisions=read_csv(root/"selector/decisions.csv.gz")
     for name,frame in (("risk",risk),("value",value),("selector",decisions)):
         check_table(name,frame,meta)
-    groups=partitions(root,meta,risk,value,decisions)
+    groups=partitions(root,meta,risk,value,decisions,scheduled,candidates.loss)
     read_risk(root,risk,candidates.loss,candidates.valid)
     first_labels(value,poses,refs,meta)
     value_readback(root,value)
@@ -361,10 +572,19 @@ def audit(root):
           + extra.stack().reindex(ik).to_numpy())
     rec,oracle=trajectories(root,decisions,meta,refs,poses,candidates.loss,candidates.valid)
     regime_readback(root,decisions)
+    summary_readback(root,rec)
     decision=gates(root,rec,oracle)
+    diagnostics_readback(root,decisions,risk,value,candidates.loss,candidates.valid)
+    code=[ROOT/"experiments/run_v11_heads.py", ROOT/"scripts/audit_v11_heads.py", ROOT/"scripts/diagnose_v11_heads.py",
+          *sorted((ROOT/"slam_reliability/v11").glob("*.py"))]
     return signed(dict(schema="slam-abc-v11-independent-audit-1",status="verified",development_decision=decision,
                        evidence_role="development_only",folds=len(groups),scheduled=len(meta),covered=int(scheduled.reference_valid.sum()),
                        risk_rows=len(risk),value_rows=len(value),decision_rows=len(decisions),bundles=hashes,
+                       oracle_reuse_summary_sha256=sha256_file(phase1),phase2_audit_sha256=earlier["sha256"],
+                       canonical_repeat=[11,101], model_seed=SEED, numerical_workers=1,
+                       environment={k:runtime[k] for k in ("python_version","packages","lock_sha256","virtual_environment_name")},
+                       thread_limits={v:os.environ[v] for v in THREAD_LIMITS},
+                       source_sha256={p.relative_to(ROOT).as_posix():sha256_file(p) for p in code},
                        protocol_sha256=sha256_file(ROOT/"docs/V11_HEAD_PROTOCOL.md"),frozen=old))
 
 

@@ -1,0 +1,70 @@
+{
+  "LORGO": {
+    "all_pass": false,
+    "checks": {
+      "failures_each": true,
+      "gain_concentration": true,
+      "h10_retention": false,
+      "h10_strict_improvement": true,
+      "h5_retention": false,
+      "h5_strict_improvement": true,
+      "nonnegative_each": false,
+      "severe_each": false,
+      "worst_gain_exceeds_H": true
+    },
+    "failures": 81,
+    "horizons": {
+      "10": {
+        "M": 0.11187758929556393,
+        "fraction": 0.3752172829120629,
+        "oracle": 0.10627770793646538,
+        "selected": 0.10977641702737306
+      },
+      "5": {
+        "M": 0.0736783180729517,
+        "fraction": 0.311184732905715,
+        "oracle": 0.07155689661416995,
+        "selected": 0.07301816410292025
+      }
+    },
+    "max_positive_share": 0.4457538112431041,
+    "negative_records": 1,
+    "severe": 17,
+    "worst_H_gain": -0.3206981785268832,
+    "worst_gain": -0.00016947455640267559
+  },
+  "LORO": {
+    "all_pass": false,
+    "checks": {
+      "failures_each": true,
+      "gain_concentration": true,
+      "h10_retention": false,
+      "h10_strict_improvement": true,
+      "h5_retention": false,
+      "h5_strict_improvement": true,
+      "nonnegative_each": false,
+      "severe_each": false,
+      "worst_gain_exceeds_H": true
+    },
+    "failures": 81,
+    "horizons": {
+      "10": {
+        "M": 0.11187758929556393,
+        "fraction": 0.3513413514833057,
+        "oracle": 0.10627770793646538,
+        "selected": 0.10991011941071208
+      },
+      "5": {
+        "M": 0.0736783180729517,
+        "fraction": 0.30563811150021303,
+        "oracle": 0.07155689661416995,
+        "selected": 0.07302993082459362
+      }
+    },
+    "max_positive_share": 0.40917713947072587,
+    "negative_records": 1,
+    "severe": 15,
+    "worst_H_gain": -0.3206981785268832,
+    "worst_gain": -0.00010745892239340746
+  }
+}

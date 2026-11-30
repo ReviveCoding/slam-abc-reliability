@@ -1,0 +1,19 @@
+{
+  "context_sha256": "88735604292c1941f9d74bd84835f91b9991f54d293dd1fb905edd98c707e3f4",
+  "eligible_for_promotion": false,
+  "evidence_role": "development_only",
+  "files": {
+    "ANALYSIS.md": "45bebcd986628c2e58c2d7ff4ceb7de19f77045a8624127b87b15ee395ba914c",
+    "by_record.csv": "0a100084b069644fb066a9f8815f4a3f227fe1ea4b33ccb785211b76f80d5687",
+    "counts.csv": "7471c93bc9a02d2019b8141c2754c53446736997913731c2be33cf529a7d025d",
+    "informative_choices.csv": "fc94e722ba99a9a6c108c9775d91a45d332f7b101d9a39e27bf7bc7497d1d34d",
+    "record_equal.csv": "208fd5931df17152e93fc118a24f2597786b8a74ec552f7322874e4fadff8a43"
+  },
+  "schema": "slam-abc-v11-attribution-1",
+  "sha256": "16f66f5fd5be4e95db865e113a2db752a03eba4eba601bf8855ca42a8f8e83e8",
+  "upstream": {
+    "risk": "b3c89def8fdaeb6159796a6e8c79b38f84c9b82dff94b0130aef3efd6ae18c97",
+    "selector": "67b7133f0e7798436b3e600cc63056acb03aa40c716bf5fa2b5b7dd10f5f3378",
+    "value": "615a88da716afa04b036bdbf999191701874264fa1eae76624c9b9906785dbf8"
+  }
+}

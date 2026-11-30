@@ -1,0 +1,13 @@
+{
+  "archives_searched": 0,
+  "decision": "No-go",
+  "eligible": false,
+  "evidence_role": "development_only",
+  "executed": false,
+  "prerequisite": "all canonical and six-repeat development checks",
+  "records_sealed": 0,
+  "runs": 0,
+  "schema": "slam-abc-v11-promotion-1",
+  "stage": "confirmatory",
+  "status": "ineligible"
+}

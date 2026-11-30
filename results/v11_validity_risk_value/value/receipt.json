@@ -1,0 +1,24 @@
+{
+  "evidence_role": "development_only",
+  "files": {
+    "ANALYSIS.md": "b98bd40985500656df5d3493ebf4f2b2a28269c7eaee977dca2246da911c5640",
+    "baselines.csv": "d4be5466386c4fa0653312a5270036a14a5eabb97b4c86f0f024a4a8c38cd626",
+    "calibration.csv": "2a4113dc4201cd87a37db722ad6051171ae0b6e4f7052732059d7d3078d84b27",
+    "dispatched.csv.gz": "5c383e8c4e9ab3bbca9c27753424947d057bb1ac131626693a080c0bf3e1d08d",
+    "fits.csv": "d1b39fadbe91eb0f78e15a738c034b3adc59d8a2812cc1dd25393c1acf287e2d",
+    "metrics.csv": "828e2dc0661f5197135debd5e0bc4423ffa01c203b5c1971e68f88de4a2daa93",
+    "predictions.csv.gz": "44894838095c6cf79b90d9bf8b17db02f0cc83b915bc856cbd1806f1a7553521"
+  },
+  "protocol_sha256": "54f4f759d175b59fd1f2f2fec1eddb5322fbd87c3c2f93fece4d5c6d6e2b64b9",
+  "schema": "slam-abc-v11-value-1",
+  "seed": 110101,
+  "sha256": "615a88da716afa04b036bdbf999191701874264fa1eae76624c9b9906785dbf8",
+  "status": "evaluated",
+  "upstream": {
+    "candidates": "7d30885b6bc86f6f1a7557a2efb0fbb87f6b42b612eff7ed0ec6abf9b8455fc9",
+    "context": "88735604292c1941f9d74bd84835f91b9991f54d293dd1fb905edd98c707e3f4",
+    "taxonomy": "89501537d727d723b50c3aef8d5fb22be061ae6ebe1eb4f7651407def94ea51b",
+    "trust_region": "472f2a340849e3bf239f85be4a9c0772ddb510d5befb39323c5d4e404e5e10d4"
+  },
+  "workers": 1
+}
