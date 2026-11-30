@@ -45,8 +45,10 @@ The [next experiment protocol](docs/V11_NEXT_EXPERIMENT_PROTOCOL.md) specifies s
 | Preregistered evaluation and data partitions | [Head protocol](docs/V11_HEAD_PROTOCOL.md) |
 | Supported claims and qualifications | [Claim ledger](CLAIM_LEDGER.md) and [known limitations](KNOWN_LIMITATIONS.md) |
 | Independent physical and numerical readback | [Final audit](results/v11_validity_risk_value/audit/FINAL_AUDIT.json) |
-| Full regression command, counts, and source hashes | [Test receipt](results/v11_validity_risk_value/audit/FULL_TEST_RECEIPT.json) |
-| Release contents and interpretation | [Release notes](release/v0.11.0-alpha.1/RELEASE_NOTES.md) |
+| Published scientific-release regression receipt (339 tests) | [v0.11.0-alpha.1 test receipt](results/v11_validity_risk_value/audit/FULL_TEST_RECEIPT.json) |
+| Published documentation-release verification (376 tests per run) | [Report release verification](https://github.com/ReviveCoding/slam-abc-reliability/releases/download/reports-v0.11.0-2026-11-30/SLAM_ABC_Reports_VERIFICATION.json) |
+| CI for the current main and v11 branches | [v11 verification workflow](https://github.com/ReviveCoding/slam-abc-reliability/actions/workflows/v11-ci.yml) |
+| Scientific-release contents and interpretation | [Release notes](release/v0.11.0-alpha.1/RELEASE_NOTES.md) |
 
 ## Verification and reproduction
 
@@ -74,9 +76,15 @@ $env:PYTHONDONTWRITEBYTECODE = '1'
 $env:PYTHONUTF8 = '1'
 
 .\.venv-v10\Scripts\python.exe scripts/check_v10_environment.py --environment-only
+if ($LASTEXITCODE -ne 0) { throw 'Environment verification failed.' }
 .\.venv-v10\Scripts\python.exe -m pytest -p no:cacheprovider -q
+if ($LASTEXITCODE -ne 0) { throw 'Regression verification failed.' }
 .\.venv-v10\Scripts\python.exe scripts/audit_v11_phase2.py
+if ($LASTEXITCODE -ne 0) { throw 'Upstream evidence verification failed.' }
 .\.venv-v10\Scripts\python.exe scripts/audit_v11_heads.py
+if ($LASTEXITCODE -ne 0) { throw 'Latest evidence verification failed.' }
+.\.venv-v10\Scripts\python.exe scripts/verify_report_artifacts.py
+if ($LASTEXITCODE -ne 0) { throw 'Report artifact verification failed.' }
 ```
 
 The restoration helper writes only missing historical inputs and verifies existing files before use. The audit commands above verify the committed evidence without replacing its receipts. See the [reproduction guide](SLAM_ABC_v11_Reproduction_README.md) for new evaluation destinations, canonical geometry reconstruction, and the exact numerical environment.

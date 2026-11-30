@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 portability maintenance
+
+- retain recovery receipts and command logs separately for every restoration attempt
+- include report artifact verification in offline restoration and local verification commands
+- clarify scientific-release, report-release, and current-branch verification records
+- document an ignored report environment and distinguish published reports from later maintenance
+
 ## reports-v0.11.0-2026-11-30
 
 English technical documentation and portable evidence publication.

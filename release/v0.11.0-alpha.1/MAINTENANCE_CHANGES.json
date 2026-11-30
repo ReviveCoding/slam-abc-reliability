@@ -1,14 +1,14 @@
 {
   "changes": {
     "CHANGELOG.md": {
-      "current_sha256": "45f48fb3c8aa9f10dca0be6c367ee85b6ecdf6fbc739bb25aaf389eb927c0598",
+      "current_sha256": "93f3ab0be6f203b561af29aea29a6f0d5e4b17bb191f63b119eee664d0ecb193",
       "published_sha256": "97e225de12034bceaee37cfd1755457e62cc1b041573524e63f93456f7302bb9",
-      "purpose": "Prepend the documentation release while preserving the portability maintenance entry and all published scientific release entries."
+      "purpose": "Prepend portability maintenance while preserving documentation-release entries and all published scientific-release history."
     },
     "README.md": {
-      "current_sha256": "72756f261825ae662473b5a1ebd6ee5286ef1548a32a1239dd4cc77d2342ab01",
+      "current_sha256": "8f8b00f6fa7eb23d01c49fe2b3f00f06477a41c04468a339a543f2e5c6834f9f",
       "published_sha256": "fb1d8f305143fb8a8b514114baea9c2a725e68d37e99a2a2410c95cd319847a1",
-      "purpose": "Preserve setup and scientific claims while adding navigation to the verified English reports, portable evidence, and documentation release."
+      "purpose": "Preserve scientific claims while clarifying historical and current verification records, report navigation, and portable verification commands."
     }
   },
   "published_commit": "f1ceb0d38db01d1b342a8fe56ef578de1a9a5521",

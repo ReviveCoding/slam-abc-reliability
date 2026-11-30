@@ -14,7 +14,7 @@ The Markdown report uses the adjacent `figures/` directory. Keep the directory t
 
 ## Versions and evidence
 
-The report publication tag identifies this documentation package. Scientific evidence is tied to maintenance snapshot `a0db363bc224c85f5f11264005bf0d9595554b61`; the research release `v0.11.0-alpha.1` identifies `f1ceb0d38db01d1b342a8fe56ef578de1a9a5521`. Publication of these reports does not represent another scientific experiment or model fit. The current learned selector retains its recorded development status.
+The report publication tag preserves the released report package. A current checkout may include later documentation maintenance; use its Git revision and [MANIFEST.json](MANIFEST.json) to identify the local files. Scientific evidence is tied to maintenance snapshot `a0db363bc224c85f5f11264005bf0d9595554b61`; the research release `v0.11.0-alpha.1` identifies `f1ceb0d38db01d1b342a8fe56ef578de1a9a5521`. Publication of these reports does not represent another scientific experiment or model fit. The current learned selector retains its recorded development status.
 
 Historical evidence E08–E15 is supplied in [evidence/historical](evidence/historical). The original implementation archive is preserved byte for byte. [The evidence registry](source/evidence_registry.json) records its identity and the historical-document hashes. Report references link to the publication tag or to the scientific source snapshot. Local copies of historical evidence remain available for offline reading. Commands in the original archive describe historical execution environments; use the Rebuild section below for the current portable report build.
 
@@ -22,19 +22,27 @@ The package includes the numerical extracts used for figures and Appendix C, plu
 
 ## Rebuild
 
-Use Python 3.12, Pandoc, LibreOffice, and the reporting dependencies. The document environment is separate from the scientific dependency lock. Liberation Serif, Liberation Sans, Liberation Mono, Arial, and DejaVu Sans are the declared fonts; font substitution and office versions can affect pagination.
+Report regeneration requires Python 3.12, Pandoc, LibreOffice, and the reporting dependencies. This environment is separate from the CPython 3.11.9 scientific environment and its dependency lock. Liberation Serif, Liberation Sans, Liberation Mono, Arial, and DejaVu Sans are the declared fonts; font substitution and office versions can affect pagination.
 
-From this directory:
+Run the following commands from this directory. They invoke the report environment's Python directly, without shell activation. The `../.venv` directory is ignored by Git and excluded from the portable workspace's durable-file inventory.
 
-```text
-python -m venv ../slam-abc-report-venv
+On Windows PowerShell:
+
+```powershell
+py -3.12 -m venv ..\.venv
+if ($LASTEXITCODE -ne 0) { throw 'Report environment creation failed.' }
+& ..\.venv\Scripts\python.exe -m pip install -r source/requirements-report.txt
+if ($LASTEXITCODE -ne 0) { throw 'Report dependency installation failed.' }
+& ..\.venv\Scripts\python.exe source/build_reports.py
+if ($LASTEXITCODE -ne 0) { throw 'Report build failed.' }
 ```
 
-Activate the virtual environment before installing dependencies. On Windows, activate `..\slam-abc-report-venv\Scripts\activate`; on Linux or macOS, use `source ../slam-abc-report-venv/bin/activate`. Then run:
+On Linux or macOS, run each command after the preceding command succeeds:
 
-```text
-python -m pip install -r source/requirements-report.txt
-python source/build_reports.py
+```sh
+python3.12 -m venv ../.venv
+../.venv/bin/python -m pip install -r source/requirements-report.txt
+../.venv/bin/python source/build_reports.py
 ```
 
 If LibreOffice is not on PATH, provide `--soffice` with the path to its executable.

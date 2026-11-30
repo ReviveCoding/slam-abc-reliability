@@ -72,6 +72,8 @@ if ($LASTEXITCODE -ne 0) { throw 'Regression verification failed.' }
 if ($LASTEXITCODE -ne 0) { throw 'Upstream evidence verification failed.' }
 & .\.venv-v10\Scripts\python.exe scripts/audit_v11_heads.py
 if ($LASTEXITCODE -ne 0) { throw 'Latest evidence verification failed.' }
+& .\.venv-v10\Scripts\python.exe scripts/verify_report_artifacts.py
+if ($LASTEXITCODE -ne 0) { throw 'Report artifact verification failed.' }
 ```
 
 Run audits without `--save` to preserve the committed receipts. The package verification records and the GitHub CI run establish which checkpoint was checked. A newly modified working tree needs its own verification.
@@ -97,8 +99,12 @@ The following workspace-level records bind the transfer and restoration checks:
 | --- | --- |
 | `TRANSFER_MANIFEST.json` | Source/destination inventory and file hashes |
 | `PORTABLE_DATA_VERIFICATION.json` | Original-data identity and relocated-content verification |
-| `RESTORE_TEST.json` | Recorded recovery procedure and observed outcome |
+| `RESTORE_TEST.json` and `restore-test/` | Preserved historical recovery receipt and logs |
+| `restore-runs/<run-id>/receipt.json` | Status, checkpoint, and outcome of one new recovery attempt |
+| `restore-runs/<run-id>/` | Command logs and, when regression checks run, `tests.xml` |
 | `SHA256SUMS.txt` | Checksums for the final handoff inventory |
+
+New recovery records use a run identifier containing a UTC timestamp in `YYYYMMDDTHHMMSSZ` format and a unique suffix. Recovery output identifies the attempt's `receipt_path` and `log_directory`. Check the receipt's status and commit before resuming work; earlier receipts and logs remain available for comparison.
 
 Use the workspace-level recovery helper for restoration into a fresh destination. The Git bundle provides local branches, tags, and their reachable history without a GitHub connection. Restored source still needs the accompanying historical assets, data, runtime, and wheels.
 
