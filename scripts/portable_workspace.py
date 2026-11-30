@@ -31,7 +31,14 @@ def safe_path(root, name):
     return destination
 
 
-def runtime(root):
+def trust_repository(environment, repository):
+    count = int(environment.get("GIT_CONFIG_COUNT", "0"))
+    environment["GIT_CONFIG_KEY_" + str(count)] = "safe.directory"
+    environment["GIT_CONFIG_VALUE_" + str(count)] = Path(repository).resolve().as_posix()
+    environment["GIT_CONFIG_COUNT"] = str(count + 1)
+
+
+def runtime(root, extra_repositories=()):
     python = root / "environment/python311/python.exe"
     git = root / "environment/git/cmd/git.exe"
     if not python.is_file() or not git.is_file():
@@ -45,6 +52,8 @@ def runtime(root):
                  "BLIS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "NUMEXPR_NUM_THREADS",
                  "GOTO_NUM_THREADS"):
         environment[name] = "1"
+    for repository in (root / "slam-abc-reliability", *extra_repositories):
+        trust_repository(environment, repository)
     return python, git, environment
 
 
@@ -133,6 +142,12 @@ def verify(root):
         if time.monotonic() - last > 20:
             print("Verified", index, "files", flush=True)
             last = time.monotonic()
+    _, git, environment = runtime(root)
+    repo = root / "slam-abc-reliability"
+    head = subprocess.check_output([str(git), "-C", str(repo), "rev-parse", "HEAD"], env=environment, text=True).strip()
+    shallow = subprocess.check_output([str(git), "-C", str(repo), "rev-parse", "--is-shallow-repository"], env=environment, text=True).strip()
+    if head != manifest["commit"] or shallow != "false":
+        raise ValueError("Working repository HEAD or full-history state differs.")
     return {"status": "verified", "commit": manifest["commit"], "files": len(manifest["files"]),
             "bytes": total, "manifest_sha256": digest(manifest_path(root))}
 
@@ -161,8 +176,9 @@ def restore(root, destination, checks):
         path = safe_path(root, name)
         if row is None or not path.is_file() or path.stat().st_size != row["bytes"] or digest(path) != row["sha256"]:
             raise ValueError("Restore input differs: " + name)
-    python, git, environment = runtime(root)
+    python, git, environment = runtime(root, (destination,))
     with tempfile.TemporaryDirectory(prefix="bundle-check-", dir=root / "verification") as temporary:
+        trust_repository(environment, temporary)
         call([git, "init", "--bare", temporary], environment, capture_output=True)
         call([git, "-C", temporary, "bundle", "verify",
               root / "backup/slam-abc-reliability.bundle"], environment, capture_output=True)

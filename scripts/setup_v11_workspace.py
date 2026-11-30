@@ -51,6 +51,26 @@ def validate_venv_identity(observed, environment, base):
         )
 
 
+def workspace_git_environment(environment, root):
+    """Trust only the selected workspace in this process tree, not global Git."""
+    scoped = dict(environment)
+    raw_count = scoped.get("GIT_CONFIG_COUNT", "0")
+    try:
+        count = int(raw_count)
+    except (TypeError, ValueError) as error:
+        raise RuntimeError("Invalid inherited Git configuration count.") from error
+    if count < 0 or str(count) != raw_count:
+        raise RuntimeError("Invalid inherited Git configuration count.")
+    for index in range(count):
+        if (f"GIT_CONFIG_KEY_{index}" not in scoped
+                or f"GIT_CONFIG_VALUE_{index}" not in scoped):
+            raise RuntimeError("Incomplete inherited Git process configuration.")
+    scoped[f"GIT_CONFIG_KEY_{count}"] = "safe.directory"
+    scoped[f"GIT_CONFIG_VALUE_{count}"] = Path(root).resolve().as_posix()
+    scoped["GIT_CONFIG_COUNT"] = str(count + 1)
+    return scoped
+
+
 def command(arguments, root, environment, *, capture=False):
     return subprocess.run(
         [str(value) for value in arguments], cwd=root, env=environment,
@@ -69,7 +89,7 @@ def setup(root=ROOT, wheelhouse=None):
     )
     if any(not (root / name).is_file() for name in required):
         raise RuntimeError("Workspace is missing required setup inputs.")
-    environment = os.environ.copy()
+    environment = workspace_git_environment(os.environ, root)
     environment.update({name: "1" for name in THREADS})
     environment.update(PYTHONDONTWRITEBYTECODE="1", PYTHONUTF8="1",
                        PIP_DISABLE_PIP_VERSION_CHECK="1")

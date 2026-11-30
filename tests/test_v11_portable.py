@@ -1,6 +1,7 @@
 from copy import deepcopy
 import hashlib
 import json
+import os
 from pathlib import Path
 
 import pytest
@@ -169,3 +170,38 @@ def test_setup_accepts_matching_recreated_environment(tmp_path):
         "prefix": str(environment), "base_prefix": str(base),
         "executable": str(environment / "Scripts/python.exe"),
     }, environment, base)
+
+
+def test_git_trust_is_process_scoped_and_preserves_existing_settings(tmp_path):
+    inherited = dict(os.environ)
+    inherited.update(
+        GIT_CONFIG_COUNT="1", GIT_CONFIG_KEY_0="color.ui", GIT_CONFIG_VALUE_0="false",
+        GIT_CONFIG_NOSYSTEM="1", GIT_CONFIG_GLOBAL=os.devnull,
+    )
+    preserved = dict(inherited)
+    scoped = setup.workspace_git_environment(inherited, tmp_path)
+    assert inherited == preserved
+    assert scoped["GIT_CONFIG_COUNT"] == "2"
+    assert scoped["GIT_CONFIG_KEY_0"] == "color.ui"
+    assert scoped["GIT_CONFIG_VALUE_0"] == "false"
+    actual = setup.command(
+        ["git", "config", "--show-scope", "--get-all", "safe.directory"],
+        tmp_path, scoped, capture=True,
+    ).stdout.strip().split("\t")
+    assert actual == ["command", tmp_path.resolve().as_posix()]
+    assert setup.command(
+        ["git", "config", "--get", "color.ui"], tmp_path, scoped, capture=True,
+    ).stdout.strip() == "false"
+
+
+@pytest.mark.parametrize("count", ["-1", "invalid", "01"])
+def test_git_trust_rejects_malformed_inherited_configuration(tmp_path, count):
+    with pytest.raises(RuntimeError, match="configuration count"):
+        setup.workspace_git_environment({"GIT_CONFIG_COUNT": count}, tmp_path)
+
+
+def test_git_trust_rejects_incomplete_inherited_configuration(tmp_path):
+    with pytest.raises(RuntimeError, match="Incomplete"):
+        setup.workspace_git_environment(
+            {"GIT_CONFIG_COUNT": "1", "GIT_CONFIG_KEY_0": "color.ui"}, tmp_path
+        )

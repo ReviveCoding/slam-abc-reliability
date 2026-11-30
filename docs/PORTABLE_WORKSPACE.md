@@ -116,3 +116,9 @@ if ($LASTEXITCODE -ne 0) { throw 'Workspace setup failed.' }
 The setup helper rejects a different Python patch version. Without an offline wheelhouse, package installation needs network access. Missing private release assets require authenticated GitHub CLI access. A normal clone does not acquire the original RGB-D image archives; preserve or obtain those separately and verify their receipts before image-level reproduction.
 
 See the [repository README](../README.md), [v11 reproduction guide](../SLAM_ABC_v11_Reproduction_README.md), and [published release notes](../release/v0.11.0-alpha.1/RELEASE_NOTES.md) for the scientific scope and artifact definitions.
+
+## Recovery inventory and historical document names
+
+`backup/evidence/` contains the original release archives needed to reconstruct the ignored historical results after a fresh Git-bundle clone. `verification/SHA256SUMS.txt` checks `verification/WORKSPACE_MANIFEST.json`; that manifest records each durable file's relative path, byte count, and SHA-256. The workspace verifier also checks the current Git commit and complete-history state.
+
+The original third-party note refers to the historical filename `REPORT_KO.md`. The current equivalents are the versioned analysis files linked from the repository README, including `SLAM_ABC_v11_Analysis_KO.md`. The original attribution and licensing text remains preserved.
