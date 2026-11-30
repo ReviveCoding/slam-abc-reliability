@@ -1,0 +1,25 @@
+{
+  "repository": "ReviveCoding/slam-abc-reliability",
+  "visibility": "private",
+  "description": "Reliability-conditioned RGB-D pose estimation with bias correction, calibrated action selection, and reproducible trajectory evaluation.",
+  "topics": [
+    "slam",
+    "visual-odometry",
+    "rgb-d",
+    "pose-estimation",
+    "computer-vision",
+    "bias-correction",
+    "uncertainty-estimation",
+    "probability-calibration",
+    "trajectory-evaluation",
+    "reproducible-research",
+    "python"
+  ],
+  "release": {
+    "tag": "v0.11.0-alpha.1",
+    "title": "SLAM-ABC v0.11.0-alpha.1: Risk and Horizon-Value Evaluation",
+    "prerelease": true,
+    "evidence_role": "development_only",
+    "development_decision": "No-go"
+  }
+}

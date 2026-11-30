@@ -1,0 +1,14 @@
+{
+  "archive_note": "Files are byte-identical to audit/ paths in the referenced commit; their relative paths and source hashes refer to that checkpoint.",
+  "commit": "acd8693c4925bb2584985db0ff2fb978f673a9b4",
+  "preserved_sha256": {
+    "FINAL_AUDIT.json": "ace80d33fea9a7643cde33fd028b19973c4eb47fb0f80b41ae005025a0347548",
+    "FULL_TESTS.xml": "5a3e9163c58ddafc0d6ea8eec7d9ed8a64868b2d0bb45cc921027a7390030c34",
+    "FULL_TEST_OUTPUT.txt": "3a911c9de5b74f2d50b6ec8c50855cffb494fa792f08bbed1925c8fac4da9ad3",
+    "FULL_TEST_RECEIPT.json": "5c31feddb2a46f7650eb5f0e97b453bdc1c013b24028d79f74192214a498a5f8"
+  },
+  "prior_ci_conclusion": "success",
+  "prior_ci_url": "https://github.com/ReviveCoding/slam-abc-reliability/actions/runs/46441199907",
+  "reason": "Verification preserved before publication metadata and release-integrity additions.",
+  "schema": "slam-abc-v11-verification-history-1"
+}

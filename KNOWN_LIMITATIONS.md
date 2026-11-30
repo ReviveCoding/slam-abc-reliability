@@ -32,3 +32,18 @@
 
 - Local BA and native SLAM interfaces remain contracts only. Their performance was not evaluated because the frozen accuracy gates failed.
 - ORB-SLAM2/3 integration may resume only after a new method passes a new independent pairwise and trajectory evaluation.
+
+
+## V11 development qualification
+
+The data-use restrictions above belong to the original v10 evaluation. The preregistered v11 study reuses all ten recordings as development data after their v10 outcomes are known. Their original evidence remains frozen; no reused recording or derived crop provides a new independent confirmation.
+
+- V11 evaluates one canonical repeat under controlled injected pixel bias. It does not establish robustness over the complete six-repeat schedule or previously unused recordings.
+- The learned selector reduces recording-equal mean pair loss by approximately 0.12% relative to baseline-mask LM, while retaining negative gain on one recording and nonzero severe harm in both outer designs.
+- H5 and H10 constrained-oracle improvement retention remains below the required 80%. The H10 oracle itself is a fixed width-64 beam-search approximation.
+- Low pooled calibration error does not eliminate unsafe admissions. The Wilson upper estimates use correlated frame data and are not formal safety guarantees.
+- First-action value labels assume baseline-mask LM for the remainder of the window. Better first-action prediction alone would not establish improvement of the actual rolling policy.
+- Saved geometry timings omit the complete feature-computation and model-inference path, so they do not establish deployment latency.
+- Independent numerical readback uses saved forecasts and does not independently refit the heads or probability calibration. Secondary risk-budget tuning scores and some value statistics remain outside that numerical reconstruction.
+
+The current development decision remains No-go. See the [analysis](SLAM_ABC_v11_Analysis_KO.md), [reproduction guide](SLAM_ABC_v11_Reproduction_README.md), and [prerequisite decisions](results/v11_validity_risk_value/promotion/).

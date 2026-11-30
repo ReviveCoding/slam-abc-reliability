@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "slam-abc-reliability"
-version = "0.10.0a1"
-description = "Private research prototype for reliability-conditioned RGB-D pose estimation"
+version = "0.11.0a1"
+description = "Reliability-conditioned RGB-D pose estimation with bias correction, calibrated action selection, and reproducible trajectory evaluation."
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
 authors = [{name = "Jinwoo Bae"}]

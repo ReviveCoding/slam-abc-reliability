@@ -1,141 +1,102 @@
 # SLAM-ABC Reliability
 
-Private research repository for reliability-conditioned RGB-D relative pose estimation.
+Reliability-conditioned RGB-D relative pose estimation with bias correction, calibrated action selection, and reproducible trajectory evaluation.
 
-Development version: `v0.10.0-alpha.1`
+Current release: [v0.11.0-alpha.1](https://github.com/ReviveCoding/slam-abc-reliability/releases/tag/v0.11.0-alpha.1)
 
-Frozen private release: `v0.9.0-alpha.2`
-
-Visibility: Private
+Visibility: Private. Status: research prerelease. Development promotion: No-go.
 
 ## Research objective
 
-The project studies when a measurement correction should be applied, reduced, or
-rejected rather than applying every predicted correction unconditionally. The current
-frontend compares a branch-preserving Half correction with a Full corrected PnP
-candidate and uses temporally persistent endpoint disagreement to select among frozen
-risk profiles.
+The project studies when a predicted measurement correction should be applied, reduced, or rejected. The pipeline compares uncorrected, partial, Half, and Full correction candidates; estimates immediate risk and short-horizon value; and selects an action with an explicit baseline fallback.
 
-## Current evidence
+The current study separates candidate quality, risk admission, action ranking, and trajectory composition. It evaluates controlled injected post-matching pixel bias and preserves failures, missing references, and unfavorable outcomes.
 
-The branch preserves the complete v7-v9 development evidence and adds the v10
-standard-baseline study:
+## Current v11 evidence
 
-- frozen Conservative, Balanced, and Gain-oriented profiles remain unchanged
-- four independent calibration recordings and six sealed blind recordings
-- calibration-selected OpenCV Iterative, EPnP, AP3P, P3P, and mask-LM baselines
-- frozen Open3D color and hybrid RGB-D odometry baselines
-- pairwise, short-horizon, segment-relative trajectory, harm, failure, memory, and runtime metrics
-- exact-lock Python 3.11.9, OpenCV 4.10.0, and Open3D 0.19.0 validation
-- 199 passing tests and successful independent readback of 146,268 sparse and 34,416 direct blind rows
+All ten recordings from the v10 study are reused as development data. The canonical evaluation uses label seed 11 and sampler seed 101, with 2,390 scheduled steps and 2,381 reference-covered pairs. Ten leave-one-recording-out folds and five leave-one-motion-group-out folds keep fitting, calibration, tuning, and outer evaluation records separate.
 
-The independent result is a No-go, not a superiority result. Balanced achieved a
-record-equal mean pair gain of 1.14% and reduced segment translation and rotation
-drift by 42.49% and 53.84%, but pair gain was negative on four of six blind
-recordings, worst-record gain was -6.18%, and severe harm was nonzero. It did not
-pass the frozen Tier-1 PnP, trajectory, or cross-family gates.
+| Result | Leave one recording out | Leave one motion group out |
+| --- | ---: | ---: |
+| Mean pair loss, with equal recording weights | 0.03697713 | 0.03697835 |
+| Reduction of mean pair loss relative to baseline-mask LM | 0.12375% | 0.12048% |
+| Mean of recording-normalized relative pair gains | 3.90593% | 4.28682% |
+| Recordings with negative pair gain | 1 | 1 |
+| Severe harmful pairs | 15 | 17 |
+| Estimator failures | 81 | 81 |
 
-## Evidence boundary
+The baseline-mask LM comparator has mean pair loss 0.03702295, no severe harmful pairs, and 81 failures. The two gain rows use different denominators and must not be interchanged. Values and definitions are documented in the [analysis](SLAM_ABC_v11_Analysis_KO.md), [record-level results](results/v11_validity_risk_value/selector/records.csv), and [development decision](results/v11_validity_risk_value/promotion/DEVELOPMENT_GO_NO_GO.json).
 
-The project has not established:
+Both evaluation designs fail four required conditions: nonnegative gain on every recording, severe harm no greater than the comparator on every recording, and at least 80% retention of the fixed constrained-oracle improvement at horizons 5 and 10. The development decision remains No-go.
 
-- general superiority over standard sparse PnP or direct RGB-D odometry
-- robust generalization of the frozen dual-mode thresholds across unseen motion regimes
-- natural feature-localization bias correction
-- local bundle-adjustment improvement
-- ORB-SLAM2, ORB-SLAM3, or full-SLAM superiority
-- real-time deployment readiness
-- a safety guarantee
+The [next experiment protocol](docs/V11_NEXT_EXPERIMENT_PROTOCOL.md) specifies separate admission and ranking changes with matched controls. It is a design, with no new experimental results in this release. The six-repeat study, new confirmatory evaluation, efficiency promotion, local bundle adjustment, and native SLAM integration remain conditional on their original prerequisites.
 
-See `CLAIM_LEDGER.md`, `KNOWN_LIMITATIONS.md`, and
-`SLAM_ABC_v10_Analysis_KO.md` before using any result.
+## Start here
 
-## Baseline expansion
+| Purpose | Reference |
+| --- | --- |
+| Latest methods, results, and failure analysis | [V11 analysis](SLAM_ABC_v11_Analysis_KO.md) |
+| Reproduction procedure and artifact definitions | [V11 reproduction guide](SLAM_ABC_v11_Reproduction_README.md) |
+| Preregistered evaluation and data partitions | [Head protocol](docs/V11_HEAD_PROTOCOL.md) |
+| Supported claims and qualifications | [Claim ledger](CLAIM_LEDGER.md) and [known limitations](KNOWN_LIMITATIONS.md) |
+| Independent physical and numerical readback | [Final audit](results/v11_validity_risk_value/audit/FINAL_AUDIT.json) |
+| Full regression command, counts, and source hashes | [Test receipt](results/v11_validity_risk_value/audit/FULL_TEST_RECEIPT.json) |
+| Release contents and interpretation | [Release notes](release/v0.11.0-alpha.1/RELEASE_NOTES.md) |
 
-The tiered comparison is now implemented and evaluated. It includes standard OpenCV
-PnP/RANSAC variants, baseline-mask LM, compute-matched sampling, and Open3D color and
-hybrid RGB-D odometry. The frozen Balanced method did not pass the preregistered
-pairwise and trajectory gates, so ORB-SLAM2 and stronger system integration remain
-No-go. See `docs/BASELINE_COMPARISON_PLAN.md`,
-`docs/V10_BASELINE_PROTOCOL.md`, and `docs/V10_IMPLEMENTATION_STATUS.md`.
+## Verification and reproduction
 
-## Quick start
+The complete verification requires a repository clone with full Git history and the original release tags. A source ZIP does not contain that history. The [v11 CI workflow](.github/workflows/v11-ci.yml) creates the frozen Python 3.11.9 environment, verifies historical release checksums, restores missing v10 evidence, runs the full test suite, and independently reads back the upstream and latest v11 results.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -e ".[dev]"
-
-export OPENBLAS_NUM_THREADS=1
-export OMP_NUM_THREADS=1
-python -m pytest -q
-python scripts/audit_v7.py
-python scripts/audit_v8.py
-python scripts/audit_v9.py
-```
-
-Windows PowerShell:
-
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -e ".[dev]"
-$env:OPENBLAS_NUM_THREADS = "1"
-$env:OMP_NUM_THREADS = "1"
-python -m pytest -q
-python scripts/audit_v9.py
-```
-
-Expected frozen-release checks:
-
-```text
-101 passed
-v7 audit: 40 passed, 0 failed
-v8 audit: 43 passed, 0 failed
-v9 audit: 47 passed, 0 failed
-```
-
-V10 exact-lock validation on the development branch:
+For local Windows verification, install CPython 3.11.9 and GitHub CLI with access to this private repository. Run these commands from the repository root. Stop if a command returns a nonzero exit code.
 
 ```powershell
 pwsh -File .\scripts\bootstrap_v10_environment.ps1
-pwsh -File .\scripts\validate_v10.ps1
+.\.venv-v10\Scripts\python.exe scripts/restore_v11_evidence.py
+
+$slamThreadVariables = @(
+    'OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS',
+    'BLIS_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS',
+    'NUMEXPR_NUM_THREADS', 'GOTO_NUM_THREADS'
+)
+foreach ($slamThreadVariable in $slamThreadVariables) {
+    Set-Item -Path "Env:$slamThreadVariable" -Value '1'
+}
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$env:PYTHONUTF8 = '1'
+
+.\.venv-v10\Scripts\python.exe scripts/check_v10_environment.py --environment-only
+.\.venv-v10\Scripts\python.exe -m pytest -p no:cacheprovider -q
+.\.venv-v10\Scripts\python.exe scripts/audit_v11_phase2.py
+.\.venv-v10\Scripts\python.exe scripts/audit_v11_heads.py
 ```
 
-Expected V10 checks:
+The restoration helper writes only missing historical inputs and verifies existing files before use. The audit commands above verify the committed evidence without replacing its receipts. See the [reproduction guide](SLAM_ABC_v11_Reproduction_README.md) for new evaluation destinations, canonical geometry reconstruction, and the exact numerical environment.
 
-```text
-199 passed
-v10 audit: pass
-pairwise_accuracy_passed: false
-trajectory_accuracy_passed: false
-runtime_contract_passed: true
-```
+The independent readback reconstructs labels, chronological actions, composed trajectories, selected aggregates, and promotion arithmetic from saved artifacts. It does not independently refit the learned heads or probability calibration, and does not rederive every secondary tuning statistic. Successful verification establishes consistency within that scope; it does not change the performance decision.
 
-## V10 data and large artifacts
+## Earlier research checkpoints
 
-Original TUM RGB-D archives are not stored in Git. The sealed split manifest, archive
-hashes, readiness receipt, compact metrics, frozen configurations, and No-go decisions
-are versioned. Large raw matrices are distributed only through the private v10 release
-asset and are verified by SHA-256 before audit.
+The v7-v9 study developed frozen Conservative, Balanced, and Gain-oriented profiles. The v8 aggregate regression was reproduced to a maximum difference of 1.78e-15. The [v0.9.0-alpha.2 release](https://github.com/ReviveCoding/slam-abc-reliability/releases/tag/v0.9.0-alpha.2) preserves that evidence and its original verification instructions.
+
+The [v0.10.0-alpha.1 release](https://github.com/ReviveCoding/slam-abc-reliability/releases/tag/v0.10.0-alpha.1) added four independent calibration recordings, six sealed blind recordings, calibration-selected OpenCV PnP/mask-LM baselines, and Open3D color/hybrid RGB-D odometry. Balanced achieved mean recording-normalized pair gain of approximately 1.14%, with four negative recordings and worst gain approximately -6.18%. Segment-relative translation and rotation drift decreased by approximately 42.49% and 53.84%, but the frozen independent gates failed. See the [v10 analysis](SLAM_ABC_v10_Analysis_KO.md) and [baseline protocol](docs/V10_BASELINE_PROTOCOL.md).
+
+Those historical results retain their original data roles and claims. Reusing the recordings in v11 provides development evidence only.
+
+## Evidence boundary
+
+This project has not established general superiority over conventional sparse PnP or direct RGB-D odometry, natural feature-localization bias correction, improvement of local bundle adjustment or a complete SLAM system, real-time deployment readiness, or a safety guarantee.
+
+Original TUM RGB-D archives are not included in Git. Historical raw matrices are distributed through private release assets with SHA-256 verification. Recomputing image-level geometry also requires the original recordings and their acquisition receipts.
 
 ## Repository map
 
 - `slam_reliability/`: reusable research components
 - `experiments/`: versioned experiment runners
-- `scripts/`: acquisition, validation, and independent audits
+- `scripts/`: evidence restoration, validation, and independent audits
 - `tests/`: contract and regression tests
-- `results/`: frozen compact caches, summaries, and audit receipts
+- `results/`: candidate caches, predictions, summaries, and audit receipts
 - `provenance/`: source manifests and environment metadata
-- `release/`: private release notes and deployment helpers
-
-## Private release
-
-Run `release/publish_private_repo.ps1` on a machine authenticated with GitHub CLI.
-The script creates or updates `ReviveCoding/slam-abc-reliability` as a private
-repository, pushes the frozen tag, and creates a private GitHub pre-release.
+- `release/`: versioned release notes, metadata, and packaging records
 
 ## Ownership
 

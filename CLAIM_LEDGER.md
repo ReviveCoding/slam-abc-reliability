@@ -33,3 +33,19 @@
 ## Interpretation rule
 
 The v10 blind set is final evidence and must not be reused for threshold or model tuning. Future improvements require separate development recordings and a new independent test set.
+
+
+## V11 development evidence and data roles
+
+The restrictions above describe the frozen v10 evaluation. The preregistered v11 study explicitly reuses all ten v10 recordings as development data; their original v10 results remain frozen. V11 results on these recordings are not new independent confirmation.
+
+- The canonical v11 evaluation retains 2,390 scheduled steps, including nine with missing references, and scores 2,381 reference-covered pairs.
+- Ten leave-one-recording-out folds and five leave-one-motion-group-out folds separate fitting, calibration, tuning, and outer evaluation records.
+- Relative to baseline-mask LM, the reduction of recording-equal mean pair loss is approximately 0.12375% for LORO and 0.12048% for LORGO. The corresponding means of recording-normalized relative gains are 3.90593% and 4.28682%; these are different aggregations.
+- Both designs retain 81 estimator failures, have one recording with negative gain, and produce 15 and 17 severe harmful pairs, respectively, compared with zero severe harmful pairs for baseline-mask LM.
+- Both designs fail the nonnegative-per-record, severe-harm, H5 oracle-retention, and H10 oracle-retention requirements. The development decision is No-go.
+- The independent readback verifies saved evidence within its documented scope. It does not establish that the learned risk and value models meet the performance requirements.
+
+The six-repeat schedule, new confirmatory evaluation, efficiency promotion, local BA, and native SLAM integration remain ineligible. The next algorithm study is specified but has not been executed. Any future confirmatory claim requires previously unused recordings.
+
+Sources: [v11 analysis](SLAM_ABC_v11_Analysis_KO.md), [head protocol](docs/V11_HEAD_PROTOCOL.md), [development decision](results/v11_validity_risk_value/promotion/DEVELOPMENT_GO_NO_GO.json), and [independent audit](results/v11_validity_risk_value/audit/FINAL_AUDIT.json).

@@ -24,7 +24,7 @@ PATTERNS = {
     "github_fine_grained_token": re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
     "aws_access_key": re.compile(r"AKIA[0-9A-Z]{16}"),
     "private_key": re.compile(r"BEGIN [A-Z ]*PRIVATE KEY"),
-    "chatgpt_private_library_link": re.compile(r"chatgpt\.com/library\?"),
+    "private_library_link": re.compile(r"(?:https?://)?(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,}/library\?"),
 }
 
 

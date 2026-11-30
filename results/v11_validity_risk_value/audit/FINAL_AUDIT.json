@@ -37,10 +37,8 @@
   "frozen": {
     "frozen_worktree_sha256": {
       ".gitattributes": "d0cffd27018d0826f2dbea8ee618d369d899a669d271279ff0bdf1411be3430a",
-      ".github/workflows/ci.yml": "dd0daf91e78dcd57015ebd96a088309c76cbf3c3fbbb029a4ca1966c6fa831b8",
       ".gitignore": "fcc85e975062ef00fbac06605c2f1f4022d36cc491a406b488aa05b0f676536b",
       "CHANGELOG.md": "97e225de12034bceaee37cfd1755457e62cc1b041573524e63f93456f7302bb9",
-      "CITATION.cff": "cc9a57c5882b4fed6906d36bfaa2c9b7cf3e24024ce77f8cb904d78810197cb5",
       "CREATE_PRIVATE_REPO.cmd": "432119ba016273205e5ef6cd658629f1152bef5d76133a836d394504a5bebd46",
       "DATA_LICENSES.md": "f3d2e042404736a444ecf241682cc3c8ed2d568dbbc1c4f48c2d94867ebe6c5f",
       "FAILURE_LEDGER.jsonl": "e8952105eaee02a69af69a003236718380e3ac881d3fc7e635003675d135795f",
@@ -59,7 +57,6 @@
       "SLAM_ABC_v9_PROTOCOL.md": "4b070620ca4717ee0b723caba314220dad06cc969f7917de242471286bda0770",
       "SLAM_ABC_v9_Reproduction_README.md": "0f01e572d97e4343e5d83e6756d75d853565ca4075d67389fae6473a6d977f7c",
       "THIRD_PARTY.md": "803b0048fd7c652fa3e3267e4a2bb080ec7d506097ee83df45c3d401b9b2e841",
-      "VERSION": "5a04b32a28927b8dc9bde7ac0e368fd9680e7e0d2d956c2384af21cbf25e8f82",
       "data/manifests/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "data_v9/archives/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "data_v9/recordings/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -128,7 +125,6 @@
       "provenance/rgbd_dataset_freiburg1_desk_subset_manifest.json": "d2bf5818ab778499c69173bbd88632b4cc9eb2734aa02442a514db0318132982",
       "provenance/rgbd_dataset_freiburg1_rpy_subset_manifest.json": "29d2adca37241efcd9f290113225b0f23edc91d71075cf7859517a00dafb6d05",
       "provenance/rgbd_dataset_freiburg1_xyz_subset_manifest.json": "0e71976f822c51b3b0b7b9345ca37813e2914cd3b58e6ab107acafc867136f16",
-      "pyproject.toml": "d08cc1db6a1937e766d32fc6d4f8992adbf3d0879cbe439ca6b0b0e1081ec029",
       "pytest.ini": "c809c969ec7e11b9ff37784e9c6fcc0b7c5148d168e18b05aed797e03fbd6ead",
       "release/PRIVATE_RELEASE_AUDIT.json": "752ddce14b6b9a3caa58bdccb294b5c653fafdf63bc1d0387e1961e0757cfd0c",
       "release/RELEASE_NOTES_v0.10.0-alpha.1.md": "c24e3eaa78ba61b22d8817de9b15d7f2d6284ab486d2cef6f97114a3470f2bff",
@@ -309,11 +305,9 @@
       "scripts/download_tum.py": "a37287993e148c9b1010b80c3ffb27826f1a79358f3fa650d5dcdf5242162608",
       "scripts/package_v10_release.py": "451c50a67d07afd9866a0bcc3c0b18f29215bb09fc49815c28716a08233e8eb4",
       "scripts/prepare_v9_sequence.py": "f89e54e496277b61143a7e7d6cab03bcd36189b8a005f196ed24b68866c184a3",
-      "scripts/private_release_audit.py": "787b56758137ac4232c37912e908aa88c2247dfddc2c8ca3df675ef868ed6f81",
       "scripts/run_experiments.py": "4f878c48f5595d0e18a065e7cd767f885737b0d83d83cacd767482c5cb721d5a",
       "scripts/validate_results.py": "8440f9597917aac7093563191e94ca43de581b093ba45c38d4a541a506ec2e29",
       "scripts/validate_v10.ps1": "1f4e5c4678dc31c4b81dfe929553fd1128738fe81e4c72afa74e88470ca78e18",
-      "slam_reliability/__init__.py": "ac0687090680d7b615e3d61020ced443534d5b51d9849d9ebc06a6e4e3eac31e",
       "slam_reliability/a_recovery.py": "a6f2369d7f35468ec58734f80427b94133d861e8a58efe275a5e3dab2ee95dfc",
       "slam_reliability/a_v2.py": "421b4bcbaf999e5ef289388bae75c19475b5093dd862c06f94f0b45f48a59a13",
       "slam_reliability/a_v3.py": "8695d8c4f23f96c1962bd395d260edbfeb007272745b99762eb1f5ba7e49fa1c",
@@ -372,9 +366,60 @@
     },
     "preserved_text_prefixes": [
       "CLAIM_LEDGER.md",
-      "KNOWN_LIMITATIONS.md",
-      "README.md"
+      "KNOWN_LIMITATIONS.md"
     ],
+    "publication": {
+      "baseline_commit": "7ddbc1d8b0fb96c6739591c1ffdd60dcb78168d5",
+      "baseline_tag": "v0.10.0-alpha.1",
+      "changes": {
+        ".github/workflows/ci.yml": {
+          "baseline_sha256": "dd0daf91e78dcd57015ebd96a088309c76cbf3c3fbbb029a4ca1966c6fa831b8",
+          "parent_sha256": "dd0daf91e78dcd57015ebd96a088309c76cbf3c3fbbb029a4ca1966c6fa831b8",
+          "published_sha256": "6bdaa00f4f1d39a5b1801dcc876e5362bad1ce82be8dacd01f5b2e8d1b4c9699",
+          "purpose": "Restrict the legacy workflow to the historical baseline branch."
+        },
+        "CITATION.cff": {
+          "baseline_sha256": "cc9a57c5882b4fed6906d36bfaa2c9b7cf3e24024ce77f8cb904d78810197cb5",
+          "parent_sha256": "cc9a57c5882b4fed6906d36bfaa2c9b7cf3e24024ce77f8cb904d78810197cb5",
+          "published_sha256": "e94c31e0944aabf17eb192785e35db570ed8509fd46786f08ba1166f4c1f9800",
+          "purpose": "Update release identity, date and repository citation."
+        },
+        "README.md": {
+          "baseline_sha256": "8d2bc73b408a9e80a27446f012952e12ba48f883506b5c55315c10478d01363c",
+          "parent_sha256": "8d2bc73b408a9e80a27446f012952e12ba48f883506b5c55315c10478d01363c",
+          "published_sha256": "fb1d8f305143fb8a8b514114baea9c2a725e68d37e99a2a2410c95cd319847a1",
+          "purpose": "Present the current methods, verified evidence, limitations and reproduction entry points."
+        },
+        "VERSION": {
+          "baseline_sha256": "5a04b32a28927b8dc9bde7ac0e368fd9680e7e0d2d956c2384af21cbf25e8f82",
+          "parent_sha256": "5a04b32a28927b8dc9bde7ac0e368fd9680e7e0d2d956c2384af21cbf25e8f82",
+          "published_sha256": "40ddd8d6d78b7516684e8b8bbb260ef7da2112444604f75d316e68ebb7750490",
+          "purpose": "Identify the current research preview."
+        },
+        "pyproject.toml": {
+          "baseline_sha256": "d08cc1db6a1937e766d32fc6d4f8992adbf3d0879cbe439ca6b0b0e1081ec029",
+          "parent_sha256": "d08cc1db6a1937e766d32fc6d4f8992adbf3d0879cbe439ca6b0b0e1081ec029",
+          "published_sha256": "273e278962afe0efa72ec0d01ec834eb2bc17b73c4dab6a5f001bdf02da4a6de",
+          "purpose": "Update distribution version and project description only."
+        },
+        "scripts/private_release_audit.py": {
+          "baseline_sha256": "787b56758137ac4232c37912e908aa88c2247dfddc2c8ca3df675ef868ed6f81",
+          "parent_sha256": "787b56758137ac4232c37912e908aa88c2247dfddc2c8ca3df675ef868ed6f81",
+          "published_sha256": "c1ebb75fb800699d6c15e2711a471137efa4c275d29e6e07cf2ee10e93b8a252",
+          "purpose": "Generalize detection of restricted library file links."
+        },
+        "slam_reliability/__init__.py": {
+          "baseline_sha256": "ac0687090680d7b615e3d61020ced443534d5b51d9849d9ebc06a6e4e3eac31e",
+          "parent_sha256": "ac0687090680d7b615e3d61020ced443534d5b51d9849d9ebc06a6e4e3eac31e",
+          "published_sha256": "f39db82b7bf947c34e8923b30cf1da962a6ae6fcd88f924b54ab7cf3c9610eab",
+          "purpose": "Keep the installed package version consistent with distribution metadata."
+        }
+      },
+      "manifest": "release/v0.11.0-alpha.1/PUBLICATION_CHANGES.json",
+      "preparation_parent": "acd8693c4925bb2584985db0ff2fb978f673a9b4",
+      "release": "v0.11.0-alpha.1",
+      "sha256": "2f0c439fc9f5873213028583c64cec4b911ac32f414b7aa26ae471b51a314f8a"
+    },
     "release_assets": {
       "SLAM_ABC_v0.10.0-alpha.1_Analysis_KO.md": "89a683cbe18cdddbbdb9adf04ee1bbda9dbf1aa5e8f76f7f0be4eb2961cd8f88",
       "SLAM_ABC_v0.10.0-alpha.1_Full_Results.zip": "ba15b1d6ea5b591cec4ddd286d3c8526d7d30bf976ad7b582f7b347f2ffb248c",
@@ -455,10 +500,10 @@
   "risk_rows": 114720,
   "scheduled": 2390,
   "schema": "slam-abc-v11-independent-audit-1",
-  "sha256": "adf6365b297d1ba64ede65b610583f5634c621f972bf3b96b374577d20196baa",
+  "sha256": "743ce01bbb3d5d9cb5ababfc25dea6b471ddd979e06e22e784a4f5e681e1dcc5",
   "source_sha256": {
     "experiments/run_v11_heads.py": "161433434e25a69b8e77dc85de7bfe2980782da69273981cf0bd96725882e288",
-    "scripts/audit_v11_heads.py": "b727e65635c869891e7b91a9cfbd10e1476cc17572d556d39e75cc8867508329",
+    "scripts/audit_v11_heads.py": "6d7cb74c1d60e6e0e32f20f21c45cc8a0989bcee2640fffba53295be6ba8fcb9",
     "scripts/diagnose_v11_heads.py": "51939a4735706d82ebfbe2b37014031ef20c413f92beef2d7eb2c66b445ec43c",
     "slam_reliability/v11/__init__.py": "37f5ab2922a85be3bd872930597a9a8777f71176c99d8b6f008e6b19386a3317",
     "slam_reliability/v11/ablation.py": "4f26f0fab995e14ccbdaa2834c79770e68f9ddd75ed1a8ab775da03a79628534",
@@ -473,6 +518,7 @@
     "slam_reliability/v11/oracles.py": "f0a5c34e4a4d3af2729109cb5686bcc275221803606d8b970e4ccc8ae32dd00b",
     "slam_reliability/v11/phase2_analysis.py": "e3f9f0a02e4a62d5975bfc864fb4ebc630b8eb512f707ff789ae6b8b9a93ecc7",
     "slam_reliability/v11/phase2_reports.py": "1ba0acc964914064b49aeecfb96bd49914726c0625ec357aada18d3659e6a3ba",
+    "slam_reliability/v11/publication.py": "c6f7e693158c4364cb9fcdd94c081afa4b8056f4a91100e45a116ff8e652f89c",
     "slam_reliability/v11/risk_heads.py": "76bf382234b8356ea042ef0aaab2a2b516fe978e4e8e394079b662fff3c4a1f1",
     "slam_reliability/v11/value_heads.py": "2b211ae7c3bb43f40a133507d9370e64cd4802be45a5f5c9e2d21b118d6e5ce0"
   },

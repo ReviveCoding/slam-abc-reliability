@@ -1,9 +1,10 @@
-name: private-ci
+name: legacy-ci
 
 on:
   push:
-    branches: [main, exp/v10-standard-baselines]
+    branches: [exp/v10-standard-baselines]
   pull_request:
+    branches: [exp/v10-standard-baselines]
   workflow_dispatch:
 
 permissions:
@@ -11,6 +12,7 @@ permissions:
 
 jobs:
   test:
+    if: github.ref == 'refs/heads/exp/v10-standard-baselines' || github.base_ref == 'exp/v10-standard-baselines'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

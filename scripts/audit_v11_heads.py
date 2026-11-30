@@ -27,6 +27,7 @@ from slam_reliability.v11.evidence import decode
 from slam_reliability.v11.head_contracts import DESIGNS, check_table
 from slam_reliability.v11.head_data import HORIZONS, INPUTS, PINS, SEED, environment
 from slam_reliability.v11.oracles import endpoint_loss, pair_losses
+from slam_reliability.v11.publication import PUBLICATION_PATHS, verify_publication
 
 KEY = ["sequence", "pair"]
 TAG = "v0.10.0-alpha.1"
@@ -89,26 +90,30 @@ def check_frozen_blob(name, raw, expected, crlf_suffixes):
 def frozen():
     need(git("rev-parse", TAG+"^{}").decode().strip() == "7ddbc1d8b0fb96c6739591c1ffdd60dcb78168d5",
          "changed frozen release tag")
-    # Three user-requested shared documents must retain their complete original bytes as a prefix.
-    for path in DOCS:
+    publication=verify_publication(ROOT,git)
+    # Shared scientific claims remain append-only outside the reviewed publication document.
+    preserved_docs=DOCS-PUBLICATION_PATHS
+    for path in preserved_docs:
         need((ROOT/path).read_bytes().startswith(git("show", TAG+":"+path)), f"old text changed in {path}")
     tree = {line.split("\t",1)[1]: line.split("\t",1)[0].split()[2]
             for line in git("ls-tree","-r",TAG).decode().splitlines()}
     paths = sorted(tree)
     changed=set(git("diff","--name-only",TAG,"--").decode().splitlines()).intersection(paths)
-    need(changed<=DOCS, "a frozen tracked path changed")
+    need(changed<=DOCS|PUBLICATION_PATHS, "a frozen tracked path changed")
     # Use the release's explicit suffix rules, never the working tree's attributes.
     rules=[line.split() for line in git("show",TAG+":.gitattributes").decode().splitlines()]
     crlf_suffixes={fields[0][1:] for fields in rules
                    if fields and fields[0].startswith("*.") and fields[1:]==["text","eol=crlf"]}
     physical={}
-    for name in sorted(set(paths)-DOCS):
+    for name in sorted(set(paths)-DOCS-PUBLICATION_PATHS):
         raw=(ROOT/name).read_bytes()
         physical[name]=hashlib.sha256(raw).hexdigest()
         check_frozen_blob(name,raw,tree[name],crlf_suffixes)
     tags = git("show-ref","--tags").decode().splitlines()
     need("95904486f9352b74c57f17c14bd40c42ad414e08 refs/tags/v0.10.0-alpha.1" in tags and
          "4b68e62540f77e6422b222a75b2a2310cc43c4ef refs/tags/v0.9.0-alpha.2" in tags, "tag object changed")
+    tags=[line for line in tags if line.endswith(
+        (" refs/tags/v0.10.0-alpha.1"," refs/tags/v0.9.0-alpha.2"))]
     assets = ROOT/"release/assets"
     hashes = {}
     for manifest in sorted(assets.glob("*SHA256.txt")):
@@ -130,8 +135,8 @@ def frozen():
             files[item.filename]=digest
     expected = {p.relative_to(ROOT).as_posix() for p in (ROOT/"results/v10_baselines").rglob("*") if p.is_file()}
     need(set(files)==expected,"v10 result/archive inventory differs")
-    return dict(tag=TAG, tag_objects=tags, tracked_release_paths=len(paths), preserved_text_prefixes=sorted(DOCS),
-                frozen_worktree_sha256=physical,
+    return dict(tag=TAG, tag_objects=tags, tracked_release_paths=len(paths), preserved_text_prefixes=sorted(preserved_docs),
+                publication=publication, frozen_worktree_sha256=physical,
                 release_assets=hashes, v10_files=files)
 
 

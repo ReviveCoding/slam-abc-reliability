@@ -101,13 +101,15 @@ Gate와 ranking의 손실 규모가 비슷하다. Gate를 완화하는 것만으
 
 Risk, value, selector, promotion, diagnostics 산출물이 생성됐으며 개발 판정은 No-go다. 전체 여섯 반복 조합, 새로운 독립 녹화의 확증 평가, 계산 효율 승격, local BA와 ORB-SLAM 통합은 실행하지 않았고 각각의 prerequisite 판정 파일에 미실행 상태를 기록했다. [반복 실험 상태](results/v11_validity_risk_value/promotion/FULL_REPEAT_GO_NO_GO.json) · [확증 평가 상태](results/v11_validity_risk_value/promotion/CONFIRMATORY_GO_NO_GO.json) · [후속 단계 상태](results/v11_validity_risk_value/promotion/DOWNSTREAM_GO_NO_GO.json)
 
-최신 head 산출물의 강화된 독립 감사는 2026-11-30에 `verified`로 완료됐다. 15개 fold, risk 114,720행, value 344,160행, 행동 선택 76,480행을 대상으로 입력·번들 해시, 목표값, 인과적 선택과 궤적, 녹화 균등 요약, 승격 판정 및 gate/ranking 진단을 대조했다. 최종 감사 digest는 `adf6365b297d1ba64ede65b610583f5634c621f972bf3b96b374577d20196baa`다. 집계와 판정의 독립 재계산을 강화하기 전의 첫 감사 기록도 보존했다. [최종 감사](results/v11_validity_risk_value/audit/FINAL_AUDIT.json) · [초기 감사](results/v11_validity_risk_value/audit/INITIAL_AUDIT.json)
+최신 head 산출물의 강화된 독립 감사는 2026-11-30에 `verified`로 완료됐다. 15개 fold, risk 114,720행, value 344,160행, 행동 선택 76,480행을 대상으로 입력·번들 해시, 목표값, 인과적 선택과 궤적, 녹화 균등 요약, 승격 판정 및 gate/ranking 진단을 대조했다. 최종 감사 digest는 `743ce01bbb3d5d9cb5ababfc25dea6b471ddd979e06e22e784a4f5e681e1dcc5`다. 집계와 판정의 독립 재계산을 강화하기 전의 첫 감사 기록도 보존했다. [최종 감사](results/v11_validity_risk_value/audit/FINAL_AUDIT.json) · [초기 감사](results/v11_validity_risk_value/audit/INITIAL_AUDIT.json)
 
 첫 원격 CI는 `5246f9b`에서 300개 테스트를 통과하고 1개를 실패했다. 저장소 설정에 맞는 PowerShell CRLF 줄바꿈을 기존 감사 조건이 거부한 것이 원인이었다. 줄바꿈 검증을 수정한 뒤 독립 감사를 다시 완료했다. 수정 전 커밋에 있던 감사·테스트 증빙 4개는 동일한 바이트로 보존했으며, 실패한 실행과 원인도 연결했다. [수정 전 증빙과 실패 경위](results/v11_validity_risk_value/audit/history/5246f9b/PROVENANCE.json)
 
-이 감사는 저장된 예측을 이용한 수치 대조다. 학습 모델과 확률 보정을 독립적으로 다시 적합하지 않았으며, risk budget의 부차적 tuning 점수와 일부 value 보조 통계까지 모두 독립 재계산한 것은 아니다. 감사의 `verified`는 이 범위의 파일·수치 정합성 판정이며 성능 승격을 뜻하지 않는다. 개발 판정은 계속 No-go다. 전체 회귀 테스트는 326개 모두 통과했고 실패·오류·건너뜀은 각각 0개다. pytest 기록 시간은 68.88초이며, 실행과 증빙 저장을 포함한 전체 wrapper 시간은 약 72.82초다. 테스트 영수증은 감사 digest, 실행 명령과 검증한 소스 해시를 연결한다. [전체 테스트 영수증](results/v11_validity_risk_value/audit/FULL_TEST_RECEIPT.json) · [JUnit 결과](results/v11_validity_risk_value/audit/FULL_TESTS.xml) · [pytest 출력](results/v11_validity_risk_value/audit/FULL_TEST_OUTPUT.txt)
+이 감사는 저장된 예측을 이용한 수치 대조다. 학습 모델과 확률 보정을 독립적으로 다시 적합하지 않았으며, risk budget의 부차적 tuning 점수와 일부 value 보조 통계까지 모두 독립 재계산한 것은 아니다. 감사의 `verified`는 이 범위의 파일·수치 정합성 판정이며 성능 승격을 뜻하지 않는다. 개발 판정은 계속 No-go다. 전체 회귀 테스트는 339개 모두 통과했고 실패·오류·건너뜀은 각각 0개다. pytest 기록 시간은 53.65초이며, 실행과 증빙 저장을 포함한 전체 wrapper 시간은 약 56.16초다. 테스트 영수증은 감사 digest, 실행 명령과 검증한 소스 해시를 연결한다. [전체 테스트 영수증](results/v11_validity_risk_value/audit/FULL_TEST_RECEIPT.json) · [JUnit 결과](results/v11_validity_risk_value/audit/FULL_TESTS.xml) · [pytest 출력](results/v11_validity_risk_value/audit/FULL_TEST_OUTPUT.txt)
 
-v11 브랜치의 [CI workflow](.github/workflows/v11-ci.yml)를 구성했다. 원격 실행의 성공 여부는 해당 실행 상태와 로그에서 확인한다.
+배포 준비에서 검토한 관리 파일 7개의 이전·현재 해시와 변경 목적은 [배포 변경 명세](release/v0.11.0-alpha.1/PUBLICATION_CHANGES.json)에 기록했다. 연구 결과와 판정은 유지했다. 배포 준비 전 검증된 `acd8693`의 감사·테스트 기록과 성공한 CI 링크도 [이전 검증 체크포인트](results/v11_validity_risk_value/audit/history/acd8693/PROVENANCE.json)에 보존했다.
+
+[CI workflow](.github/workflows/v11-ci.yml)는 `main`과 v11 브랜치의 push, 두 브랜치를 대상으로 한 pull request 및 수동 실행에 적용된다. 원격 실행의 성공 여부는 해당 실행 상태와 로그에서 확인한다.
 
 현재 결과의 적용 범위는 단일 정규 반복, 기존 10개 녹화를 이용한 개발 교차검증, 통제된 픽셀 편향이다. 실행시간 표는 측정한 geometry subtotal이며 입력 특징 계산과 모델 추론을 모두 포함하는 배포 지연이 아니다. 안전 보증, 자연적으로 발생한 특징점 편향의 일반적 보정, 새로운 센서로의 일반화, 완성된 SLAM의 ATE/RPE 개선을 입증하지 않는다.
 

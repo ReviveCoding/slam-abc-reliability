@@ -2,20 +2,9 @@ name: v11-ci
 
 on:
   push:
-    branches: [exp/v11-validity-risk-value]
+    branches: [main, exp/v11-validity-risk-value]
   pull_request:
-    paths:
-      - ".github/workflows/v11-ci.yml"
-      - "requirements-v10-lock.txt"
-      - "slam_reliability/**"
-      - "experiments/**"
-      - "scripts/**"
-      - "tests/**"
-      - "results/v11_validity_risk_value/**"
-      - "docs/V11*.md"
-      - "SLAM_ABC_v11*.md"
-      - "protocol_v11.json"
-      - "release/assets/SLAM_ABC_v0.9.0-alpha.1_Reproducibility_Bundle.zip"
+    branches: [main, exp/v11-validity-risk-value]
   workflow_dispatch:
 
 permissions:
@@ -68,62 +57,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          $downloads = @(
-            @{ Tag = 'v0.9.0-alpha.2'; Name = 'SLAM_ABC_v0.9.0-alpha.2_Reproducibility_Bundle.zip' },
-            @{ Tag = 'v0.10.0-alpha.1'; Name = 'SLAM_ABC_v0.10.0-alpha.1_Full_Results.zip' }
-          )
-          foreach ($asset in $downloads) {
-            $destination = Join-Path 'release/assets' $asset.Name
-            if (-not (Test-Path -LiteralPath $destination)) {
-              gh release download $asset.Tag --pattern $asset.Name --dir release/assets
-              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-            }
-          }
-          @'
-          import hashlib
-          from pathlib import Path, PurePosixPath
-          import shutil
-          import zipfile
-
-          root = Path.cwd()
-          assets = root / "release/assets"
-          manifests = sorted(assets.glob("*SHA256.txt"))
-          assert len(manifests) == 3, "historical release manifest inventory changed"
-          for manifest in manifests:
-              for line in manifest.read_text(encoding="utf-8").splitlines():
-                  expected, name = line.split()
-                  assert Path(name).name == name, "invalid release asset name"
-                  with (assets / name).open("rb") as stream:
-                      assert hashlib.file_digest(stream, "sha256").hexdigest() == expected, name
-
-          archive = assets / "SLAM_ABC_v0.10.0-alpha.1_Full_Results.zip"
-          expected_paths = set()
-          restored = 0
-          with zipfile.ZipFile(archive) as source:
-              for item in source.infolist():
-                  if item.is_dir() or not item.filename.startswith("results/v10_baselines/"):
-                      continue
-                  name = PurePosixPath(item.filename)
-                  assert not name.is_absolute() and ".." not in name.parts
-                  assert item.filename not in expected_paths, "duplicate archive entry"
-                  expected_paths.add(item.filename)
-                  destination = root.joinpath(*name.parts)
-                  with source.open(item) as stream:
-                      expected = hashlib.file_digest(stream, "sha256").hexdigest()
-                  if not destination.exists():
-                      destination.parent.mkdir(parents=True, exist_ok=True)
-                      with source.open(item) as incoming, destination.open("xb") as outgoing:
-                          shutil.copyfileobj(incoming, outgoing)
-                      restored += 1
-                  with destination.open("rb") as stream:
-                      assert hashlib.file_digest(stream, "sha256").hexdigest() == expected, item.filename
-          actual_paths = {
-              path.relative_to(root).as_posix()
-              for path in (root / "results/v10_baselines").rglob("*") if path.is_file()
-          }
-          assert actual_paths == expected_paths and len(expected_paths) == 55, "v10 result inventory differs"
-          print(f"Verified {len(manifests)} release manifests and {len(expected_paths)} v10 files; restored {restored} missing files.")
-          '@ | & .\.venv-v10\Scripts\python.exe -
+          & .\.venv-v10\Scripts\python.exe scripts/restore_v11_evidence.py 2>&1 | Tee-Object .tmp/v11-ci/restore.log
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
       - name: Verify the environment and complete test suite

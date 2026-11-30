@@ -1,0 +1,51 @@
+{
+  "baseline_commit": "7ddbc1d8b0fb96c6739591c1ffdd60dcb78168d5",
+  "baseline_tag": "v0.10.0-alpha.1",
+  "changes": {
+    ".github/workflows/ci.yml": {
+      "baseline_sha256": "dd0daf91e78dcd57015ebd96a088309c76cbf3c3fbbb029a4ca1966c6fa831b8",
+      "parent_sha256": "dd0daf91e78dcd57015ebd96a088309c76cbf3c3fbbb029a4ca1966c6fa831b8",
+      "published_sha256": "6bdaa00f4f1d39a5b1801dcc876e5362bad1ce82be8dacd01f5b2e8d1b4c9699",
+      "purpose": "Restrict the legacy workflow to the historical baseline branch."
+    },
+    "CITATION.cff": {
+      "baseline_sha256": "cc9a57c5882b4fed6906d36bfaa2c9b7cf3e24024ce77f8cb904d78810197cb5",
+      "parent_sha256": "cc9a57c5882b4fed6906d36bfaa2c9b7cf3e24024ce77f8cb904d78810197cb5",
+      "published_sha256": "e94c31e0944aabf17eb192785e35db570ed8509fd46786f08ba1166f4c1f9800",
+      "purpose": "Update release identity, date and repository citation."
+    },
+    "README.md": {
+      "baseline_sha256": "8d2bc73b408a9e80a27446f012952e12ba48f883506b5c55315c10478d01363c",
+      "parent_sha256": "8d2bc73b408a9e80a27446f012952e12ba48f883506b5c55315c10478d01363c",
+      "published_sha256": "fb1d8f305143fb8a8b514114baea9c2a725e68d37e99a2a2410c95cd319847a1",
+      "purpose": "Present the current methods, verified evidence, limitations and reproduction entry points."
+    },
+    "VERSION": {
+      "baseline_sha256": "5a04b32a28927b8dc9bde7ac0e368fd9680e7e0d2d956c2384af21cbf25e8f82",
+      "parent_sha256": "5a04b32a28927b8dc9bde7ac0e368fd9680e7e0d2d956c2384af21cbf25e8f82",
+      "published_sha256": "40ddd8d6d78b7516684e8b8bbb260ef7da2112444604f75d316e68ebb7750490",
+      "purpose": "Identify the current research preview."
+    },
+    "pyproject.toml": {
+      "baseline_sha256": "d08cc1db6a1937e766d32fc6d4f8992adbf3d0879cbe439ca6b0b0e1081ec029",
+      "parent_sha256": "d08cc1db6a1937e766d32fc6d4f8992adbf3d0879cbe439ca6b0b0e1081ec029",
+      "published_sha256": "273e278962afe0efa72ec0d01ec834eb2bc17b73c4dab6a5f001bdf02da4a6de",
+      "purpose": "Update distribution version and project description only."
+    },
+    "scripts/private_release_audit.py": {
+      "baseline_sha256": "787b56758137ac4232c37912e908aa88c2247dfddc2c8ca3df675ef868ed6f81",
+      "parent_sha256": "787b56758137ac4232c37912e908aa88c2247dfddc2c8ca3df675ef868ed6f81",
+      "published_sha256": "c1ebb75fb800699d6c15e2711a471137efa4c275d29e6e07cf2ee10e93b8a252",
+      "purpose": "Generalize detection of restricted library file links."
+    },
+    "slam_reliability/__init__.py": {
+      "baseline_sha256": "ac0687090680d7b615e3d61020ced443534d5b51d9849d9ebc06a6e4e3eac31e",
+      "parent_sha256": "ac0687090680d7b615e3d61020ced443534d5b51d9849d9ebc06a6e4e3eac31e",
+      "published_sha256": "f39db82b7bf947c34e8923b30cf1da962a6ae6fcd88f924b54ab7cf3c9610eab",
+      "purpose": "Keep the installed package version consistent with distribution metadata."
+    }
+  },
+  "preparation_parent": "acd8693c4925bb2584985db0ff2fb978f673a9b4",
+  "release": "v0.11.0-alpha.1",
+  "schema": "slam-abc-v11-publication-changes-1"
+}

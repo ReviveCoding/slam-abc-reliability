@@ -1,10 +1,10 @@
 {
   "artifact_sha256": {
-    "results/v11_validity_risk_value/audit/FULL_TESTS.xml": "5a3e9163c58ddafc0d6ea8eec7d9ed8a64868b2d0bb45cc921027a7390030c34",
-    "results/v11_validity_risk_value/audit/FULL_TEST_OUTPUT.txt": "3a911c9de5b74f2d50b6ec8c50855cffb494fa792f08bbed1925c8fac4da9ad3"
+    "results/v11_validity_risk_value/audit/FULL_TESTS.xml": "712deb0ab3c4135c9c534479eb174e344b7f9f33a219a67daf3d9dca640a58ee",
+    "results/v11_validity_risk_value/audit/FULL_TEST_OUTPUT.txt": "23e529127ffb0c1c7f6c8ba4ed3e36c840752ecbe52ae3b980a1ab7ca26e3743"
   },
   "artifact_text_normalization": "Captured test stdout converted from Windows CRLF to LF before Git preservation; textual content unchanged.",
-  "captured_stdout_sha256": "38816b726a330175929503a8b5f271ea4fecbf409e7809c56d70132d97b77a0c",
+  "captured_stdout_sha256": "720ecb0dd4e479b62868672192e2032371bacc7f4b20f2e4d384b1517b85033d",
   "command": [
     ".venv-v10/Scripts/python.exe",
     "-m",
@@ -14,20 +14,20 @@
     "-q",
     "--junitxml=results/v11_validity_risk_value/audit/FULL_TESTS.xml"
   ],
-  "completed_utc": "2026-11-30T14:35:25.749495+00:00",
-  "elapsed_seconds": 72.81826739991084,
+  "completed_utc": "2026-11-30T15:29:35.936415+00:00",
+  "elapsed_seconds": 56.15906360000372,
   "exit_code": 0,
-  "independent_audit_signature": "adf6365b297d1ba64ede65b610583f5634c621f972bf3b96b374577d20196baa",
+  "independent_audit_signature": "743ce01bbb3d5d9cb5ababfc25dea6b471ddd979e06e22e784a4f5e681e1dcc5",
   "junit_counts": {
     "errors": 0,
     "failures": 0,
-    "passed": 326,
+    "passed": 339,
     "skipped": 0,
-    "tests": 326
+    "tests": 339
   },
   "python_version": "3.11.9",
   "schema": "slam-abc-v11-full-test-receipt-1",
-  "started_utc": "2026-11-30T14:34:13.002788+00:00",
+  "started_utc": "2026-11-30T15:28:39.853110+00:00",
   "status": "passed",
   "tested_source_sha256": {
     "experiments/analyze_b_v5_guarded.py": "6dd811495863f436a1e4442e90679164c917e8de624c115172eb8674e44e804b",
@@ -85,7 +85,7 @@
     "experiments/run_v9_native_readiness.py": "c57256156d2645510555827f1006f2ac38e266decdbda9f12d94b1e083565bd7",
     "experiments/run_v9_pregate_regret.py": "6ec4a523605388c51a1bc241a2a93c9dcda1f56afd616e366b9b2837d52abd78",
     "experiments/v10_common.py": "9487b36142db9600f1193c7fb1d3d3005e644feef4540142df6e17f36b158497",
-    "pyproject.toml": "d08cc1db6a1937e766d32fc6d4f8992adbf3d0879cbe439ca6b0b0e1081ec029",
+    "pyproject.toml": "273e278962afe0efa72ec0d01ec834eb2bc17b73c4dab6a5f001bdf02da4a6de",
     "pytest.ini": "c809c969ec7e11b9ff37784e9c6fcc0b7c5148d168e18b05aed797e03fbd6ead",
     "requirements-core.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
     "requirements-dev.txt": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39",
@@ -94,7 +94,7 @@
     "scripts/acquire_v8_data.py": "9ab4d2ed753e1e2faad5eeba63ac1fcc3068b0a13a8eb0e2a9ac2f153880ed69",
     "scripts/acquire_v9_data.py": "255cf265dae8ee218a57bc1090be2edfa9673497a235068a7798656694a09600",
     "scripts/audit_v10_release.py": "85245e590013c0ef2f589b61a0c03bdac7e4e62d140df7888c1f6bb6ca85b24a",
-    "scripts/audit_v11_heads.py": "b727e65635c869891e7b91a9cfbd10e1476cc17572d556d39e75cc8867508329",
+    "scripts/audit_v11_heads.py": "6d7cb74c1d60e6e0e32f20f21c45cc8a0989bcee2640fffba53295be6ba8fcb9",
     "scripts/audit_v11_phase2.py": "7f5c0ad68b8b5b2932d3392057dd37e4fc3996522639a5a1b367effaae887787",
     "scripts/audit_v5.py": "06cd1c1c82a7ce2c6baefe87011d69eba2ab0ea6b4ebe2f7bc3a3f5cb881f072",
     "scripts/audit_v6.py": "7ee2067a57d68ec21706c4dbf64152ee8c7ed3a2eb17a4ca2e53ce829b0f861e",
@@ -107,11 +107,13 @@
     "scripts/diagnose_v11_heads.py": "51939a4735706d82ebfbe2b37014031ef20c413f92beef2d7eb2c66b445ec43c",
     "scripts/download_tum.py": "a37287993e148c9b1010b80c3ffb27826f1a79358f3fa650d5dcdf5242162608",
     "scripts/package_v10_release.py": "451c50a67d07afd9866a0bcc3c0b18f29215bb09fc49815c28716a08233e8eb4",
+    "scripts/package_v11_release.py": "1faac6b867e659cdaad2010d0369ad9c391a060c0a0fbe7246471bea357bf2e6",
     "scripts/prepare_v9_sequence.py": "f89e54e496277b61143a7e7d6cab03bcd36189b8a005f196ed24b68866c184a3",
-    "scripts/private_release_audit.py": "787b56758137ac4232c37912e908aa88c2247dfddc2c8ca3df675ef868ed6f81",
+    "scripts/private_release_audit.py": "c1ebb75fb800699d6c15e2711a471137efa4c275d29e6e07cf2ee10e93b8a252",
+    "scripts/restore_v11_evidence.py": "67b4c235762f5e4adff4ee5ac031e1dcebfc15f669d0249a3202b1d22b07e1fe",
     "scripts/run_experiments.py": "4f878c48f5595d0e18a065e7cd767f885737b0d83d83cacd767482c5cb721d5a",
     "scripts/validate_results.py": "8440f9597917aac7093563191e94ca43de581b093ba45c38d4a541a506ec2e29",
-    "slam_reliability/__init__.py": "ac0687090680d7b615e3d61020ced443534d5b51d9849d9ebc06a6e4e3eac31e",
+    "slam_reliability/__init__.py": "f39db82b7bf947c34e8923b30cf1da962a6ae6fcd88f924b54ab7cf3c9610eab",
     "slam_reliability/a_recovery.py": "a6f2369d7f35468ec58734f80427b94133d861e8a58efe275a5e3dab2ee95dfc",
     "slam_reliability/a_v2.py": "421b4bcbaf999e5ef289388bae75c19475b5093dd862c06f94f0b45f48a59a13",
     "slam_reliability/a_v3.py": "8695d8c4f23f96c1962bd395d260edbfeb007272745b99762eb1f5ba7e49fa1c",
@@ -163,6 +165,7 @@
     "slam_reliability/v11/oracles.py": "f0a5c34e4a4d3af2729109cb5686bcc275221803606d8b970e4ccc8ae32dd00b",
     "slam_reliability/v11/phase2_analysis.py": "e3f9f0a02e4a62d5975bfc864fb4ebc630b8eb512f707ff789ae6b8b9a93ecc7",
     "slam_reliability/v11/phase2_reports.py": "1ba0acc964914064b49aeecfb96bd49914726c0625ec357aada18d3659e6a3ba",
+    "slam_reliability/v11/publication.py": "c6f7e693158c4364cb9fcdd94c081afa4b8056f4a91100e45a116ff8e652f89c",
     "slam_reliability/v11/risk_heads.py": "76bf382234b8356ea042ef0aaab2a2b516fe978e4e8e394079b662fff3c4a1f1",
     "slam_reliability/v11/value_heads.py": "2b211ae7c3bb43f40a133507d9370e64cd4802be45a5f5c9e2d21b118d6e5ce0",
     "tests/test_a.py": "28159faae58ea2c039531e1238e910f592d965797b37f1edd1ecc28a973c87a2",
@@ -183,6 +186,7 @@
     "tests/test_v11_independent_summary.py": "39c12ff57abb8d651ac3289d1ff368bcc8c7d06daeb820b9ee43ba152f5d6eca",
     "tests/test_v11_oracle_reuse.py": "553bb164bc47aa73d49363ed13c998b25a318967da1a82b04160d437fc9beb20",
     "tests/test_v11_phase2.py": "c9a0c65a517f8a685125d0f2e133bb09ca33ed1f052217948b0d2a3be81da8eb",
+    "tests/test_v11_publication.py": "e9c71e2f2296a0bc71737f0cef7f3c73f728b28b5e96cc0f7bb6f84055306875",
     "tests/test_v7_artifacts.py": "6140927697f8efaa286ab4d3d119419123e978f0aac61375857ea861b2eaeb49",
     "tests/test_v8_contracts.py": "94cc3b35c184e654f4281bc6a24f84b3f6ee7d9a86e32ec05ce83f74b487e183",
     "tests/test_v9_contracts.py": "ca015b4fa80a472fe558169157ec363a56a1bad62c6e8888522783bb85ab8617"
@@ -199,5 +203,5 @@
     "PYTHONUTF8": "1",
     "VECLIB_MAXIMUM_THREADS": "1"
   },
-  "worktree_base_commit": "5246f9ba03babb0a07504b5c80e0bd47dd1c1663"
+  "worktree_base_commit": "acd8693c4925bb2584985db0ff2fb978f673a9b4"
 }
