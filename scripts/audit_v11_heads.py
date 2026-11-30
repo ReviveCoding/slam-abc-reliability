@@ -28,6 +28,7 @@ from slam_reliability.v11.head_contracts import DESIGNS, check_table
 from slam_reliability.v11.head_data import HORIZONS, INPUTS, PINS, SEED, environment
 from slam_reliability.v11.oracles import endpoint_loss, pair_losses
 from slam_reliability.v11.publication import PUBLICATION_PATHS, verify_publication
+from slam_reliability.v11.maintenance import MAINTENANCE_PATHS
 
 KEY = ["sequence", "pair"]
 TAG = "v0.10.0-alpha.1"
@@ -90,22 +91,23 @@ def check_frozen_blob(name, raw, expected, crlf_suffixes):
 def frozen():
     need(git("rev-parse", TAG+"^{}").decode().strip() == "7ddbc1d8b0fb96c6739591c1ffdd60dcb78168d5",
          "changed frozen release tag")
-    publication=verify_publication(ROOT,git)
+    publication=verify_publication(ROOT,git,include_maintenance=True)
+    administrative=PUBLICATION_PATHS|MAINTENANCE_PATHS
     # Shared scientific claims remain append-only outside the reviewed publication document.
-    preserved_docs=DOCS-PUBLICATION_PATHS
+    preserved_docs=DOCS-administrative
     for path in preserved_docs:
         need((ROOT/path).read_bytes().startswith(git("show", TAG+":"+path)), f"old text changed in {path}")
     tree = {line.split("\t",1)[1]: line.split("\t",1)[0].split()[2]
             for line in git("ls-tree","-r",TAG).decode().splitlines()}
     paths = sorted(tree)
     changed=set(git("diff","--name-only",TAG,"--").decode().splitlines()).intersection(paths)
-    need(changed<=DOCS|PUBLICATION_PATHS, "a frozen tracked path changed")
+    need(changed<=DOCS|administrative, "a frozen tracked path changed")
     # Use the release's explicit suffix rules, never the working tree's attributes.
     rules=[line.split() for line in git("show",TAG+":.gitattributes").decode().splitlines()]
     crlf_suffixes={fields[0][1:] for fields in rules
                    if fields and fields[0].startswith("*.") and fields[1:]==["text","eol=crlf"]}
     physical={}
-    for name in sorted(set(paths)-DOCS-PUBLICATION_PATHS):
+    for name in sorted(set(paths)-DOCS-administrative):
         raw=(ROOT/name).read_bytes()
         physical[name]=hashlib.sha256(raw).hexdigest()
         check_frozen_blob(name,raw,tree[name],crlf_suffixes)

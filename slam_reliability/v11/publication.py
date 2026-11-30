@@ -69,8 +69,12 @@ def metadata_semantics(name, before, after):
             require(lines == [value], "citation release field differs: " + field)
 
 
-def verify_publication(root: Path, read_git):
+def verify_publication(root: Path, read_git, *, include_maintenance=False):
     """Require the reviewed manifest and exact baseline, parent and published bytes."""
+    maintenance = None
+    if include_maintenance:
+        from .maintenance import MAINTENANCE_PATHS, PUBLISHED_COMMIT, verify_maintenance
+        maintenance = verify_maintenance(root, read_git)
     raw = (root / PUBLICATION_MANIFEST).read_bytes()
     manifest_digest = digest(raw)
     require(manifest_digest == PUBLICATION_MANIFEST_SHA256, "publication manifest digest differs")
@@ -97,7 +101,9 @@ def verify_publication(root: Path, read_git):
                 "publication purpose missing: " + name)
         baseline = read_git("show", FROZEN_TAG + ":" + name)
         parent = read_git("show", PREPARATION_PARENT + ":" + name)
-        current = (root / name).read_bytes()
+        current = (read_git("show", PUBLISHED_COMMIT + ":" + name)
+                   if include_maintenance and name in MAINTENANCE_PATHS
+                   else (root / name).read_bytes())
         require(digest(baseline) == item["baseline_sha256"],
                 "publication baseline hash differs: " + name)
         require(digest(parent) == item["parent_sha256"],
@@ -106,7 +112,10 @@ def verify_publication(root: Path, read_git):
                 "publication current hash differs: " + name)
         metadata_semantics(name, baseline, current)
         checked[name] = item
-    return dict(manifest=PUBLICATION_MANIFEST, sha256=manifest_digest,
+    result = dict(manifest=PUBLICATION_MANIFEST, sha256=manifest_digest,
                 baseline_tag=FROZEN_TAG, baseline_commit=FROZEN_COMMIT,
                 preparation_parent=PREPARATION_PARENT, release="v" + RELEASE_VERSION,
                 changes=checked)
+    if maintenance is not None:
+        result["maintenance"] = maintenance
+    return result

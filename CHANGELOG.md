@@ -1,5 +1,33 @@
 # Changelog
 
+## Unreleased maintenance
+
+Workspace portability and documentation maintenance.
+
+- add a setup helper that restores historical inputs before validating result-dependent contracts
+- document offline Windows setup, complete Git recovery, and verified raw-data relocation
+- preserve released scientific results, historical tags, and the v11 No-go decision
+- keep the published v0.11.0-alpha.1 assets immutable and record administrative changes separately
+
+## v0.11.0-alpha.1 - 2026-11-30
+
+Risk, horizon-value, and constrained action-selection research release.
+
+Added:
+
+- canonical ten-recording development evidence with ten recording-held-out and five motion-group-held-out folds
+- calibrated risk and H3/H5/H10 value predictions, chronological selection, and admission/ranking diagnostics
+- independent numerical readback, preserved earlier audit records, and a full regression receipt with 339 passing tests
+- main and v11 branch CI with historical-asset restoration and complete verification
+- a next-study protocol with matched controls for unsafe admission and action-ranking errors
+- source, result, analysis, reproduction, protocol, manifest, and checksum release assets
+
+Result:
+
+- development promotion remained No-go in both evaluation designs
+- all ten reused recordings remained development data
+- the next study was designed but not executed; repeats, confirmation, local BA, and native SLAM remained conditional
+
 ## v0.10.0-alpha.1 - 2026-11-28
 
 Independent standard-baseline validation release.

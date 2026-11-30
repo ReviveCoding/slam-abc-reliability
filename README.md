@@ -37,6 +37,7 @@ The [next experiment protocol](docs/V11_NEXT_EXPERIMENT_PROTOCOL.md) specifies s
 | --- | --- |
 | Latest methods, results, and failure analysis | [V11 analysis](SLAM_ABC_v11_Analysis_KO.md) |
 | Reproduction procedure and artifact definitions | [V11 reproduction guide](SLAM_ABC_v11_Reproduction_README.md) |
+| Move the complete workspace and resume on another computer | [Portable workspace guide](docs/PORTABLE_WORKSPACE.md) |
 | Preregistered evaluation and data partitions | [Head protocol](docs/V11_HEAD_PROTOCOL.md) |
 | Supported claims and qualifications | [Claim ledger](CLAIM_LEDGER.md) and [known limitations](KNOWN_LIMITATIONS.md) |
 | Independent physical and numerical readback | [Final audit](results/v11_validity_risk_value/audit/FINAL_AUDIT.json) |
@@ -47,11 +48,15 @@ The [next experiment protocol](docs/V11_NEXT_EXPERIMENT_PROTOCOL.md) specifies s
 
 The complete verification requires a repository clone with full Git history and the original release tags. A source ZIP does not contain that history. The [v11 CI workflow](.github/workflows/v11-ci.yml) creates the frozen Python 3.11.9 environment, verifies historical release checksums, restores missing v10 evidence, runs the full test suite, and independently reads back the upstream and latest v11 results.
 
-For local Windows verification, install CPython 3.11.9 and GitHub CLI with access to this private repository. Run these commands from the repository root. Stop if a command returns a nonzero exit code.
+For local Windows verification, use Git, CPython 3.11.9, and the Python launcher, or invoke the setup helper with the full path to that exact Python executable. GitHub CLI authentication is required only when a missing historical asset must be downloaded from this private repository. The prepared [portable workspace](docs/PORTABLE_WORKSPACE.md) supplies a Windows runtime, dependency wheels, Git history, and verified local assets for offline setup.
+
+Run these commands from the repository root. The setup helper verifies the Python version, creates the numerical environment, restores historical inputs, and then validates the complete environment. Stop if any command returns a nonzero exit code.
 
 ```powershell
-pwsh -File .\scripts\bootstrap_v10_environment.ps1
-.\.venv-v10\Scripts\python.exe scripts/restore_v11_evidence.py
+$python3119 = (& py -3.11 -c "import sys; assert sys.version_info[:3] == (3, 11, 9), sys.version; print(sys.executable)").Trim()
+if ($LASTEXITCODE -ne 0) { throw 'CPython 3.11.9 is required.' }
+& $python3119 scripts/setup_v11_workspace.py
+if ($LASTEXITCODE -ne 0) { throw 'Workspace setup failed.' }
 
 $slamThreadVariables = @(
     'OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS',
