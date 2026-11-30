@@ -1,0 +1,4 @@
+# Preserve vector output and historical evidence bytes.
+figures/*.svg whitespace=-blank-at-eol
+source/english_report_assets/figures/*.svg whitespace=-blank-at-eol
+evidence/historical/*.md whitespace=-blank-at-eof

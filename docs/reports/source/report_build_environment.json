@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "libraries": {
+    "python-docx": "1.2.0",
+    "lxml": "6.1.1",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "PyMuPDF": "1.26.6"
+  },
+  "pandoc": "pandoc 3.1.11.1",
+  "office": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+}

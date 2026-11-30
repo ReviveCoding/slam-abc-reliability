@@ -1,0 +1,210 @@
+{
+  "R01": {
+    "url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset"
+  },
+  "R02": {
+    "url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset/file_formats"
+  },
+  "R03": {
+    "url": "https://docs.opencv.org/4.10.0/d5/d1f/calib3d_solvePnP.html"
+  },
+  "R04": {
+    "url": "https://proceedings.mlr.press/v155/rabiee21a.html"
+  },
+  "R05": {
+    "url": "https://arxiv.org/abs/2007.14943"
+  },
+  "R06": {
+    "url": "https://arxiv.org/abs/2407.15626"
+  },
+  "R07": {
+    "url": "https://link.springer.com/article/10.1186/s13634-016-0438-8"
+  },
+  "R08": {
+    "url": "https://epubs.siam.org/doi/10.1137/S0895479896298130"
+  },
+  "R09": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Barath_Learning_To_Find_Good_Models_in_RANSAC_CVPR_2022_paper.html"
+  },
+  "R10": {
+    "url": "https://web.stanford.edu/~boyd/papers/prox_algs.html"
+  },
+  "R11": {
+    "url": "https://arxiv.org/abs/2110.01052"
+  },
+  "R12": {
+    "url": "https://arxiv.org/abs/1610.06475"
+  },
+  "R13": {
+    "url": "https://arxiv.org/abs/2007.11898"
+  },
+  "R14": {
+    "url": "https://arxiv.org/abs/0907.3740"
+  },
+  "R15": {
+    "url": "https://www.open3d.org/docs/0.19.0/tutorial/pipelines/rgbd_odometry.html"
+  },
+  "E01": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/README.md"
+  },
+  "E02": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/CLAIM_LEDGER.md"
+  },
+  "E03": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/KNOWN_LIMITATIONS.md"
+  },
+  "E04": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/SLAM_ABC_v11_Analysis_KO.md"
+  },
+  "E05": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/SLAM_ABC_v10_Analysis_KO.md"
+  },
+  "E06": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/SLAM_ABC_v9_Analysis_KO.md"
+  },
+  "E07": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/SLAM_ABC_v8_Analysis_KO.md"
+  },
+  "E08": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_Initial_Experiment_Report.md",
+    "package_path": "evidence/historical/SLAM_ABC_Initial_Experiment_Report.md",
+    "sha256": "7df92049573fca87b46603cc2cf2a42e65f7d5ab1b961d187fd5d8068d97a92e"
+  },
+  "E09": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_Implementation_and_Experiments.zip",
+    "package_path": "evidence/historical/SLAM_ABC_Implementation_and_Experiments.zip",
+    "sha256": "f9794cbc7287640ca9db76c38278848ac25d1421de9bf0f73be0a95362e8af37"
+  },
+  "E10": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_v2_Analysis_KO.md",
+    "package_path": "evidence/historical/SLAM_ABC_v2_Analysis_KO.md",
+    "sha256": "a6843663363680b328c15fb49e721083f8b25b3763937d8dbc4fd224d611d1c7"
+  },
+  "E11": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_v3_Analysis_KO.md",
+    "package_path": "evidence/historical/SLAM_ABC_v3_Analysis_KO.md",
+    "sha256": "87180e34ae7996dae6bb2d8b1f724854ce4fd1394562f89c809ff06c2dcb8ded"
+  },
+  "E12": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_v4_Targeted_Analysis_KO.md",
+    "package_path": "evidence/historical/SLAM_ABC_v4_Targeted_Analysis_KO.md",
+    "sha256": "88dc0aae7d6b4318db8bb2b40632a8e72b73675c47cbd00dc0093415094ef225"
+  },
+  "E13": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_v5_Analysis_KO.md",
+    "package_path": "evidence/historical/SLAM_ABC_v5_Analysis_KO.md",
+    "sha256": "60a34a450cb751885b50d0961d487076f2f0329b024cd321d56c5bcd936ad3d0"
+  },
+  "E14": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_v6_Analysis_KO.md",
+    "package_path": "evidence/historical/SLAM_ABC_v6_Analysis_KO.md",
+    "sha256": "c9897c410cea16962423e251f40bff6c0882b8df209d170ab2fc852213f8a125"
+  },
+  "E15": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/reports-v0.11.0-2026-11-30/docs/reports/evidence/historical/SLAM_ABC_v7_Analysis_KO.md",
+    "package_path": "evidence/historical/SLAM_ABC_v7_Analysis_KO.md",
+    "sha256": "ca58344c81f1c891536f6d30aa44fea7c53f2271d3c24115b180d603bee4ff49"
+  },
+  "E16": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/protocol_v11.json"
+  },
+  "E17": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/docs/V11_HEAD_PROTOCOL.md"
+  },
+  "E18": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/docs/V11_VALIDITY_RISK_VALUE_PROTOCOL.md"
+  },
+  "E19": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/docs/V10_BASELINE_PROTOCOL.md"
+  },
+  "E20": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/releases/tag/v0.10.0-alpha.1"
+  },
+  "E21": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/results/v10_baselines/data/ACQUISITION_AND_READINESS_RECEIPT.json"
+  },
+  "E22": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/provenance"
+  },
+  "E23": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value"
+  },
+  "E24": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value"
+  },
+  "E25": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value/risk"
+  },
+  "E26": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value/value"
+  },
+  "E27": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value/selector"
+  },
+  "E28": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value/diagnostics"
+  },
+  "E29": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value/promotion"
+  },
+  "E30": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v11_validity_risk_value/audit"
+  },
+  "E31": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/SLAM_ABC_v11_Reproduction_README.md"
+  },
+  "E32": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/results/v9_models/MODEL_MANIFEST.json"
+  },
+  "E33": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/slam_reliability"
+  },
+  "E34": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/slam_reliability"
+  },
+  "E35": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/slam_reliability"
+  },
+  "E36": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/slam_reliability"
+  },
+  "E37": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/slam_reliability/v11"
+  },
+  "E38": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/slam_reliability"
+  },
+  "E39": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/requirements-v10-lock.txt"
+  },
+  "E40": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/docs/PORTABLE_WORKSPACE.md"
+  },
+  "E41": {
+    "url": null
+  },
+  "E42": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/actions/runs/46461628937"
+  },
+  "E43": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/blob/a0db363bc224c85f5f11264005bf0d9595554b61/docs/V11_NEXT_EXPERIMENT_PROTOCOL.md"
+  },
+  "E44": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/"
+  },
+  "E45": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results"
+  },
+  "E46": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v10_baselines/sparse_diagnostics"
+  },
+  "E47": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v10_baselines/cross_family"
+  },
+  "E48": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/tree/a0db363bc224c85f5f11264005bf0d9595554b61/results/v10_baselines"
+  },
+  "E49": {
+    "url": "https://github.com/ReviveCoding/slam-abc-reliability/actions/runs/46461629567"
+  }
+}

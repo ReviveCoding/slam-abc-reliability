@@ -1,0 +1,602 @@
+{
+  "schema": "slam-abc-technical-report-figures-1",
+  "code_commit": "a0db363bc224c85f5f11264005bf0d9595554b61",
+  "evidence_role": "development_only",
+  "canonical_label_seed": 11,
+  "canonical_sampler_seed": 101,
+  "new_experiments_or_model_fits": false,
+  "image_preview_opened": false,
+  "matplotlib_version": "3.10.8",
+  "dpi": 220,
+  "minimum_font_pt": 9.5,
+  "source_inputs": [
+    {
+      "path": "english_report_record_extract.json",
+      "sha256": "c4a8dfc87a72eb572f5b7c7927d4dd8f87fdd35f137f8b2e164ff236a68fcff2"
+    },
+    {
+      "path": "english_report_data.md",
+      "sha256": "f29f968b9e8165d6404066e1578535f6f5a3c822ab930c8cb6eac2454335a5d9"
+    },
+    {
+      "path": "english_report_methods.md",
+      "sha256": "1ac57fa66191c0383f6f41863d9480c61f92807b49621b880e3e554972e6368a"
+    },
+    {
+      "path": "english_report_results.md",
+      "sha256": "edc2b04175e03bd18b74ff0d87965aaee5f375560a01dd613cfb726b4a4dbb96"
+    },
+    {
+      "path": "evidence_registry.json",
+      "sha256": "1dd2c1ec23b057fb1295b00d11f623858ae54288db0cf3e49fd08537626bd649"
+    }
+  ],
+  "original_artifact_hashes_from_saved_receipts": {
+    "root": "results/v11_validity_risk_value",
+    "files": {
+      "selector/records.csv": "c117824a54ce9d311e6f99368480eb3fa951e6f1e3815bbba3413c6411baa690",
+      "selector/decisions.csv.gz": "2ee3d629e8d4969c67522c188d810506e204c327baf59b3d6e0cf362adf2664f",
+      "selector/horizon_oracles.csv": "3e91af3719d8aa2b126f07f748f4cb918baad75a35ae20a3f5cee2ed31f25435",
+      "risk/metrics.csv": "09d452c514966c0482fc3ebd472ef51f3ac288d8090ecb2a5b46f5bef41cfedb",
+      "risk/predictions.csv.gz": "740365f6206ddf8340d4b53ab84987f376653fcf1125cc078c77d6e286529cd0",
+      "diagnostics/record_equal.csv": "208fd5931df17152e93fc118a24f2597786b8a74ec552f7322874e4fadff8a43",
+      "candidates/canonical.csv.gz": "5ba4aba172c2ac9241fe184003e2926be504ce6761d840ba6371ec1ab5fd1d8a",
+      "candidates/pairs.csv.gz": "945879cce1c155e82f0e7159a0fac22753b38aaae62bf3dbb6c08d08e1a9c078",
+      "value/predictions.csv.gz": "44894838095c6cf79b90d9bf8b17db02f0cc83b915bc856cbd1806f1a7553521",
+      "promotion/DEVELOPMENT_GO_NO_GO.json": "61720a85bc9f4248a3f419ee273548c252b180c76e15f401139a66886c015b0b"
+    }
+  },
+  "numeric_extraction_filters": {
+    "risk/metrics.csv": "dimension=overall, group=all, target=severe; designs LORO/LORGO; models logistic/hgb/threshold",
+    "diagnostics/record_equal.csv": "design=LORO/LORGO; fields admission_regret, ranking_regret",
+    "candidates/canonical.csv.gz": "pair=157 in walking_halfsphere and pair=227 in nostructure_texture_far; actions N/M/P100/H; loss field",
+    "value/predictions.csv.gz": "design=LORO, sequence=rgbd_dataset_freiburg3_nostructure_texture_far, pair=227, component=combined, action=M/H, horizon=5/10; endpoint field",
+    "selector/records.csv": "design=LORO/LORGO, policy=M/constrained; 40 rows retained in english_report_record_extract.json"
+  },
+  "figures": [
+    {
+      "id": "figure_01_scope",
+      "caption": "Scope of SLAM-ABC. A and B have separate recovery and intervention evaluations. The current evaluated connection is the frozen C correction model, candidate generation, risk/value prediction, and constrained selection. The diagram does not assert an integrated A/B/C or native SLAM system.",
+      "source_ids": [
+        "E01",
+        "E03",
+        "E08",
+        "E33",
+        "E34",
+        "E35",
+        "E37"
+      ],
+      "numeric_values": {},
+      "interpretation_constraints": [
+        "Conceptual diagram; box size has no quantitative meaning.",
+        "No A/B integration or native-system performance is inferred."
+      ],
+      "original_sources": [],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        984
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_01_scope.png",
+          "sha256": "a91bfc9d19455b670747f513d703b1fede8690f4cdc8d889a3102f4edc39b606"
+        },
+        {
+          "path": "english_report_assets/figures/figure_01_scope.svg",
+          "sha256": "ffc98a3b14f936988c87e73de939b27e2d141e71c214d82686c05434456da8c0"
+        }
+      ]
+    },
+    {
+      "id": "figure_02_dataflow",
+      "caption": "The canonical 11/101 development schedule contains 2,390 transitions. Reference coverage is available for 2,381; the other nine are boundary timestamps outside the reference interpolation range. Among covered transitions, N has 81 estimation failures and 2,300 valid estimates. M also retains 81 failures. Missing references remain in causal dispatch and are not counted as estimator failures.",
+      "source_ids": [
+        "E20",
+        "E21",
+        "E23",
+        "E27",
+        "E38"
+      ],
+      "numeric_values": {
+        "recordings": 10,
+        "selected_frames_each": 240,
+        "selected_frames_total": 2400,
+        "scheduled_transitions": 2390,
+        "reference_covered": 2381,
+        "reference_gaps": 9,
+        "N_failures": 81,
+        "N_valid_covered_estimates": 2300
+      },
+      "interpretation_constraints": [
+        "Counts refer to the canonical development repeat.",
+        "No missing-reference row receives the estimation-failure penalty."
+      ],
+      "original_sources": [],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        1068
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_02_dataflow.png",
+          "sha256": "e3b8b0377dd3ff87ee7bcb6dfee84073356f7fc56e67b8b7e661eac63f456857"
+        },
+        {
+          "path": "english_report_assets/figures/figure_02_dataflow.svg",
+          "sha256": "410760440a8ab62928c8cedc376d637816156ec6344d1a5281cc260e2679a18e"
+        }
+      ]
+    },
+    {
+      "id": "figure_03_architecture",
+      "caption": "Whole-recording roles are separate within each outer fold. LORO uses five fitting, two calibration, two tuning, and one held-out recording; LORGO uses four, two, two, and two. Reference poses create targets and support offline scoring only. Frozen risk/value predictors consume nine pre-decision features during scheduled execution; they do not receive current or future reference poses.",
+      "source_ids": [
+        "E17",
+        "E27",
+        "E37"
+      ],
+      "numeric_values": {
+        "LORO_roles": {
+          "fit": 5,
+          "calibration": 2,
+          "tuning": 2,
+          "test": 1
+        },
+        "LORGO_roles": {
+          "fit": 4,
+          "calibration": 2,
+          "tuning": 2,
+          "test": 2
+        },
+        "input_features": 9
+      },
+      "interpretation_constraints": [
+        "The held-out role does not feed fitted models or tuned settings.",
+        "Arrows describe available information, not an already deployed SLAM implementation."
+      ],
+      "original_sources": [],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        1234
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_03_architecture.png",
+          "sha256": "0cacbc511ba072426ef82a650716d37aa771f5fb6add1d601196526e21e05c24"
+        },
+        {
+          "path": "english_report_assets/figures/figure_03_architecture.svg",
+          "sha256": "91140ca66c707e1847f1c9959538dac7a9c55824da79228962c6f4e394120aaa"
+        }
+      ]
+    },
+    {
+      "id": "figure_04_horizons",
+      "caption": "The first-action value target compares an all-M path with one initial action followed by M for the rest of the horizon. The rolling policy chooses again at every scheduled step and therefore follows a different continuation. Five transitions are illustrated; the experiments use h=3,5,10. Reference endpoint losses are computed offline and are not supplied as future online inputs.",
+      "source_ids": [
+        "E17",
+        "E26",
+        "E37"
+      ],
+      "numeric_values": {
+        "illustrative_horizon": 5,
+        "evaluated_horizons": [
+          3,
+          5,
+          10
+        ]
+      },
+      "interpretation_constraints": [
+        "Schematic sequence; the illustrated a(t) symbols are not observed case actions.",
+        "H counts selected transitions rather than a fixed duration in seconds."
+      ],
+      "original_sources": [],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        984
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_04_horizons.png",
+          "sha256": "f77003821099352a906fcc23ee060a1412c52fbf0f1ecf8d57cc68bceb85302e"
+        },
+        {
+          "path": "english_report_assets/figures/figure_04_horizons.svg",
+          "sha256": "c01deeb2586e73f2126d38da950eaece54b91ac3202654532d9b222f99bc2e7b"
+        }
+      ]
+    },
+    {
+      "id": "figure_05_records",
+      "caption": "Canonical 11/101 development predictions by recording. The left panel shows each recording's relative pair-loss reduction versus M; the right panel counts severe transitions, defined against N. Both designs worsen sitting_halfsphere slightly. M has zero severe transitions, while the selectors have 15 under LORO and 17 under LORGO. The ten recording-specific gains are not the percentage reduction of pooled or recording-balanced mean loss.",
+      "source_ids": [
+        "E27",
+        "E29"
+      ],
+      "numeric_values": {
+        "LORO": [
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_static",
+            "gain_percent": 5.499272635318951,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_xyz",
+            "gain_percent": 0.2510376226676402,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_static",
+            "gain_percent": 15.986562991351965,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_xyz",
+            "gain_percent": 0.06748722317767174,
+            "severe_count": 1
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_rpy",
+            "gain_percent": 0.03997624543601227,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_halfsphere",
+            "gain_percent": -0.010745892239340747,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_rpy",
+            "gain_percent": 0.02985616543445091,
+            "severe_count": 6
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_halfsphere",
+            "gain_percent": 0.20585799767074464,
+            "severe_count": 3
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_nostructure_texture_far",
+            "gain_percent": 1.4056598227112367,
+            "severe_count": 5
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+            "gain_percent": 15.58431899542401,
+            "severe_count": 0
+          }
+        ],
+        "LORGO": [
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_static",
+            "gain_percent": 6.252738635778219,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_xyz",
+            "gain_percent": 0.14940190684510432,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_static",
+            "gain_percent": 19.116239956856468,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_xyz",
+            "gain_percent": 0.11492460913633117,
+            "severe_count": 1
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_rpy",
+            "gain_percent": 0.03698160073143739,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_sitting_halfsphere",
+            "gain_percent": -0.016947455640267558,
+            "severe_count": 0
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_rpy",
+            "gain_percent": 0.05748740444079938,
+            "severe_count": 6
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_walking_halfsphere",
+            "gain_percent": 0.07615865339395816,
+            "severe_count": 3
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_nostructure_texture_far",
+            "gain_percent": 1.1273375682564097,
+            "severe_count": 7
+          },
+          {
+            "sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+            "gain_percent": 15.953926548342714,
+            "severe_count": 0
+          }
+        ]
+      },
+      "interpretation_constraints": [
+        "No error bars: only the current canonical repeat is executed.",
+        "Designs are alternative partitions of the same recordings, not independent external replications.",
+        "All display names refer to Freiburg3 recordings; both far scenes are textured."
+      ],
+      "original_sources": [
+        "selector/records.csv"
+      ],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        1324
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_05_records.png",
+          "sha256": "65ba5a5f29615a9ab0b134b12051a0ae594c53ad8b4ed6995fb76c4633b7ea23"
+        },
+        {
+          "path": "english_report_assets/figures/figure_05_records.svg",
+          "sha256": "3d5305d00e92d83f6d6fd3efe02112f7ff0bedcbbbfbb124cdb8698316d2b6e7"
+        }
+      ]
+    },
+    {
+      "id": "figure_06_endpoints",
+      "caption": "The upper panel compares recording-balanced endpoint loss for M, the two learned selectors, and the constrained four-action oracle. The lower panel divides each selector's improvement over M by the oracle's positive improvement over M. Retention is 30.56/31.12% at H5 and 35.13/37.52% at H10 for LORO/LORGO, below the required 80%. The H10 oracle is a width-64 beam approximation; H5 is exact.",
+      "source_ids": [
+        "E24",
+        "E27",
+        "E29",
+        "E37"
+      ],
+      "numeric_values": {
+        "record_equal_endpoint_means": {
+          "LORO": {
+            "M": {
+              "5": 0.0736783180729517,
+              "10": 0.11187758929556393
+            },
+            "constrained": {
+              "5": 0.07302993082459364,
+              "10": 0.10991011941071209
+            }
+          },
+          "LORGO": {
+            "M": {
+              "5": 0.0736783180729517,
+              "10": 0.11187758929556393
+            },
+            "constrained": {
+              "5": 0.07301816410292027,
+              "10": 0.10977641702737306
+            }
+          }
+        },
+        "constrained_oracle_loss": {
+          "5": 0.07155689661416995,
+          "10": 0.10627770793646538
+        },
+        "retention_percent": {
+          "LORO": {
+            "5": 30.563811150020648,
+            "10": 35.13413514833032
+          },
+          "LORGO": {
+            "5": 31.118473290570847,
+            "10": 37.52172829120629
+          }
+        },
+        "required_retention_percent": 80,
+        "covered_windows": {
+          "5": 2341,
+          "10": 2291
+        }
+      },
+      "interpretation_constraints": [
+        "All three methods use identical reference-covered objective populations.",
+        "Reference-covered failed paths retain penalty 1.0.",
+        "No confidence intervals or seed variation are implied."
+      ],
+      "original_sources": [
+        "selector/records.csv",
+        "selector/horizon_oracles.csv",
+        "promotion/DEVELOPMENT_GO_NO_GO.json"
+      ],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        1366
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_06_endpoints.png",
+          "sha256": "a9ccfacece1507705890d20bcd7af78d256d221a6619fba2d93f08a53b1c80fd"
+        },
+        {
+          "path": "english_report_assets/figures/figure_06_endpoints.svg",
+          "sha256": "c497fbd3a8cb1b4093274c50817302dad35738fb731bb7ed1b4ec8aba93bb84d"
+        }
+      ]
+    },
+    {
+      "id": "figure_07_diagnostics",
+      "caption": "Risk probability error and severe rejection measure different properties. Logistic has the smallest severe Brier score while rejecting fewer severe opportunities than the comparison models. The lower panel decomposes immediate pair-loss opportunity into admission and selection gaps for the final constrained policy. These recording-balanced regrets are descriptive: the policy also optimizes horizon value, cost, and temporal retention, so selection regret is not a causal estimate of value-model error.",
+      "source_ids": [
+        "E25",
+        "E28",
+        "E37"
+      ],
+      "numeric_values": {
+        "risk": {
+          "LORO": {
+            "Logistic": {
+              "brier": 0.006411295181235831,
+              "recall": 0.6126760563380281
+            },
+            "Boosting": {
+              "brier": 0.006853952351162862,
+              "recall": 0.704225352112676
+            },
+            "Threshold": {
+              "brier": 0.007896887905690663,
+              "recall": 0.6690140845070423
+            }
+          },
+          "LORGO": {
+            "Logistic": {
+              "brier": 0.006414945955779656,
+              "recall": 0.6197183098591549
+            },
+            "Boosting": {
+              "brier": 0.006913491440146351,
+              "recall": 0.7183098591549296
+            },
+            "Threshold": {
+              "brier": 0.007768935118717525,
+              "recall": 0.7464788732394366
+            }
+          }
+        },
+        "risk_action_opportunities_each": 19048,
+        "severe_positives_each": 142,
+        "record_equal_immediate_pair_regret": {
+          "LORO": {
+            "Admission": 0.00010241775873050981,
+            "Within-set selection": 9.313359447578509e-05
+          },
+          "LORGO": {
+            "Admission": 0.00010732265105259043,
+            "Within-set selection": 8.944006824643361e-05
+          }
+        },
+        "plot_regret_scale": 10000.0
+      },
+      "interpretation_constraints": [
+        "No statistical intervals are plotted.",
+        "LORO and LORGO reuse the same ten recordings.",
+        "Plotted Brier scores and regrets preserve the original CSV numerical precision; labels are rounded for readability."
+      ],
+      "original_sources": [
+        "risk/metrics.csv",
+        "diagnostics/record_equal.csv"
+      ],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        1428
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_07_diagnostics.png",
+          "sha256": "e7f05bc6fb600e864e4c0d9d9cd7e9dcdea8051176f4df19c94ff483983bbfe8"
+        },
+        {
+          "path": "english_report_assets/figures/figure_07_diagnostics.svg",
+          "sha256": "863e04eb5e1c197368d12c9e711211802a348effb295f977bf4003a5a1388da6"
+        }
+      ]
+    },
+    {
+      "id": "figure_08_cases",
+      "caption": "Two traceable canonical development cases. In walking_halfsphere pair 157, P100 retains a valid pose and the original inlier mask, with an inherited hypothesis identifier, but has greater immediate loss than M and is labelled severe relative to N. In nostructure_texture_far pair 227, H improves immediate pair loss and the H5 first-action endpoint, but worsens H10. The horizon comparisons use one H action followed by M, not the subsequent rolling selector. No source image is reproduced.",
+      "source_ids": [
+        "E23",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "numeric_values": {
+        "157": {
+          "sequence": "rgbd_dataset_freiburg3_walking_halfsphere",
+          "action": "P100",
+          "M_pair_loss": 0.13092684981155805,
+          "N_pair_loss": 0.13092684981098904,
+          "selected_pair_loss": 0.13325268481977517,
+          "severe": true,
+          "correspondences": 23,
+          "baseline_inliers": 20,
+          "median_depth_m": 2.541,
+          "median_flow_px": 17.663739,
+          "predicted_mean_lower_H5_H10_LORO": 0.002000887,
+          "realized_first_action_values": {
+            "5": 0.0,
+            "10": 0.0
+          },
+          "later_M_failure_pair": 160
+        },
+        "227": {
+          "sequence": "rgbd_dataset_freiburg3_nostructure_texture_far",
+          "action": "H",
+          "correspondences": 47,
+          "median_depth_m": 2.744,
+          "median_flow_px": 7.033173,
+          "M": {
+            "Pair": 0.01854106005218296,
+            "H5": 0.042562649428924196,
+            "H10": 0.03418843218671978
+          },
+          "H": {
+            "Pair": 0.00876733799811942,
+            "H5": 0.026916021109350017,
+            "H10": 0.04921823011979028
+          }
+        }
+      },
+      "interpretation_constraints": [
+        "Losses are composite translation/rotation losses.",
+        "The severe threshold is defined against N; no M-based severe threshold line is drawn.",
+        "All plotted losses preserve the original CSV numerical precision; ancillary depth, flow, and predicted-value fields retain the report's displayed precision."
+      ],
+      "original_sources": [
+        "candidates/canonical.csv.gz",
+        "candidates/pairs.csv.gz",
+        "risk/predictions.csv.gz",
+        "value/predictions.csv.gz",
+        "selector/decisions.csv.gz"
+      ],
+      "figure_width_inches": 6.85,
+      "png_pixels": [
+        1507,
+        1407
+      ],
+      "renderer_check": "all node labels fit; export bounds contain tight artist bounds",
+      "text_overlap_pairs": [],
+      "files": [
+        {
+          "path": "english_report_assets/figures/figure_08_cases.png",
+          "sha256": "a00487e150a0b6cf818297a10d7eb79966a80d63528d15c184e60ffd0501ded1"
+        },
+        {
+          "path": "english_report_assets/figures/figure_08_cases.svg",
+          "sha256": "09964532e67a8c7f15c2208a62f9f23fee3b3bd9559180f1ae9c30ffca64bccb"
+        }
+      ]
+    }
+  ],
+  "generator": {
+    "path": "english_report_assets/build_figures.py",
+    "sha256": "f060d5b6a78789d5f6325174736fa0a2c06bad9064be89210f15fbc9635b45f8"
+  }
+}

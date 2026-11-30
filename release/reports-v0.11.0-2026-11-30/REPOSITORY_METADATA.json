@@ -1,0 +1,27 @@
+{
+  "description": "Research software for reliable RGB-D pose estimation: robust observation correction, uncertainty-aware pose updates, intervention policies, calibrated action selection, and reproducible evaluation.",
+  "topics": [
+    "visual-odometry",
+    "slam",
+    "rgb-d",
+    "computer-vision",
+    "pose-estimation",
+    "robust-estimation",
+    "uncertainty-quantification",
+    "model-calibration",
+    "reproducible-research",
+    "benchmarking",
+    "opencv",
+    "python",
+    "robotics",
+    "bias-correction",
+    "trajectory-evaluation"
+  ],
+  "release_title": "SLAM-ABC Reliability documentation and maintenance update",
+  "documentation_tag": "reports-v0.11.0-2026-11-30",
+  "scientific_release": "v0.11.0-alpha.1",
+  "software_version": "0.11.0a1",
+  "scientific_release_commit": "f1ceb0d38db01d1b342a8fe56ef578de1a9a5521",
+  "evidence_snapshot_commit": "a0db363bc224c85f5f11264005bf0d9595554b61",
+  "release_notes": "RELEASE_NOTES.md"
+}

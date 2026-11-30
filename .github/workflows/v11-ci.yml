@@ -52,6 +52,11 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           New-Item -ItemType Directory -Force .tmp/v11-ci | Out-Null
 
+      - name: Verify portable report artifacts
+        run: |
+          & .\.venv-v10\Scripts\python.exe scripts/verify_report_artifacts.py 2>&1 | Tee-Object .tmp/v11-ci/reports.log
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
       - name: Restore and verify historical release evidence
         env:
           GH_TOKEN: ${{ github.token }}

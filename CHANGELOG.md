@@ -1,5 +1,15 @@
 # Changelog
 
+## reports-v0.11.0-2026-11-30
+
+English technical documentation and portable evidence publication.
+
+- publish the comprehensive technical report and resume brief with editable source and final document formats
+- correct the historical trajectory-table aggregation description and connect verified component results to their original evidence
+- bundle preserved historical reports, numerical extracts, figures, and portable document builders
+- add a complete report file manifest and verify its file hashes and local references in CI
+- retain software version 0.11.0a1, published scientific artifacts, and the existing development decision
+
 ## Unreleased maintenance
 
 Workspace portability and documentation maintenance.

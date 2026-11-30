@@ -35,6 +35,10 @@ The [next experiment protocol](docs/V11_NEXT_EXPERIMENT_PROTOCOL.md) specifies s
 
 | Purpose | Reference |
 | --- | --- |
+| Comprehensive technical report, mathematical methods, and evidence | [English report](docs/reports/SLAM_ABC_Comprehensive_Technical_Report_EN.md), [PDF](docs/reports/SLAM_ABC_Comprehensive_Technical_Report_EN.pdf), and [Word](docs/reports/SLAM_ABC_Comprehensive_Technical_Report_EN.docx) |
+| Verified contributions and resume bullet options | [English brief](docs/reports/SLAM_ABC_Resume_Brief_EN.txt), [PDF](docs/reports/SLAM_ABC_Resume_Brief_EN.pdf), and [Word](docs/reports/SLAM_ABC_Resume_Brief_EN.docx) |
+| Portable report sources, figures, and historical evidence | [Report package guide](docs/reports/README.md) |
+| Documentation release and checksummed downloads | [reports-v0.11.0-2026-11-30](https://github.com/ReviveCoding/slam-abc-reliability/releases/tag/reports-v0.11.0-2026-11-30) |
 | Latest methods, results, and failure analysis | [V11 analysis](SLAM_ABC_v11_Analysis_KO.md) |
 | Reproduction procedure and artifact definitions | [V11 reproduction guide](SLAM_ABC_v11_Reproduction_README.md) |
 | Move the complete workspace and resume on another computer | [Portable workspace guide](docs/PORTABLE_WORKSPACE.md) |
