@@ -1,4 +1,43 @@
-# SLAM-ABC v11 reproduction through Phase 2
+# SLAM-ABC v11 reproduction
+
+## Reproduce the risk, value and selector evaluation
+
+Start from the private release inputs and the committed canonical v11 candidate/context bundles. The runner checks the frozen environment, source receipts, action alignment, masks and pose arithmetic. The independent audit also requires the local v10 full-results release archive. The [head protocol](docs/V11_HEAD_PROTOCOL.md) was committed at `fa8710f` before fitting.
+
+Run the following in PowerShell at the repository root. The commands use one numerical worker. Evaluation takes place on the ten development recordings. Exact reruns using the committed inputs compare the generated bundles byte-for-byte. A fresh destination under the v11 results directory can also be supplied with `--output` to the head runner and `--root` to the two readback scripts.
+
+```powershell
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+$env:MKL_NUM_THREADS = '1'
+$env:BLIS_NUM_THREADS = '1'
+$env:VECLIB_MAXIMUM_THREADS = '1'
+$env:NUMEXPR_NUM_THREADS = '1'
+$env:GOTO_NUM_THREADS = '1'
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$env:PYTHONUTF8 = '1'
+$v11 = 'results/v11_validity_risk_value'
+.\.venv-v10\Scripts\python.exe -m pytest -p no:cacheprovider -q tests/test_v11_heads.py tests/test_v11_phase2.py tests/test_v11_oracle_reuse.py tests/test_v10_environment.py *> "$v11/focused.log"
+.\.venv-v10\Scripts\python.exe experiments/run_v11_heads.py *> "$v11/heads.log"
+.\.venv-v10\Scripts\python.exe scripts/diagnose_v11_heads.py *> "$v11/diagnostics.log"
+.\.venv-v10\Scripts\python.exe scripts/audit_v11_heads.py --save *> "$v11/audit.log"
+.\.venv-v10\Scripts\python.exe -m pytest -p no:cacheprovider -q *> "$v11/full.log"
+```
+
+Check each process exit code before continuing. The risk predictions contain one row per outer design, physical step, action and model. Value predictions have one row per design, step, action, horizon and component with columns for the four model families. In both files, `held` identifies the outer test group. Blank labels indicate an unavailable objective. A scored combined failure always costs 1.0. The selector's mask uses bit positions in N, M, P25, P50, P75, P100, H, F order. M remains available at score zero as an explicit fallback. The historical Full-use comparator observes only earlier frozen modes. Its history is reset for each recording.
+
+| Output under `results/v11_validity_risk_value` | How to inspect it |
+| --- | --- |
+| `risk/` | Probabilities, bin upper estimates, per-action thresholds, budget curves, calibration and false-safe counts |
+| `value/` | First-action targets and forecasts, fitted sample counts, residual allowances, dispatched endpoints and comparisons against both simple baselines |
+| `selector/` | Training/calibration/tuning/test IDs, fit medians/scales, measured costs, exact decisions, all overlapping windows, record and atlas summaries, schemas and checks |
+| `promotion/` | Eligibility and execution status for development, six repeats, confirmation and each downstream prerequisite |
+| `diagnostics/` | Admission and ranking components of regret, sensitivity to the lower estimate, cost and smoothing |
+| `audit/FINAL_AUDIT.json` | Independent readback counts, release and raw-file hashes, signed bundle digests and development decision |
+
+The development table includes all 239 scheduled steps per recording. The primary loss and severe-harm counts exclude the nine steps with a sealed missing reference. A window spanning one of those steps remains in scheduled counts and has an empty objective. A failed estimate within a fully referenced window incurs the penalty. For component targets, two valid composed endpoints are needed. Record-equal trajectory means are computed after averaging within each record. Risk and value prediction diagnostics also report pooled counts to make denominators inspectable.
+
+## Reproduce the upstream canonical geometry
 
 The Phase 1 protocol and readback are preserved in [the oracle analysis](results/v11_validity_risk_value/oracle_reuse/ANALYSIS.md). Phase 2 adds the ten-recording canonical replay described below.
 
