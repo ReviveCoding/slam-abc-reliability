@@ -455,10 +455,10 @@
   "risk_rows": 114720,
   "scheduled": 2390,
   "schema": "slam-abc-v11-independent-audit-1",
-  "sha256": "095a56c6ec51fd3c31a8e5047160a99daef387b0e18ac192035f949c26246d66",
+  "sha256": "adf6365b297d1ba64ede65b610583f5634c621f972bf3b96b374577d20196baa",
   "source_sha256": {
     "experiments/run_v11_heads.py": "161433434e25a69b8e77dc85de7bfe2980782da69273981cf0bd96725882e288",
-    "scripts/audit_v11_heads.py": "449a440ea46468ca3a0ba235af5b4445cdff8c49b0727a24fc4562f9377f27a8",
+    "scripts/audit_v11_heads.py": "b727e65635c869891e7b91a9cfbd10e1476cc17572d556d39e75cc8867508329",
     "scripts/diagnose_v11_heads.py": "51939a4735706d82ebfbe2b37014031ef20c413f92beef2d7eb2c66b445ec43c",
     "slam_reliability/v11/__init__.py": "37f5ab2922a85be3bd872930597a9a8777f71176c99d8b6f008e6b19386a3317",
     "slam_reliability/v11/ablation.py": "4f26f0fab995e14ccbdaa2834c79770e68f9ddd75ed1a8ab775da03a79628534",

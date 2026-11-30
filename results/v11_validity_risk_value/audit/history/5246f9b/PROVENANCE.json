@@ -1,0 +1,27 @@
+{
+  "archive_note": "These four files are byte-identical to their paths under audit/ in the referenced commit. Their repository-relative paths and source hashes refer to that commit.",
+  "captured_ci_failure_log": {
+    "capture_sha256": "69f6d4c687cb8e4d22a59aed1649b629bc03a9f89ef081a17ddc672a1e31b447",
+    "path": "CI_FAILURE.txt",
+    "sha256": "0a51985b7178a877eb33340e83e0163b5c63aaea5c983391f13a685367817947",
+    "text_normalization": "LF with trailing horizontal whitespace removed; all timestamped messages retained."
+  },
+  "cause": "The frozen attributes require CRLF for PowerShell files, while the pre-CI audit permitted only two specific historical CRLF paths.",
+  "ci_counts": {
+    "failed": 1,
+    "passed": 300
+  },
+  "ci_run_id": 46438865191,
+  "ci_status": "failure",
+  "ci_url": "https://github.com/ReviveCoding/slam-abc-reliability/actions/runs/46438865191",
+  "commit": "5246f9ba03babb0a07504b5c80e0bd47dd1c1663",
+  "failed_test": "tests/test_v11_heads.py::test_frozen_release_worktree_and_archive",
+  "failure": "frozen worktree bytes differ in release/publish_private_repo.ps1",
+  "preserved_sha256": {
+    "FINAL_AUDIT.json": "1c037e30e20244b413a88a2e6b7164d312b99b431f9298843fc73270f97615c4",
+    "FULL_TESTS.xml": "0a1515016f6bfc3a055d6d86edf5825c336187994d1641fece990af1698d81f3",
+    "FULL_TEST_OUTPUT.txt": "ba52b50946991eb15a8507b522658477724506e6ba38984d4e10e2e22f91b441",
+    "FULL_TEST_RECEIPT.json": "27623b2161b89d10c3121e171548d94c6e87cde16eac29eb17b4cb02bfd9f159"
+  },
+  "schema": "slam-abc-v11-ci-history-1"
+}

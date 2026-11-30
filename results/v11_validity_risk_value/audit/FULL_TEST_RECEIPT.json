@@ -1,10 +1,10 @@
 {
   "artifact_sha256": {
-    "results/v11_validity_risk_value/audit/FULL_TESTS.xml": "0a1515016f6bfc3a055d6d86edf5825c336187994d1641fece990af1698d81f3",
-    "results/v11_validity_risk_value/audit/FULL_TEST_OUTPUT.txt": "ba52b50946991eb15a8507b522658477724506e6ba38984d4e10e2e22f91b441"
+    "results/v11_validity_risk_value/audit/FULL_TESTS.xml": "5a3e9163c58ddafc0d6ea8eec7d9ed8a64868b2d0bb45cc921027a7390030c34",
+    "results/v11_validity_risk_value/audit/FULL_TEST_OUTPUT.txt": "3a911c9de5b74f2d50b6ec8c50855cffb494fa792f08bbed1925c8fac4da9ad3"
   },
   "artifact_text_normalization": "Captured test stdout converted from Windows CRLF to LF before Git preservation; textual content unchanged.",
-  "captured_stdout_sha256": "408324b3e87955dac1b260ed97faba9370697384f788c7f008eea23dfe7feec5",
+  "captured_stdout_sha256": "38816b726a330175929503a8b5f271ea4fecbf409e7809c56d70132d97b77a0c",
   "command": [
     ".venv-v10/Scripts/python.exe",
     "-m",
@@ -14,20 +14,20 @@
     "-q",
     "--junitxml=results/v11_validity_risk_value/audit/FULL_TESTS.xml"
   ],
-  "completed_utc": "2026-11-30T14:20:52.824851+00:00",
-  "elapsed_seconds": 60.26167239993811,
+  "completed_utc": "2026-11-30T14:35:25.749495+00:00",
+  "elapsed_seconds": 72.81826739991084,
   "exit_code": 0,
-  "independent_audit_signature": "095a56c6ec51fd3c31a8e5047160a99daef387b0e18ac192035f949c26246d66",
+  "independent_audit_signature": "adf6365b297d1ba64ede65b610583f5634c621f972bf3b96b374577d20196baa",
   "junit_counts": {
     "errors": 0,
     "failures": 0,
-    "passed": 301,
+    "passed": 326,
     "skipped": 0,
-    "tests": 301
+    "tests": 326
   },
   "python_version": "3.11.9",
   "schema": "slam-abc-v11-full-test-receipt-1",
-  "started_utc": "2026-11-30T14:19:52.647680+00:00",
+  "started_utc": "2026-11-30T14:34:13.002788+00:00",
   "status": "passed",
   "tested_source_sha256": {
     "experiments/analyze_b_v5_guarded.py": "6dd811495863f436a1e4442e90679164c917e8de624c115172eb8674e44e804b",
@@ -94,7 +94,7 @@
     "scripts/acquire_v8_data.py": "9ab4d2ed753e1e2faad5eeba63ac1fcc3068b0a13a8eb0e2a9ac2f153880ed69",
     "scripts/acquire_v9_data.py": "255cf265dae8ee218a57bc1090be2edfa9673497a235068a7798656694a09600",
     "scripts/audit_v10_release.py": "85245e590013c0ef2f589b61a0c03bdac7e4e62d140df7888c1f6bb6ca85b24a",
-    "scripts/audit_v11_heads.py": "449a440ea46468ca3a0ba235af5b4445cdff8c49b0727a24fc4562f9377f27a8",
+    "scripts/audit_v11_heads.py": "b727e65635c869891e7b91a9cfbd10e1476cc17572d556d39e75cc8867508329",
     "scripts/audit_v11_phase2.py": "7f5c0ad68b8b5b2932d3392057dd37e4fc3996522639a5a1b367effaae887787",
     "scripts/audit_v5.py": "06cd1c1c82a7ce2c6baefe87011d69eba2ab0ea6b4ebe2f7bc3a3f5cb881f072",
     "scripts/audit_v6.py": "7ee2067a57d68ec21706c4dbf64152ee8c7ed3a2eb17a4ca2e53ce829b0f861e",
@@ -180,7 +180,7 @@
     "tests/test_v10_environment.py": "3371a2e87c7fa2265be44b9ddcd941833e828ef5134c8ea3fb8140cfe945f792",
     "tests/test_v10_evaluation.py": "6a23c253c817256e1dd9b1764dbc78dbc2e47530263c527ad9651401b6fcc688",
     "tests/test_v11_heads.py": "20d3f9da99c6a750689a6b0ce5efcdb7d43cf698513602b12925d3c42cf5ad80",
-    "tests/test_v11_independent_summary.py": "8d6d9e46db60cfc0eaabee31e44e9c10c4335d41e4beb5489ed37445b0e9a8c7",
+    "tests/test_v11_independent_summary.py": "39c12ff57abb8d651ac3289d1ff368bcc8c7d06daeb820b9ee43ba152f5d6eca",
     "tests/test_v11_oracle_reuse.py": "553bb164bc47aa73d49363ed13c998b25a318967da1a82b04160d437fc9beb20",
     "tests/test_v11_phase2.py": "c9a0c65a517f8a685125d0f2e133bb09ca33ed1f052217948b0d2a3be81da8eb",
     "tests/test_v7_artifacts.py": "6140927697f8efaa286ab4d3d119419123e978f0aac61375857ea861b2eaeb49",
@@ -199,5 +199,5 @@
     "PYTHONUTF8": "1",
     "VECLIB_MAXIMUM_THREADS": "1"
   },
-  "worktree_base_commit": "191fea0ddf9e548332b3d14841b8cf68a3824fd0"
+  "worktree_base_commit": "5246f9ba03babb0a07504b5c80e0bd47dd1c1663"
 }

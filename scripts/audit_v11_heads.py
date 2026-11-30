@@ -75,6 +75,17 @@ def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
 
 
+def check_frozen_blob(name, raw, expected, crlf_suffixes):
+    """Allow only release-prescribed checkout newlines before exact Git blob matching."""
+    permitted=Path(name).suffix in crlf_suffixes or name=="release/PRIVATE_RELEASE_AUDIT.json"
+    if permitted and b"\r" in raw:
+        need(raw.count(b"\r\n")==raw.count(b"\n")==raw.count(b"\r"),
+             "frozen checkout newline mismatch in "+name)
+        raw=raw.replace(b"\r\n",b"\n")
+    blob=hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()
+    need(blob==expected,"frozen worktree bytes differ in "+name)
+
+
 def frozen():
     need(git("rev-parse", TAG+"^{}").decode().strip() == "7ddbc1d8b0fb96c6739591c1ffdd60dcb78168d5",
          "changed frozen release tag")
@@ -86,16 +97,15 @@ def frozen():
     paths = sorted(tree)
     changed=set(git("diff","--name-only",TAG,"--").decode().splitlines()).intersection(paths)
     need(changed<=DOCS, "a frozen tracked path changed")
+    # Use the release's explicit suffix rules, never the working tree's attributes.
+    rules=[line.split() for line in git("show",TAG+":.gitattributes").decode().splitlines()]
+    crlf_suffixes={fields[0][1:] for fields in rules
+                   if fields and fields[0].startswith("*.") and fields[1:]==["text","eol=crlf"]}
     physical={}
     for name in sorted(set(paths)-DOCS):
         raw=(ROOT/name).read_bytes()
         physical[name]=hashlib.sha256(raw).hexdigest()
-        # Account for the two CRLF working copies observed before editing. The released Git blobs use LF.
-        if name in ("CREATE_PRIVATE_REPO.cmd","release/PRIVATE_RELEASE_AUDIT.json") and b"\r\n" in raw:
-            need(raw.count(b"\r\n")==raw.count(b"\n")>0,"frozen checkout newline mismatch")
-            raw=raw.replace(b"\r\n",b"\n")
-        blob=hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()
-        need(blob==tree[name],"frozen worktree bytes differ in "+name)
+        check_frozen_blob(name,raw,tree[name],crlf_suffixes)
     tags = git("show-ref","--tags").decode().splitlines()
     need("95904486f9352b74c57f17c14bd40c42ad414e08 refs/tags/v0.10.0-alpha.1" in tags and
          "4b68e62540f77e6422b222a75b2a2310cc43c4ef refs/tags/v0.9.0-alpha.2" in tags, "tag object changed")

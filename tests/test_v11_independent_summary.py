@@ -1,11 +1,12 @@
 """Mutation tests for independent aggregates, using hand-calculated small examples."""
 import copy
+import hashlib
 import json
 
 import pandas as pd
 import pytest
 
-from scripts.audit_v11_heads import diagnostics_readback, gates, summary_readback
+from scripts.audit_v11_heads import check_frozen_blob, diagnostics_readback, gates, summary_readback
 from slam_reliability.v11.candidates import ONLINE
 
 
@@ -210,3 +211,40 @@ def test_diagnostics_rejects_altered_aggregates(diagnostics_example,name,field,v
     save_table(root,f"diagnostics/{name}.csv",table)
     with pytest.raises(AssertionError):
         diagnostics_readback(*diagnostics_example)
+
+
+FROZEN_CRLF_SUFFIXES={".bat",".cmd",".ps1"}
+FROZEN_TEXT_BLOB=hashlib.sha1(b"blob 13\0first\nsecond\n").hexdigest()
+FROZEN_CRLF_PATHS=("build.bat","release/create.cmd","release/publish_private_repo.ps1",
+                   "release/PRIVATE_RELEASE_AUDIT.json")
+
+
+@pytest.mark.parametrize("name",FROZEN_CRLF_PATHS)
+@pytest.mark.parametrize("raw",[b"first\nsecond\n",b"first\r\nsecond\r\n"])
+def test_frozen_blob_accepts_only_allowed_uniform_checkout_newlines(name,raw):
+    check_frozen_blob(name,raw,FROZEN_TEXT_BLOB,FROZEN_CRLF_SUFFIXES)
+
+
+@pytest.mark.parametrize("name",["docs/protocol.md","tool.py","release/other.json","publish.PS1"])
+def test_frozen_blob_does_not_normalize_other_paths(name):
+    with pytest.raises(ValueError,match="bytes differ"):
+        check_frozen_blob(name,b"first\r\nsecond\r\n",FROZEN_TEXT_BLOB,FROZEN_CRLF_SUFFIXES)
+
+
+@pytest.mark.parametrize("name",FROZEN_CRLF_PATHS)
+def test_frozen_blob_rejects_changed_content_after_allowed_normalization(name):
+    with pytest.raises(ValueError,match="bytes differ"):
+        check_frozen_blob(name,b"first\r\nchanged\r\n",FROZEN_TEXT_BLOB,FROZEN_CRLF_SUFFIXES)
+
+
+@pytest.mark.parametrize("name",["release/publish_private_repo.ps1","release/PRIVATE_RELEASE_AUDIT.json"])
+@pytest.mark.parametrize("raw",[b"first\r\nsecond\n",b"first\nsecond\r\n",
+                                b"first\r\nsecond\r",b"first\rsecond\n"])
+def test_frozen_blob_rejects_mixed_or_stray_carriage_returns(name,raw):
+    with pytest.raises(ValueError,match="newline mismatch"):
+        check_frozen_blob(name,raw,FROZEN_TEXT_BLOB,FROZEN_CRLF_SUFFIXES)
+
+
+def test_frozen_blob_requires_a_rule_for_script_normalization():
+    with pytest.raises(ValueError,match="bytes differ"):
+        check_frozen_blob("release/publish_private_repo.ps1",b"first\r\nsecond\r\n",FROZEN_TEXT_BLOB,{".cmd"})

@@ -1,0 +1,81 @@
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	﻿2026-11-30T14:27:15.1732665Z ##[group]Run & .\.venv-v10\Scripts\python.exe scripts/check_v10_environment.py --environment-only 2>&1 | Tee-Object .tmp/v11-ci/environment.log
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1733361Z ^[[36;1m& .\.venv-v10\Scripts\python.exe scripts/check_v10_environment.py --environment-only 2>&1 | Tee-Object .tmp/v11-ci/environment.log^[[0m
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1733727Z ^[[36;1mif ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }^[[0m
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1734120Z ^[[36;1m& .\.venv-v10\Scripts\python.exe -m pytest -p no:cacheprovider -q --junitxml=.tmp/v11-ci/tests.xml 2>&1 | Tee-Object .tmp/v11-ci/tests.log^[[0m
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1734477Z ^[[36;1mif ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }^[[0m
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1761797Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762007Z env:
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762124Z   OPENBLAS_NUM_THREADS: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762251Z   OMP_NUM_THREADS: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762365Z   MKL_NUM_THREADS: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762482Z   BLIS_NUM_THREADS: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762659Z   VECLIB_MAXIMUM_THREADS: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762790Z   NUMEXPR_NUM_THREADS: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1762909Z   GOTO_NUM_THREADS: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1763033Z   PYTHONDONTWRITEBYTECODE: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1763163Z   PYTHONUTF8: 1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1763314Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.11.9\x64
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1763589Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.11.9\x64/lib/pkgconfig
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1763841Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1764066Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1764289Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.1764472Z ##[endgroup]
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7808760Z {
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7813777Z   "lock_sha256": "e318062fd2d7e7ca283a8a371a7512b9cf3dd1ef100e707f9e575eafa97f920e",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7814313Z   "opencv_runtime_version": "4.10.0",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7814694Z   "packages": {
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7814980Z     "matplotlib": "3.10.9",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7815304Z     "numpy": "2.2.6",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7815579Z     "open3d": "0.19.0",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7815865Z     "opencv-contrib-python": "4.10.0.84",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7816188Z     "pandas": "2.3.2",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7816461Z     "pytest": "9.2.0",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7816751Z     "scikit-learn": "1.9.1",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7817047Z     "scipy": "1.16.3"
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7817324Z   },
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7817583Z   "platform": "Windows-10-10.0.20348-SP0",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7818179Z   "python_executable": "D:\\a\\slam-abc-reliability\\slam-abc-reliability\\.venv-v10\\Scripts\\python.exe",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7818755Z   "python_implementation": "CPython",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7819093Z   "python_version": "3.11.9",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7819414Z   "schema": "slam-abc-v10-environment-1",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7819867Z   "sha256": "14f90c49f750d1c399b22346ba37a44f13e353c77a7d68a101494886276154e1",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7820456Z   "thread_variables": {
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7820721Z     "MKL_NUM_THREADS": "1",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7821015Z     "OMP_NUM_THREADS": "1",
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7821298Z     "OPENBLAS_NUM_THREADS": "1"
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7821579Z   },
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7821817Z   "virtual_environment": true,
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7822381Z   "virtual_environment_name": ".venv-v10"
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:15.7822680Z }
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:18.2864021Z ........................................................................ [ 23%]
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:18.6728096Z ........................................................................ [ 47%]
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:27.7515052Z ............................................................F........... [ 71%]
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:29.6215483Z ........................................................................ [ 95%]
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2058436Z .............                                                            [100%]
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2059372Z ================================== FAILURES ===================================
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2062658Z __________________ test_frozen_release_worktree_and_archive ___________________
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2063082Z
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2063355Z     def test_frozen_release_worktree_and_archive():
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2063812Z         from scripts.audit_v11_heads import frozen
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2064211Z >       receipt = frozen()
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2064540Z                   ^^^^^^^^
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2064771Z
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2064974Z tests\test_v11_heads.py:115:
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2065373Z _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2065823Z scripts\audit_v11_heads.py:98: in frozen
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2066275Z     need(blob==tree[name],"frozen worktree bytes differ in "+name)
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2066775Z _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2067137Z
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2067324Z verified = False
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2067746Z message = 'frozen worktree bytes differ in release/publish_private_repo.ps1'
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2068178Z
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2068374Z     def need(verified, message):
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2068741Z         if not verified:
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2069075Z >           raise ValueError(message)
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2069612Z E           ValueError: frozen worktree bytes differ in release/publish_private_repo.ps1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2070078Z
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2070288Z scripts\audit_v11_heads.py:38: ValueError
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2070722Z =========================== short test summary info ===========================
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2071657Z FAILED tests/test_v11_heads.py::test_frozen_release_worktree_and_archive - ValueError: frozen worktree bytes differ in release/publish_private_repo.ps1
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.2072483Z 1 failed, 300 passed in 13.20s
+Frozen inputs, full suite and independent v11 readback	Verify the environment and complete test suite	2026-11-30T14:27:30.7427890Z ##[error]Process completed with exit code 1.
