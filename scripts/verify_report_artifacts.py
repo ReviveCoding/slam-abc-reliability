@@ -51,12 +51,16 @@ def verify(root: Path):
         require(target.is_file() and not target.is_symlink(),
                 "Missing file or unsupported symbolic link: " + name)
         require(root in target.resolve().parents, "File escaped report root: " + name)
-        data = target.read_bytes()
-        require(type(entry.get("bytes")) is int and entry["bytes"] == len(data),
+        digest = hashlib.sha256()
+        file_bytes = 0
+        with target.open("rb") as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(chunk)
+                file_bytes += len(chunk)
+        require(type(entry.get("bytes")) is int and entry["bytes"] == file_bytes,
                 "File size differs: " + name)
-        require(entry.get("sha256") == hashlib.sha256(data).hexdigest(),
-                "File hash differs: " + name)
-        total_bytes += len(data)
+        require(entry.get("sha256") == digest.hexdigest(), "File hash differs: " + name)
+        total_bytes += file_bytes
         if target.suffix.lower() in {".zip", ".docx"}:
             with zipfile.ZipFile(target) as archive:
                 require(archive.testzip() is None, "Archive CRC differs: " + name)
