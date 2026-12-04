@@ -65,8 +65,7 @@ def fixed_decision(name, f):
     raise ValueError(name)
 
 
-def score_events(sequence, events, aligned_reference, *, pos_threshold, rot_threshold,
-                 pos_bound=0.0, rot_bound=0.0):
+def event_errors(sequence, events, aligned_reference):
     p, r, valid, durations = [], [], [], []
     for event in events:
         index = event["index"]
@@ -80,12 +79,22 @@ def score_events(sequence, events, aligned_reference, *, pos_threshold, rot_thre
             r.append(float(np.linalg.norm(error[3:])))
         valid.append(event["valid"])
         durations.append(sequence.features[index].timestamp - sequence.features[index - 1].timestamp)
-    p, r, valid, durations = np.asarray(p), np.asarray(r), np.asarray(valid, bool), np.asarray(durations)
+    return np.asarray(p), np.asarray(r), np.asarray(valid, bool), np.asarray(durations)
+
+
+def score_events(sequence, events, aligned_reference, *, pos_threshold, rot_threshold,
+                 pos_bound=0.0, rot_bound=0.0):
+    errors = event_errors(sequence, events, aligned_reference)
+    return score_errors(errors, pos_threshold, rot_threshold, pos_bound, rot_bound)
+
+
+def score_errors(errors, pos_threshold, rot_threshold, pos_bound=0.0, rot_bound=0.0):
+    p, r, valid, durations = errors
     bounds = usable_time_bounds(p, pos_threshold, pos_bound, valid=valid, dt=durations,
                                reference_rotation_errors=r, rotation_threshold=rot_threshold,
                                reference_rotation_bounds=rot_bound)
     known_valid = valid & np.isfinite(p) & np.isfinite(r)
-    quality = np.zeros(len(events))
+    quality = np.zeros(len(valid))
     quality[known_valid] = np.exp(-0.5 * ((p[known_valid] / pos_threshold) ** 2 + (r[known_valid] / rot_threshold) ** 2))
     qualified = bounds["point_mask"]
     known_outcome = ~valid | (np.isfinite(p) & np.isfinite(r))
@@ -368,7 +377,8 @@ def main():
         for mode in modes:
             tracker, events, runtime = run_policy(sequence, initial, mode, model=model, threshold=threshold,
                                                  horizon_frames=horizon, clear_registration_cache=True)
-            score = score_events(sequence, events, references, pos_threshold=tau_p, rot_threshold=tau_r)
+            errors = event_errors(sequence, events, references)
+            score = score_errors(errors, tau_p, tau_r)
             row = {"split": split, "sequence": sequence.name, "policy": mode,
                    "initial_reference_frame": initial, "frames": len(sequence.features),
                    **strip_arrays(score), "extra_keyframes": tracker.state.extra_requests,
@@ -385,9 +395,13 @@ def main():
                                         "inliers": event["inliers"], "matches": event["matches"],
                                         "position_error_m": score["position_errors"][j],
                                         "rotation_error_deg": float(np.rad2deg(score["rotation_errors"][j]))})
+            positions, rotations, valid, durations = errors
             for pbound, rbound_deg in sensitivity:
-                bounds = score_events(sequence, events, references, pos_threshold=tau_p, rot_threshold=tau_r,
-                                      pos_bound=pbound, rot_bound=np.deg2rad(rbound_deg))
+                bounds = usable_time_bounds(
+                    positions, tau_p, pbound, valid=valid, dt=durations,
+                    reference_rotation_errors=rotations, rotation_threshold=tau_r,
+                    reference_rotation_bounds=np.deg2rad(rbound_deg),
+                )
                 sensitivity_rows.append({"split": split, "sequence": sequence.name, "policy": mode,
                                          "assumed_position_bound_m": pbound, "assumed_rotation_bound_deg": rbound_deg,
                                          "lower_seconds": bounds["lower_seconds"], "upper_seconds": bounds["upper_seconds"],
