@@ -275,15 +275,14 @@ def scheduled_pnp(points, pixels, schedule, *, correspondence_ids=None,
         details["failure_reason"] = "insufficient_correspondences_or_schedule"
         return finish(None)
     index = {int(v): i for i, v in enumerate(ids)}
-    try:
-        mapped = np.fromiter((index[int(i)] for i in sched.flat), dtype=np.intp, count=sched.size).reshape(sched.shape)
-    except KeyError as error:
-        raise ValueError("schedule references an unavailable physical ID") from error
+    if any(int(i) not in index for i in sched.ravel()):
+        raise ValueError("schedule references an unavailable physical ID")
     # Canonical output-order reduction also makes numerical tie-break sums
     # invariant to a caller's harmless row permutation.
     canonical = np.argsort(ids)
     best = None
-    for hi, row in enumerate(mapped):
+    for hi, physical in enumerate(sched):
+        row = np.asarray([index[int(i)] for i in physical], dtype=int)
         if len(np.unique(row)) != len(row):
             raise ValueError("hypothesis subset repeats a physical correspondence")
         details["hypotheses_attempted"] += 1

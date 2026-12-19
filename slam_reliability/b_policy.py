@@ -464,15 +464,6 @@ class Rollout:
     checkpoints: list[State]
     config: Config
 
-    def paired_summary(self) -> dict:
-        def seconds(key):
-            return float(sum(row[key] for row in self.records) * self.config.dt)
-        return {
-            "true_seconds": seconds("true_ok"), "point_seconds": seconds("observed_ok"),
-            "lower_seconds": seconds("lower_ok"), "upper_seconds": seconds("upper_ok"),
-            "requests": self.final_state.requests, "refused": self.final_state.refused,
-        }
-
     def summary(self) -> dict:
         records = self.records
         def total(key):
@@ -551,7 +542,7 @@ def collect_pairs(streams: list[Stream], continuation: Policy, config: Config,
                 continue
             seen.add(key)
             zero, one = paired_rollout(state, stream, continuation, config)
-            s0, s1 = zero.paired_summary(), one.paired_summary()
+            s0, s1 = zero.summary(), one.summary()
             lower, upper = paired_gain_bounds(s1, s0)
             xs.append(features(state, stream, config))
             targets.append([s1["point_seconds"] - s0["point_seconds"], lower, upper])
