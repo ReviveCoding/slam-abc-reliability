@@ -4,7 +4,7 @@ Reliability-conditioned RGB-D relative pose estimation with bias correction, cal
 
 Current release: [v0.11.0-alpha.1](https://github.com/ReviveCoding/slam-abc-reliability/releases/tag/v0.11.0-alpha.1)
 
-Visibility: Private. Status: research prerelease. Development promotion: No-go.
+Research prerelease. The development decision remains No-go.
 
 ## Research objective
 
@@ -54,7 +54,7 @@ The [next experiment protocol](docs/V11_NEXT_EXPERIMENT_PROTOCOL.md) specifies s
 
 The complete verification requires a repository clone with full Git history and the original release tags. A source ZIP does not contain that history. The [v11 CI workflow](.github/workflows/v11-ci.yml) creates the frozen Python 3.11.9 environment, verifies historical release checksums, restores missing v10 evidence, runs the full test suite, and independently reads back the upstream and latest v11 results.
 
-For local Windows verification, use Git, CPython 3.11.9, and the Python launcher, or invoke the setup helper with the full path to that exact Python executable. GitHub CLI authentication is required only when a missing historical asset must be downloaded from this private repository. The prepared [portable workspace](docs/PORTABLE_WORKSPACE.md) supplies a Windows runtime, dependency wheels, Git history, and verified local assets for offline setup.
+For local Windows verification, use Git, CPython 3.11.9, and the Python launcher, or invoke the setup helper with the full path to that exact Python executable. If a historical asset is missing, the recovery script uses `gh release download`. Configure an authenticated GitHub CLI session for that step. The prepared [portable workspace](docs/PORTABLE_WORKSPACE.md) supplies a Windows runtime, dependency wheels, Git history, and verified local assets for offline setup.
 
 Run these commands from the repository root. The setup helper verifies the Python version, creates the numerical environment, restores historical inputs, and then validates the complete environment. Stop if any command returns a nonzero exit code.
 
