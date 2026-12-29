@@ -6,9 +6,9 @@
       "purpose": "Prepend portability maintenance while preserving documentation-release entries and all published scientific-release history."
     },
     "README.md": {
-      "current_sha256": "8f8b00f6fa7eb23d01c49fe2b3f00f06477a41c04468a339a543f2e5c6834f9f",
+      "current_sha256": "c349d24daa53ba9e6ce12c9e46431f57aff62cc8f42a591469b3d595191522fa",
       "published_sha256": "fb1d8f305143fb8a8b514114baea9c2a725e68d37e99a2a2410c95cd319847a1",
-      "purpose": "Preserve scientific claims while clarifying historical and current verification records, report navigation, and portable verification commands."
+      "purpose": "Remove the historical visibility label and clarify recovery, verification records, and report navigation. Keep the release status, decision, and scientific evidence unchanged."
     }
   },
   "published_commit": "f1ceb0d38db01d1b342a8fe56ef578de1a9a5521",

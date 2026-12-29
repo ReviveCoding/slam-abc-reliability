@@ -4,7 +4,7 @@ Reliability-conditioned RGB-D relative pose estimation with bias correction, cal
 
 Current release: [v0.11.0-alpha.1](https://github.com/ReviveCoding/slam-abc-reliability/releases/tag/v0.11.0-alpha.1)
 
-Research prerelease. The development decision remains No-go.
+Status: research prerelease. Development promotion: No-go.
 
 ## Research objective
 

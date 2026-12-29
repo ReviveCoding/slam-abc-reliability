@@ -159,3 +159,18 @@ def test_resealed_changelog_cannot_change_heading(maintenance_example):
     )
     with pytest.raises(ValueError, match="heading"):
         verify(maintenance_example)
+
+
+def test_public_header_preserves_the_release_decision_and_evidence():
+    status = b"Status: research prerelease. Development promotion: No-go.\n"
+    evidence = (
+        b"\n## Current v11 evidence\n\nMean pair loss 0.03697713.\n\n"
+        b"## Start here\n\nSetup.\n\n## Earlier research checkpoints\n\nHistory.\n"
+    )
+    published = b"# Release\n\nVisibility: Private. " + status + evidence
+    current = b"# Release\n\n" + status + evidence
+    maintenance.documentation_semantics("README.md", published, current)
+    for old, new in ((b"No-go", b"Go"), (b"prerelease", b"release"),
+                     (b"0.03697713", b"0.00000000")):
+        with pytest.raises(ValueError, match="research evidence"):
+            maintenance.documentation_semantics("README.md", published, current.replace(old, new))

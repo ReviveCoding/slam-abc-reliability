@@ -9,7 +9,7 @@ PUBLISHED_TAG = "v0.11.0-alpha.1"
 PUBLISHED_COMMIT = "f1ceb0d38db01d1b342a8fe56ef578de1a9a5521"
 PUBLISHED_TAG_OBJECT = "a8ab261b9521c33f82fd92867146f92ee51823b4"
 MAINTENANCE_MANIFEST = "release/v0.11.0-alpha.1/MAINTENANCE_CHANGES.json"
-MAINTENANCE_MANIFEST_SHA256 = "dcacfffe397127297e5eb816f00b3326068145fbd165cc2a34b3974875b75f3b"
+MAINTENANCE_MANIFEST_SHA256 = "8932208c44381ce354999eaf0d450ee396fba6c9c5ae9b869b7bb88693c2e934"
 MAINTENANCE_PATHS = frozenset({"README.md", "CHANGELOG.md"})
 
 
@@ -31,7 +31,13 @@ def documentation_semantics(name, before, after):
             require(data.count(start) == data.count(end) == 1
                     and data.index(start) < data.index(end),
                     "README protected section markers differ")
-        require(before[:before.index(start)] == after[:after.index(start)],
+        # The published v11 header records a historical GitHub visibility setting.
+        # Require the exact same status, decision and evidence without that label.
+        status = b"Status: research prerelease. Development promotion: No-go.\n"
+        expected = before[:before.index(start)].replace(
+            b"\nVisibility: Private. " + status, b"\n" + status, 1
+        )
+        require(expected == after[:after.index(start)],
                 "README research evidence changed")
         require(before[before.index(end):] == after[after.index(end):],
                 "README historical evidence or limitations changed")
